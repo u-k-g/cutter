@@ -1,0 +1,10 @@
+*
+
+!/.gitignore
+
+!/cad/
+!/cad/**/
+
+!/cad/**/*.json
+
+!/README.md
