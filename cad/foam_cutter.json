@@ -2476,28 +2476,6 @@
       "operation": "new_body"
     },
     {
-      "id": 302,
-      "name": "F_MotorFeedBody",
-      "suppressed": false,
-      "body_names": [
-        "Motor_Feed"
-      ],
-      "requested_body_names": [
-        "Motor_Feed"
-      ],
-      "param_names": [
-        "d101",
-        "d102",
-        "d103"
-      ],
-      "type": "box",
-      "corner": [-111.8, 3.0, 23.0],
-      "length": "40",
-      "width": "42",
-      "height": "42",
-      "operation": "new_body"
-    },
-    {
       "id": 303,
       "name": "F_MotorFeedBoss",
       "suppressed": false,
@@ -2532,939 +2510,6 @@
       "radius": "(4.9 mm) / 2",
       "height": "24.2",
       "operation": "join"
-    },
-    {
-      "id": 305,
-      "name": "Sk_PulleyFM_FA",
-      "suppressed": false,
-      "param_names": [
-        "d108"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "-135"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "c1.center",
-            "pos": [24.0, 44.0],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 1,
-            "r": 7.9,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 1,
-            "r": 2.55,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 2
-        }
-      }
-    },
-    {
-      "id": 306,
-      "name": "F_FM_FA",
-      "suppressed": false,
-      "body_names": [
-        "Pulley_FeedMotor_20T"
-      ],
-      "requested_body_names": [
-        "Pulley_FeedMotor_20T"
-      ],
-      "param_names": [
-        "d109"
-      ],
-      "type": "extrude",
-      "sketch": 305,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "1",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "new_body"
-    },
-    {
-      "id": 307,
-      "name": "Sk_PulleyFM_W",
-      "suppressed": false,
-      "param_names": [
-        "d110"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "-134.5"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "c1.center",
-            "pos": [24.0, 44.0],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 1,
-            "r": 6.35,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 1,
-            "r": 2.55,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 2
-        }
-      }
-    },
-    {
-      "id": 308,
-      "name": "F_FM_W",
-      "suppressed": false,
-      "param_names": [
-        "d111"
-      ],
-      "type": "extrude",
-      "sketch": 307,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "10",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "join",
-      "targets": [
-        "Pulley_FeedMotor_20T"
-      ]
-    },
-    {
-      "id": 309,
-      "name": "Sk_PulleyFM_FB",
-      "suppressed": false,
-      "param_names": [
-        "d112"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "-125"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "c1.center",
-            "pos": [24.0, 44.0],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 1,
-            "r": 7.9,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 1,
-            "r": 2.55,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 2
-        }
-      }
-    },
-    {
-      "id": 310,
-      "name": "F_FM_FB",
-      "suppressed": false,
-      "param_names": [
-        "d113"
-      ],
-      "type": "extrude",
-      "sketch": 309,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "1",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "join",
-      "targets": [
-        "Pulley_FeedMotor_20T"
-      ]
-    },
-    {
-      "id": 311,
-      "name": "Sk_PulleyFR_FA",
-      "suppressed": false,
-      "param_names": [
-        "d114"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "-135"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "c1.center",
-            "pos": [72.0, 56.0],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 1,
-            "r": 14.0,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 1,
-            "r": 4.05,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 2
-        }
-      }
-    },
-    {
-      "id": 312,
-      "name": "F_FR_FA",
-      "suppressed": false,
-      "body_names": [
-        "Pulley_FeedRoller_40T"
-      ],
-      "requested_body_names": [
-        "Pulley_FeedRoller_40T"
-      ],
-      "param_names": [
-        "d115"
-      ],
-      "type": "extrude",
-      "sketch": 311,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "1",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "new_body"
-    },
-    {
-      "id": 313,
-      "name": "Sk_PulleyFR_W",
-      "suppressed": false,
-      "param_names": [
-        "d116"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "-134.5"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "c1.center",
-            "pos": [72.0, 56.0],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 1,
-            "r": 12.7,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 1,
-            "r": 4.05,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 2
-        }
-      }
-    },
-    {
-      "id": 314,
-      "name": "F_FR_W",
-      "suppressed": false,
-      "param_names": [
-        "d117"
-      ],
-      "type": "extrude",
-      "sketch": 313,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "10",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "join",
-      "targets": [
-        "Pulley_FeedRoller_40T"
-      ]
-    },
-    {
-      "id": 315,
-      "name": "Sk_PulleyFR_FB",
-      "suppressed": false,
-      "param_names": [
-        "d118"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "-125"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "c1.center",
-            "pos": [72.0, 56.0],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 1,
-            "r": 14.0,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 1,
-            "r": 4.05,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 2
-        }
-      }
-    },
-    {
-      "id": 316,
-      "name": "F_FR_FB",
-      "suppressed": false,
-      "param_names": [
-        "d119"
-      ],
-      "type": "extrude",
-      "sketch": 315,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "1",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "join",
-      "targets": [
-        "Pulley_FeedRoller_40T"
-      ]
-    },
-    {
-      "id": 317,
-      "name": "Sk_BeltFeed",
-      "suppressed": false,
-      "param_names": [
-        "d120"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "-132.5"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "l1.start",
-            "pos": [21.014454959734095, 51.63718016106361],
-            "fixed": false
-          },
-          {
-            "id": "l1.end",
-            "pos": [18.510705238647787, 50.091604306173465],
-            "fixed": false
-          },
-          {
-            "id": "l2.end",
-            "pos": [16.713736292618233, 47.76169658352336],
-            "fixed": false
-          },
-          {
-            "id": "l3.end",
-            "pos": [15.854919028044865, 44.94744707519438],
-            "fixed": false
-          },
-          {
-            "id": "l4.end",
-            "pos": [16.04483149880828, 42.01120787470207],
-            "fixed": false
-          },
-          {
-            "id": "l5.end",
-            "pos": [17.25902129542518, 39.33103800567313],
-            "fixed": false
-          },
-          {
-            "id": "l6.end",
-            "pos": [19.341153944556492, 37.25202597577032],
-            "fixed": false
-          },
-          {
-            "id": "l7.end",
-            "pos": [22.023141942888504, 36.04185748921061],
-            "fixed": false
-          },
-          {
-            "id": "l8.end",
-            "pos": [24.959662687324727, 35.85634925070109],
-            "fixed": false
-          },
-          {
-            "id": "l9.end",
-            "pos": [73.6969645080742, 41.59964196770315],
-            "fixed": false
-          },
-          {
-            "id": "l10.end",
-            "pos": [79.47882909296574, 43.57755598128092],
-            "fixed": false
-          },
-          {
-            "id": "l11.end",
-            "pos": [83.93239309162564, 47.76179660927672],
-            "fixed": false
-          },
-          {
-            "id": "l12.end",
-            "pos": [86.2666674873636, 53.409208845737986],
-            "fixed": false
-          },
-          {
-            "id": "l13.end",
-            "pos": [86.06706625210731, 59.51676656302681],
-            "fixed": false
-          },
-          {
-            "id": "l14.end",
-            "pos": [83.36904018096224, 64.99971807134347],
-            "fixed": false
-          },
-          {
-            "id": "l15.end",
-            "pos": [78.65178054403522, 68.88424679963848],
-            "fixed": false
-          },
-          {
-            "id": "l16.end",
-            "pos": [72.75311083792552, 70.48042900144188],
-            "fixed": false
-          },
-          {
-            "id": "l17.end",
-            "pos": [66.72068255074933, 69.50476979700274],
-            "fixed": false
-          },
-          {
-            "id": "l19.start",
-            "pos": [67.26681883860284, 68.10772464558866],
-            "fixed": false
-          },
-          {
-            "id": "l19.end",
-            "pos": [72.6752028202091, 68.98245358749962],
-            "fixed": false
-          },
-          {
-            "id": "l20.end",
-            "pos": [77.96366531534193, 67.55139368243451],
-            "fixed": false
-          },
-          {
-            "id": "l21.end",
-            "pos": [82.1929325760351, 64.06871275361827],
-            "fixed": false
-          },
-          {
-            "id": "l22.end",
-            "pos": [84.61185250188932, 59.15296312547232],
-            "fixed": false
-          },
-          {
-            "id": "l23.end",
-            "pos": [84.7908053334984, 53.677221723765086],
-            "fixed": false
-          },
-          {
-            "id": "l24.end",
-            "pos": [82.69800759938852, 48.614024546248096],
-            "fixed": false
-          },
-          {
-            "id": "l25.end",
-            "pos": [78.70515711783135, 44.86263639701048],
-            "fixed": false
-          },
-          {
-            "id": "l26.end",
-            "pos": [73.52141645551481, 43.089334177940756],
-            "fixed": false
-          },
-          {
-            "id": "l27.end",
-            "pos": [24.784114634765324, 37.34604146093869],
-            "fixed": false
-          },
-          {
-            "id": "l28.end",
-            "pos": [22.384762319189388, 37.49761526557452],
-            "fixed": false
-          },
-          {
-            "id": "l29.end",
-            "pos": [20.193381881527863, 38.48641146800746],
-            "fixed": false
-          },
-          {
-            "id": "l30.end",
-            "pos": [18.49212715601813, 40.18511641926951],
-            "fixed": false
-          },
-          {
-            "id": "l31.end",
-            "pos": [17.500045249026275, 42.37501131225657],
-            "fixed": false
-          },
-          {
-            "id": "l32.end",
-            "pos": [17.34487286437812, 44.77413358582955],
-            "fixed": false
-          },
-          {
-            "id": "l33.end",
-            "pos": [18.046589409822214, 47.07358135483006],
-            "fixed": false
-          },
-          {
-            "id": "l34.end",
-            "pos": [19.514844524260994, 48.97728644528808],
-            "fixed": false
-          },
-          {
-            "id": "l35.end",
-            "pos": [21.560591247587613, 50.240135009649535],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "l1",
-            "type": "line",
-            "a": 1,
-            "b": 2,
-            "construction": false
-          },
-          {
-            "id": "l2",
-            "type": "line",
-            "a": 2,
-            "b": 3,
-            "construction": false
-          },
-          {
-            "id": "l3",
-            "type": "line",
-            "a": 3,
-            "b": 4,
-            "construction": false
-          },
-          {
-            "id": "l4",
-            "type": "line",
-            "a": 4,
-            "b": 5,
-            "construction": false
-          },
-          {
-            "id": "l5",
-            "type": "line",
-            "a": 5,
-            "b": 6,
-            "construction": false
-          },
-          {
-            "id": "l6",
-            "type": "line",
-            "a": 6,
-            "b": 7,
-            "construction": false
-          },
-          {
-            "id": "l7",
-            "type": "line",
-            "a": 7,
-            "b": 8,
-            "construction": false
-          },
-          {
-            "id": "l8",
-            "type": "line",
-            "a": 8,
-            "b": 9,
-            "construction": false
-          },
-          {
-            "id": "l9",
-            "type": "line",
-            "a": 9,
-            "b": 10,
-            "construction": false
-          },
-          {
-            "id": "l10",
-            "type": "line",
-            "a": 10,
-            "b": 11,
-            "construction": false
-          },
-          {
-            "id": "l11",
-            "type": "line",
-            "a": 11,
-            "b": 12,
-            "construction": false
-          },
-          {
-            "id": "l12",
-            "type": "line",
-            "a": 12,
-            "b": 13,
-            "construction": false
-          },
-          {
-            "id": "l13",
-            "type": "line",
-            "a": 13,
-            "b": 14,
-            "construction": false
-          },
-          {
-            "id": "l14",
-            "type": "line",
-            "a": 14,
-            "b": 15,
-            "construction": false
-          },
-          {
-            "id": "l15",
-            "type": "line",
-            "a": 15,
-            "b": 16,
-            "construction": false
-          },
-          {
-            "id": "l16",
-            "type": "line",
-            "a": 16,
-            "b": 17,
-            "construction": false
-          },
-          {
-            "id": "l17",
-            "type": "line",
-            "a": 17,
-            "b": 18,
-            "construction": false
-          },
-          {
-            "id": "l18",
-            "type": "line",
-            "a": 18,
-            "b": 1,
-            "construction": false
-          },
-          {
-            "id": "l19",
-            "type": "line",
-            "a": 19,
-            "b": 20,
-            "construction": false
-          },
-          {
-            "id": "l20",
-            "type": "line",
-            "a": 20,
-            "b": 21,
-            "construction": false
-          },
-          {
-            "id": "l21",
-            "type": "line",
-            "a": 21,
-            "b": 22,
-            "construction": false
-          },
-          {
-            "id": "l22",
-            "type": "line",
-            "a": 22,
-            "b": 23,
-            "construction": false
-          },
-          {
-            "id": "l23",
-            "type": "line",
-            "a": 23,
-            "b": 24,
-            "construction": false
-          },
-          {
-            "id": "l24",
-            "type": "line",
-            "a": 24,
-            "b": 25,
-            "construction": false
-          },
-          {
-            "id": "l25",
-            "type": "line",
-            "a": 25,
-            "b": 26,
-            "construction": false
-          },
-          {
-            "id": "l26",
-            "type": "line",
-            "a": 26,
-            "b": 27,
-            "construction": false
-          },
-          {
-            "id": "l27",
-            "type": "line",
-            "a": 27,
-            "b": 28,
-            "construction": false
-          },
-          {
-            "id": "l28",
-            "type": "line",
-            "a": 28,
-            "b": 29,
-            "construction": false
-          },
-          {
-            "id": "l29",
-            "type": "line",
-            "a": 29,
-            "b": 30,
-            "construction": false
-          },
-          {
-            "id": "l30",
-            "type": "line",
-            "a": 30,
-            "b": 31,
-            "construction": false
-          },
-          {
-            "id": "l31",
-            "type": "line",
-            "a": 31,
-            "b": 32,
-            "construction": false
-          },
-          {
-            "id": "l32",
-            "type": "line",
-            "a": 32,
-            "b": 33,
-            "construction": false
-          },
-          {
-            "id": "l33",
-            "type": "line",
-            "a": 33,
-            "b": 34,
-            "construction": false
-          },
-          {
-            "id": "l34",
-            "type": "line",
-            "a": 34,
-            "b": 35,
-            "construction": false
-          },
-          {
-            "id": "l35",
-            "type": "line",
-            "a": 35,
-            "b": 36,
-            "construction": false
-          },
-          {
-            "id": "l36",
-            "type": "line",
-            "a": 36,
-            "b": 19,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "l": 36
-        }
-      }
-    },
-    {
-      "id": 318,
-      "name": "F_BeltFeed",
-      "suppressed": false,
-      "body_names": [
-        "Belt_Feed"
-      ],
-      "requested_body_names": [
-        "Belt_Feed"
-      ],
-      "param_names": [
-        "d121"
-      ],
-      "type": "extrude",
-      "sketch": 317,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "6",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "new_body"
     },
     {
       "id": 319,
@@ -4104,330 +3149,6 @@
       "operation": "new_body"
     },
     {
-      "id": 334,
-      "name": "F_LinearRodLower",
-      "suppressed": false,
-      "body_names": [
-        "LinearRod_Lower"
-      ],
-      "requested_body_names": [
-        "LinearRod_Lower"
-      ],
-      "param_names": [
-        "d138",
-        "d139"
-      ],
-      "type": "cylinder",
-      "base": [-119.0, 136.0, 94.0],
-      "axis": [1.0, 0.0, 0.0],
-      "radius": "(7.9 mm) / 2",
-      "height": "238",
-      "operation": "new_body"
-    },
-    {
-      "id": 335,
-      "name": "F_LinearRodUpper",
-      "suppressed": false,
-      "body_names": [
-        "LinearRod_Upper"
-      ],
-      "requested_body_names": [
-        "LinearRod_Upper"
-      ],
-      "param_names": [
-        "d140",
-        "d141"
-      ],
-      "type": "cylinder",
-      "base": [-119.0, 136.0, 124.0],
-      "axis": [1.0, 0.0, 0.0],
-      "radius": "(7.9 mm) / 2",
-      "height": "238",
-      "operation": "new_body"
-    },
-    {
-      "id": 336,
-      "name": "Sk_LM8Lower",
-      "suppressed": false,
-      "param_names": [
-        "d142"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "-98"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "c1.center",
-            "pos": [136.0, 94.0],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 1,
-            "r": 7.5,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 1,
-            "r": 4.05,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 2
-        }
-      }
-    },
-    {
-      "id": 337,
-      "name": "F_LM8Lower",
-      "suppressed": false,
-      "body_names": [
-        "LM8UU_Lower"
-      ],
-      "requested_body_names": [
-        "LM8UU_Lower"
-      ],
-      "param_names": [
-        "d143"
-      ],
-      "type": "extrude",
-      "sketch": 336,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "24",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "new_body"
-    },
-    {
-      "id": 338,
-      "name": "Sk_LM8Upper",
-      "suppressed": false,
-      "param_names": [
-        "d144"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "-98"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "c1.center",
-            "pos": [136.0, 124.0],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 1,
-            "r": 7.5,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 1,
-            "r": 4.05,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 2
-        }
-      }
-    },
-    {
-      "id": 339,
-      "name": "F_LM8Upper",
-      "suppressed": false,
-      "body_names": [
-        "LM8UU_Upper"
-      ],
-      "requested_body_names": [
-        "LM8UU_Upper"
-      ],
-      "param_names": [
-        "d145"
-      ],
-      "type": "extrude",
-      "sketch": 338,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "24",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "new_body"
-    },
-    {
-      "id": 340,
-      "name": "Sk_Carriage",
-      "suppressed": false,
-      "param_names": [
-        "d146"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "-100"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "l1.start",
-            "pos": [126.0, 84.0],
-            "fixed": false
-          },
-          {
-            "id": "l1.end",
-            "pos": [145.2, 84.0],
-            "fixed": false
-          },
-          {
-            "id": "l2.end",
-            "pos": [145.2, 134.0],
-            "fixed": false
-          },
-          {
-            "id": "l3.end",
-            "pos": [126.0, 134.0],
-            "fixed": false
-          },
-          {
-            "id": "c1.center",
-            "pos": [136.0, 94.0],
-            "fixed": false
-          },
-          {
-            "id": "c2.center",
-            "pos": [136.0, 124.0],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "l1",
-            "type": "line",
-            "a": 1,
-            "b": 2,
-            "construction": false
-          },
-          {
-            "id": "l2",
-            "type": "line",
-            "a": 2,
-            "b": 3,
-            "construction": false
-          },
-          {
-            "id": "l3",
-            "type": "line",
-            "a": 3,
-            "b": 4,
-            "construction": false
-          },
-          {
-            "id": "l4",
-            "type": "line",
-            "a": 4,
-            "b": 1,
-            "construction": false
-          },
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 5,
-            "r": 7.65,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 6,
-            "r": 7.65,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 2,
-          "l": 4
-        }
-      }
-    },
-    {
-      "id": 341,
-      "name": "F_CarriageMain",
-      "suppressed": false,
-      "body_names": [
-        "CutterCarriage"
-      ],
-      "requested_body_names": [
-        "CutterCarriage"
-      ],
-      "param_names": [
-        "d147"
-      ],
-      "type": "extrude",
-      "sketch": 340,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "28",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "new_body"
-    },
-    {
       "id": 342,
       "name": "F_CarriageBeltTab",
       "suppressed": false,
@@ -4558,27 +3279,6 @@
         "convention": "total_distance",
         "direction": "positive"
       },
-      "operation": "new_body"
-    },
-    {
-      "id": 347,
-      "name": "F_BladeAxlePin",
-      "suppressed": false,
-      "body_names": [
-        "BladeAxlePin"
-      ],
-      "requested_body_names": [
-        "BladeAxlePin"
-      ],
-      "param_names": [
-        "d158",
-        "d159"
-      ],
-      "type": "cylinder",
-      "base": [-86.0, 118.5, 94.55],
-      "axis": [0.0, 1.0, 0.0],
-      "radius": "(7.9 mm) / 2",
-      "height": "8",
       "operation": "new_body"
     },
     {
@@ -6895,9 +5595,1892 @@
       "width": "9",
       "height": "6.2",
       "operation": "join"
+    },
+    {
+      "id": 407,
+      "name": "LeftPlate_PatchOldMotorCutout",
+      "suppressed": false,
+      "param_names": [
+        "d71",
+        "d72",
+        "d73"
+      ],
+      "participants": [
+        "SidePlate_Left"
+      ],
+      "type": "box",
+      "corner": [-122.0, 6.0, 26.0],
+      "length": "10",
+      "width": "36",
+      "height": "36",
+      "operation": "join"
+    },
+    {
+      "id": 408,
+      "name": "Sk_LeftPlate_DirectM4",
+      "suppressed": false,
+      "param_names": [
+        "d74"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-122.5"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [51.0, 44.0],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [51.0, 66.0],
+            "fixed": false
+          },
+          {
+            "id": "c3.center",
+            "pos": [93.0, 44.0],
+            "fixed": false
+          },
+          {
+            "id": "c4.center",
+            "pos": [93.0, 66.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 2.15,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 2,
+            "r": 2.15,
+            "construction": false
+          },
+          {
+            "id": "c3",
+            "type": "circle",
+            "c": 3,
+            "r": 2.15,
+            "construction": false
+          },
+          {
+            "id": "c4",
+            "type": "circle",
+            "c": 4,
+            "r": 2.15,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 4
+        }
+      }
+    },
+    {
+      "id": 409,
+      "name": "LeftPlate_DirectMountHoles",
+      "suppressed": false,
+      "param_names": [
+        "d75"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 408,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "11",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "cut",
+      "targets": [
+        "SidePlate_Left"
+      ]
+    },
+    {
+      "id": 410,
+      "name": "Sk_FeedMotorMount_U",
+      "suppressed": false,
+      "param_names": [
+        "d76"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XY"
+        },
+        "distance": "34"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [-158.8, 48.0],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [-122.2, 48.0],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [-122.2, 54.0],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [-152.8, 54.0],
+            "fixed": false
+          },
+          {
+            "id": "l4.end",
+            "pos": [-152.8, 90.0],
+            "fixed": false
+          },
+          {
+            "id": "l5.end",
+            "pos": [-122.2, 90.0],
+            "fixed": false
+          },
+          {
+            "id": "l6.end",
+            "pos": [-122.2, 96.0],
+            "fixed": false
+          },
+          {
+            "id": "l7.end",
+            "pos": [-158.8, 96.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 5,
+            "construction": false
+          },
+          {
+            "id": "l5",
+            "type": "line",
+            "a": 5,
+            "b": 6,
+            "construction": false
+          },
+          {
+            "id": "l6",
+            "type": "line",
+            "a": 6,
+            "b": 7,
+            "construction": false
+          },
+          {
+            "id": "l7",
+            "type": "line",
+            "a": 7,
+            "b": 8,
+            "construction": false
+          },
+          {
+            "id": "l8",
+            "type": "line",
+            "a": 8,
+            "b": 1,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "l": 8
+        }
+      }
+    },
+    {
+      "id": 411,
+      "name": "FeedMotorMount_Body",
+      "suppressed": false,
+      "body_names": [
+        "FeedMotorMount"
+      ],
+      "requested_body_names": [
+        "FeedMotorMount"
+      ],
+      "param_names": [
+        "d77"
+      ],
+      "type": "extrude",
+      "sketch": 410,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "44",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 412,
+      "name": "Sk_FeedMotorMount_Nema17",
+      "suppressed": false,
+      "param_names": [
+        "d78"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-159.3"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [72.0, 56.0],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [56.5, 40.5],
+            "fixed": false
+          },
+          {
+            "id": "c3.center",
+            "pos": [56.5, 71.5],
+            "fixed": false
+          },
+          {
+            "id": "c4.center",
+            "pos": [87.5, 40.5],
+            "fixed": false
+          },
+          {
+            "id": "c5.center",
+            "pos": [87.5, 71.5],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 11.3,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 2,
+            "r": 1.7,
+            "construction": false
+          },
+          {
+            "id": "c3",
+            "type": "circle",
+            "c": 3,
+            "r": 1.7,
+            "construction": false
+          },
+          {
+            "id": "c4",
+            "type": "circle",
+            "c": 4,
+            "r": 1.7,
+            "construction": false
+          },
+          {
+            "id": "c5",
+            "type": "circle",
+            "c": 5,
+            "r": 1.7,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 5
+        }
+      }
+    },
+    {
+      "id": 413,
+      "name": "FeedMotorMount_Nema17Holes",
+      "suppressed": false,
+      "param_names": [
+        "d79"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 412,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "7",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "cut",
+      "targets": [
+        "FeedMotorMount"
+      ]
+    },
+    {
+      "id": 414,
+      "name": "Sk_FeedMotorMount_M4",
+      "suppressed": false,
+      "param_names": [
+        "d80"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-121.8"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [51.0, 44.0],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [51.0, 66.0],
+            "fixed": false
+          },
+          {
+            "id": "c3.center",
+            "pos": [93.0, 44.0],
+            "fixed": false
+          },
+          {
+            "id": "c4.center",
+            "pos": [93.0, 66.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 2.0,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 2,
+            "r": 2.0,
+            "construction": false
+          },
+          {
+            "id": "c3",
+            "type": "circle",
+            "c": 3,
+            "r": 2.0,
+            "construction": false
+          },
+          {
+            "id": "c4",
+            "type": "circle",
+            "c": 4,
+            "r": 2.0,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 4
+        }
+      }
+    },
+    {
+      "id": 415,
+      "name": "FeedMotorMount_SideHoles",
+      "suppressed": false,
+      "param_names": [
+        "d81"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 414,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "10.5",
+        "convention": "total_distance",
+        "direction": "negative"
+      },
+      "operation": "cut",
+      "targets": [
+        "FeedMotorMount"
+      ]
+    },
+    {
+      "id": 416,
+      "name": "Sk_Coupler_8mm",
+      "suppressed": false,
+      "param_names": [
+        "d82"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-138.3"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [72.0, 56.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 9.5,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 1,
+            "r": 4.05,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2
+        }
+      }
+    },
+    {
+      "id": 417,
+      "name": "Coupler_RightHalf",
+      "suppressed": false,
+      "body_names": [
+        "Coupler_5x8"
+      ],
+      "requested_body_names": [
+        "Coupler_5x8"
+      ],
+      "param_names": [
+        "d83"
+      ],
+      "type": "extrude",
+      "sketch": 416,
+      "profiles": {
+        "type": "drawn_material"
+      },
+      "extent": {
+        "distance": "12.8",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 418,
+      "name": "Sk_Coupler_5mm",
+      "suppressed": false,
+      "param_names": [
+        "d84"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-150.5"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [72.0, 56.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 9.5,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 1,
+            "r": 2.55,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2
+        }
+      }
+    },
+    {
+      "id": 419,
+      "name": "Coupler_LeftHalf",
+      "suppressed": false,
+      "param_names": [
+        "d85"
+      ],
+      "type": "extrude",
+      "sketch": 418,
+      "profiles": {
+        "type": "drawn_material"
+      },
+      "extent": {
+        "distance": "12.4",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "join",
+      "targets": [
+        "Coupler_5x8"
+      ]
+    },
+    {
+      "id": 420,
+      "name": "F_MotorFeedDirectBody",
+      "suppressed": false,
+      "body_names": [
+        "Motor_Feed"
+      ],
+      "requested_body_names": [
+        "Motor_Feed"
+      ],
+      "param_names": [
+        "d86",
+        "d87",
+        "d88"
+      ],
+      "type": "box",
+      "corner": [-199.0, 51.0, 35.0],
+      "length": "40",
+      "width": "42",
+      "height": "42",
+      "operation": "new_body"
+    },
+    {
+      "id": 421,
+      "name": "F_MotorFeedDirectBoss",
+      "suppressed": false,
+      "param_names": [
+        "d89",
+        "d90"
+      ],
+      "participants": [
+        "Motor_Feed"
+      ],
+      "type": "cylinder",
+      "base": [-160.0, 72.0, 56.0],
+      "axis": [1.0, 0.0, 0.0],
+      "radius": "(22 mm) / 2",
+      "height": "3.2",
+      "operation": "join"
+    },
+    {
+      "id": 422,
+      "name": "F_MotorFeedDirectShaft",
+      "suppressed": false,
+      "param_names": [
+        "d91",
+        "d92"
+      ],
+      "participants": [
+        "Motor_Feed"
+      ],
+      "type": "cylinder",
+      "base": [-160.0, 72.0, 56.0],
+      "axis": [1.0, 0.0, 0.0],
+      "radius": "(4.9 mm) / 2",
+      "height": "21.5",
+      "operation": "join"
+    },
+    {
+      "id": 452,
+      "name": "SidePlate_Left_TrimHardStop",
+      "suppressed": false,
+      "param_names": [
+        "d101",
+        "d102",
+        "d103"
+      ],
+      "participants": [
+        "SidePlate_Left"
+      ],
+      "name_kept_by": [],
+      "type": "box",
+      "corner": [-112.5, 128.5, 113.5],
+      "length": "13",
+      "width": "15",
+      "height": "2",
+      "operation": "cut"
+    },
+    {
+      "id": 453,
+      "name": "SidePlate_Left_PatchLowRod",
+      "suppressed": false,
+      "param_names": [
+        "d108",
+        "d109",
+        "d110"
+      ],
+      "participants": [
+        "SidePlate_Left"
+      ],
+      "type": "box",
+      "corner": [-122.0, 128.0, 86.0],
+      "length": "10",
+      "width": "16",
+      "height": "16",
+      "operation": "join"
+    },
+    {
+      "id": 454,
+      "name": "SidePlate_Left_PatchHighRod",
+      "suppressed": false,
+      "param_names": [
+        "d111",
+        "d112",
+        "d113"
+      ],
+      "participants": [
+        "SidePlate_Left"
+      ],
+      "type": "box",
+      "corner": [-122.0, 128.0, 116.0],
+      "length": "10",
+      "width": "16",
+      "height": "16",
+      "operation": "join"
+    },
+    {
+      "id": 456,
+      "name": "SidePlate_Right_TrimHardStop",
+      "suppressed": false,
+      "param_names": [
+        "d116",
+        "d117",
+        "d118"
+      ],
+      "participants": [
+        "SidePlate_Right"
+      ],
+      "name_kept_by": [],
+      "type": "box",
+      "corner": [99.8, 128.5, 113.5],
+      "length": "13",
+      "width": "15",
+      "height": "2",
+      "operation": "cut"
+    },
+    {
+      "id": 457,
+      "name": "SidePlate_Right_PatchLowRod",
+      "suppressed": false,
+      "param_names": [
+        "d119",
+        "d120",
+        "d121"
+      ],
+      "participants": [
+        "SidePlate_Right"
+      ],
+      "type": "box",
+      "corner": [112.0, 128.0, 86.0],
+      "length": "10",
+      "width": "16",
+      "height": "16",
+      "operation": "join"
+    },
+    {
+      "id": 458,
+      "name": "SidePlate_Right_PatchHighRod",
+      "suppressed": false,
+      "param_names": [
+        "d138",
+        "d139",
+        "d140"
+      ],
+      "participants": [
+        "SidePlate_Right"
+      ],
+      "type": "box",
+      "corner": [112.0, 128.0, 116.0],
+      "length": "10",
+      "width": "16",
+      "height": "16",
+      "operation": "join"
+    },
+    {
+      "id": 468,
+      "name": "CutterCarriage_UpperNeck",
+      "suppressed": false,
+      "param_names": [
+        "d192",
+        "d193",
+        "d194"
+      ],
+      "participants": [
+        "CutterCarriage"
+      ],
+      "type": "box",
+      "corner": [-100.0, 121.0, 135.5],
+      "length": "28",
+      "width": "3.3",
+      "height": "12.5",
+      "operation": "join"
+    },
+    {
+      "id": 469,
+      "name": "CutterCarriage_SpringCap",
+      "suppressed": false,
+      "param_names": [
+        "d195",
+        "d196",
+        "d197"
+      ],
+      "participants": [
+        "CutterCarriage"
+      ],
+      "type": "box",
+      "corner": [-100.0, 115.5, 132.0],
+      "length": "28",
+      "width": "12.3",
+      "height": "4.8",
+      "operation": "join"
+    },
+    {
+      "id": 470,
+      "name": "CutterCarriage_GuideBack",
+      "suppressed": false,
+      "param_names": [
+        "d198",
+        "d199",
+        "d200"
+      ],
+      "participants": [
+        "CutterCarriage"
+      ],
+      "type": "box",
+      "corner": [-100.0, 124.8, 84.0],
+      "length": "28",
+      "width": "3",
+      "height": "49",
+      "operation": "join"
+    },
+    {
+      "id": 471,
+      "name": "CutterCarriage_CheekL",
+      "suppressed": false,
+      "param_names": [
+        "d201",
+        "d202",
+        "d203"
+      ],
+      "participants": [
+        "CutterCarriage"
+      ],
+      "type": "box",
+      "corner": [-100.0, 121.0, 84.0],
+      "length": "5.8",
+      "width": "6.8",
+      "height": "49",
+      "operation": "join"
+    },
+    {
+      "id": 472,
+      "name": "CutterCarriage_CheekR",
+      "suppressed": false,
+      "param_names": [
+        "d204",
+        "d205",
+        "d206"
+      ],
+      "participants": [
+        "CutterCarriage"
+      ],
+      "type": "box",
+      "corner": [-77.8, 121.0, 84.0],
+      "length": "5.8",
+      "width": "6.8",
+      "height": "49",
+      "operation": "join"
+    },
+    {
+      "id": 473,
+      "name": "CutterCarriage_HardStopBumper",
+      "suppressed": false,
+      "param_names": [
+        "d207",
+        "d208",
+        "d209"
+      ],
+      "participants": [
+        "CutterCarriage"
+      ],
+      "type": "box",
+      "corner": [-100.0, 125.0, 105.0],
+      "length": "28",
+      "width": "16",
+      "height": "7.5",
+      "operation": "join"
+    },
+    {
+      "id": 474,
+      "name": "CutterCarriage_BeltClamp",
+      "suppressed": false,
+      "param_names": [
+        "d210",
+        "d211",
+        "d212"
+      ],
+      "participants": [
+        "CutterCarriage"
+      ],
+      "type": "box",
+      "corner": [-92.0, 125.0, 105.0],
+      "length": "12",
+      "width": "21",
+      "height": "7.5",
+      "operation": "join"
+    },
+    {
+      "id": 477,
+      "name": "BladeHolder_SpringShelf",
+      "suppressed": false,
+      "param_names": [
+        "d215",
+        "d216",
+        "d217"
+      ],
+      "participants": [
+        "BladeHolder"
+      ],
+      "type": "box",
+      "corner": [-94.0, 115.8, 117.5],
+      "length": "16",
+      "width": "8.8",
+      "height": "3",
+      "operation": "join"
+    },
+    {
+      "id": 481,
+      "name": "SidePlate_Left_MGN12Pocket",
+      "suppressed": false,
+      "param_names": [
+        "d114",
+        "d115",
+        "d141"
+      ],
+      "participants": [
+        "SidePlate_Left"
+      ],
+      "name_kept_by": [],
+      "type": "box",
+      "corner": [-123.0, 131.8, 115.8],
+      "length": "12",
+      "width": "12.4",
+      "height": "8.4",
+      "operation": "cut"
+    },
+    {
+      "id": 482,
+      "name": "SidePlate_Left_MGN12ClampM3",
+      "suppressed": false,
+      "param_names": [
+        "d142",
+        "d143"
+      ],
+      "participants": [
+        "SidePlate_Left"
+      ],
+      "name_kept_by": [],
+      "type": "cylinder",
+      "base": [-117.0, 138.0, 123.5],
+      "axis": [0.0, 0.0, 1.0],
+      "radius": "(3 mm) / 2",
+      "height": "11.5",
+      "operation": "cut"
+    },
+    {
+      "id": 483,
+      "name": "SidePlate_Right_MGN12Pocket",
+      "suppressed": false,
+      "param_names": [
+        "d144",
+        "d145",
+        "d146"
+      ],
+      "participants": [
+        "SidePlate_Right"
+      ],
+      "name_kept_by": [],
+      "type": "box",
+      "corner": [111.0, 131.8, 115.8],
+      "length": "12",
+      "width": "12.4",
+      "height": "8.4",
+      "operation": "cut"
+    },
+    {
+      "id": 484,
+      "name": "SidePlate_Right_MGN12ClampM3",
+      "suppressed": false,
+      "param_names": [
+        "d147",
+        "d158"
+      ],
+      "participants": [
+        "SidePlate_Right"
+      ],
+      "name_kept_by": [],
+      "type": "cylinder",
+      "base": [117.0, 138.0, 123.5],
+      "axis": [0.0, 0.0, 1.0],
+      "radius": "(3 mm) / 2",
+      "height": "11.5",
+      "operation": "cut"
+    },
+    {
+      "id": 485,
+      "name": "Sk_MGN12_Rail",
+      "suppressed": false,
+      "param_names": [
+        "d159"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-121"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [132.0, 116.0],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [144.0, 116.0],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [144.0, 118.8],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [143.0, 119.6],
+            "fixed": false
+          },
+          {
+            "id": "l4.end",
+            "pos": [143.0, 121.0],
+            "fixed": false
+          },
+          {
+            "id": "l5.end",
+            "pos": [144.0, 121.8],
+            "fixed": false
+          },
+          {
+            "id": "l6.end",
+            "pos": [144.0, 124.0],
+            "fixed": false
+          },
+          {
+            "id": "l7.end",
+            "pos": [132.0, 124.0],
+            "fixed": false
+          },
+          {
+            "id": "l8.end",
+            "pos": [132.0, 121.8],
+            "fixed": false
+          },
+          {
+            "id": "l9.end",
+            "pos": [133.0, 121.0],
+            "fixed": false
+          },
+          {
+            "id": "l10.end",
+            "pos": [133.0, 119.6],
+            "fixed": false
+          },
+          {
+            "id": "l11.end",
+            "pos": [132.0, 118.8],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 5,
+            "construction": false
+          },
+          {
+            "id": "l5",
+            "type": "line",
+            "a": 5,
+            "b": 6,
+            "construction": false
+          },
+          {
+            "id": "l6",
+            "type": "line",
+            "a": 6,
+            "b": 7,
+            "construction": false
+          },
+          {
+            "id": "l7",
+            "type": "line",
+            "a": 7,
+            "b": 8,
+            "construction": false
+          },
+          {
+            "id": "l8",
+            "type": "line",
+            "a": 8,
+            "b": 9,
+            "construction": false
+          },
+          {
+            "id": "l9",
+            "type": "line",
+            "a": 9,
+            "b": 10,
+            "construction": false
+          },
+          {
+            "id": "l10",
+            "type": "line",
+            "a": 10,
+            "b": 11,
+            "construction": false
+          },
+          {
+            "id": "l11",
+            "type": "line",
+            "a": 11,
+            "b": 12,
+            "construction": false
+          },
+          {
+            "id": "l12",
+            "type": "line",
+            "a": 12,
+            "b": 1,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "l": 12
+        }
+      }
+    },
+    {
+      "id": 486,
+      "name": "MGN12_Rail_Ext",
+      "suppressed": false,
+      "body_names": [
+        "MGN12_Rail"
+      ],
+      "requested_body_names": [
+        "MGN12_Rail"
+      ],
+      "param_names": [
+        "d191"
+      ],
+      "type": "extrude",
+      "sketch": 485,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "242",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 487,
+      "name": "Sk_MGN12H_Block",
+      "suppressed": false,
+      "param_names": [
+        "d213"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-108.7"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [124.5, 119.0],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [131.8, 119.0],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [131.8, 124.2],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [144.2, 124.2],
+            "fixed": false
+          },
+          {
+            "id": "l4.end",
+            "pos": [144.2, 119.0],
+            "fixed": false
+          },
+          {
+            "id": "l5.end",
+            "pos": [151.5, 119.0],
+            "fixed": false
+          },
+          {
+            "id": "l6.end",
+            "pos": [151.5, 129.0],
+            "fixed": false
+          },
+          {
+            "id": "l7.end",
+            "pos": [124.5, 129.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 5,
+            "construction": false
+          },
+          {
+            "id": "l5",
+            "type": "line",
+            "a": 5,
+            "b": 6,
+            "construction": false
+          },
+          {
+            "id": "l6",
+            "type": "line",
+            "a": 6,
+            "b": 7,
+            "construction": false
+          },
+          {
+            "id": "l7",
+            "type": "line",
+            "a": 7,
+            "b": 8,
+            "construction": false
+          },
+          {
+            "id": "l8",
+            "type": "line",
+            "a": 8,
+            "b": 1,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "l": 8
+        }
+      }
+    },
+    {
+      "id": 488,
+      "name": "MGN12H_Block_Ext",
+      "suppressed": false,
+      "body_names": [
+        "MGN12H_Block"
+      ],
+      "requested_body_names": [
+        "MGN12H_Block"
+      ],
+      "param_names": [
+        "d214"
+      ],
+      "type": "extrude",
+      "sketch": 487,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "45.4",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 489,
+      "name": "Sk_Carriage_TopPlate",
+      "suppressed": false,
+      "param_names": [
+        "d218"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XY"
+        },
+        "distance": "129.2"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [-108.7, 115.5],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [-63.3, 115.5],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [-63.3, 151.5],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [-108.7, 151.5],
+            "fixed": false
+          },
+          {
+            "id": "c1.center",
+            "pos": [-96.0, 128.0],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [-96.0, 148.0],
+            "fixed": false
+          },
+          {
+            "id": "c3.center",
+            "pos": [-76.0, 128.0],
+            "fixed": false
+          },
+          {
+            "id": "c4.center",
+            "pos": [-76.0, 148.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 1,
+            "construction": false
+          },
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 5,
+            "r": 1.7,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 6,
+            "r": 1.7,
+            "construction": false
+          },
+          {
+            "id": "c3",
+            "type": "circle",
+            "c": 7,
+            "r": 1.7,
+            "construction": false
+          },
+          {
+            "id": "c4",
+            "type": "circle",
+            "c": 8,
+            "r": 1.7,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 4,
+          "l": 4
+        }
+      }
+    },
+    {
+      "id": 490,
+      "name": "CutterCarriage_TopPlate",
+      "suppressed": false,
+      "body_names": [
+        "CutterCarriage"
+      ],
+      "requested_body_names": [
+        "CutterCarriage"
+      ],
+      "param_names": [
+        "d219"
+      ],
+      "type": "extrude",
+      "sketch": 489,
+      "profiles": {
+        "type": "drawn_material"
+      },
+      "extent": {
+        "distance": "6",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 491,
+      "name": "CutterCarriage_CheekL",
+      "suppressed": false,
+      "param_names": [
+        "d220",
+        "d221",
+        "d222"
+      ],
+      "participants": [
+        "CutterCarriage"
+      ],
+      "type": "box",
+      "corner": [-100.0, 121.0, 84.0],
+      "length": "5.8",
+      "width": "3.3",
+      "height": "45.5",
+      "operation": "join"
+    },
+    {
+      "id": 492,
+      "name": "CutterCarriage_CheekR",
+      "suppressed": false,
+      "param_names": [
+        "d223",
+        "d224",
+        "d225"
+      ],
+      "participants": [
+        "CutterCarriage"
+      ],
+      "type": "box",
+      "corner": [-77.8, 121.0, 84.0],
+      "length": "5.8",
+      "width": "3.3",
+      "height": "45.5",
+      "operation": "join"
+    },
+    {
+      "id": 493,
+      "name": "CutterCarriage_GuideBack",
+      "suppressed": false,
+      "param_names": [
+        "d226",
+        "d227",
+        "d228"
+      ],
+      "participants": [
+        "CutterCarriage"
+      ],
+      "type": "box",
+      "corner": [-100.0, 124.2, 84.0],
+      "length": "28",
+      "width": "3.6",
+      "height": "34.4",
+      "operation": "join"
+    },
+    {
+      "id": 494,
+      "name": "CutterCarriage_HardStopBumper",
+      "suppressed": false,
+      "param_names": [
+        "d229",
+        "d230",
+        "d231"
+      ],
+      "participants": [
+        "CutterCarriage"
+      ],
+      "type": "box",
+      "corner": [-100.0, 125.0, 105.0],
+      "length": "28",
+      "width": "16",
+      "height": "7.5",
+      "operation": "join"
+    },
+    {
+      "id": 495,
+      "name": "CutterCarriage_BeltClamp",
+      "suppressed": false,
+      "param_names": [
+        "d232",
+        "d233",
+        "d234"
+      ],
+      "participants": [
+        "CutterCarriage"
+      ],
+      "type": "box",
+      "corner": [-92.0, 125.0, 105.0],
+      "length": "12",
+      "width": "21",
+      "height": "7.5",
+      "operation": "join"
+    },
+    {
+      "id": 496,
+      "name": "Sk_BladeHolder",
+      "suppressed": false,
+      "param_names": [
+        "d235"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XZ"
+        },
+        "distance": "121"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [-94.0, -86.0],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [-78.0, -86.0],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [-78.0, -120.5],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [-94.0, -120.5],
+            "fixed": false
+          },
+          {
+            "id": "c1.center",
+            "pos": [-86.0, -94.55],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 1,
+            "construction": false
+          },
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 5,
+            "r": 4.1,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 1,
+          "l": 4
+        }
+      }
+    },
+    {
+      "id": 497,
+      "name": "BladeHolder_Slider",
+      "suppressed": false,
+      "body_names": [
+        "BladeHolder"
+      ],
+      "requested_body_names": [
+        "BladeHolder"
+      ],
+      "param_names": [
+        "d236"
+      ],
+      "type": "extrude",
+      "sketch": 496,
+      "profiles": {
+        "type": "drawn_material"
+      },
+      "extent": {
+        "distance": "3",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 498,
+      "name": "BladeHolder_SpringShelf",
+      "suppressed": false,
+      "param_names": [
+        "d237",
+        "d238",
+        "d239"
+      ],
+      "participants": [
+        "BladeHolder"
+      ],
+      "type": "box",
+      "corner": [-94.0, 115.8, 117.5],
+      "length": "16",
+      "width": "8.2",
+      "height": "3",
+      "operation": "join"
+    },
+    {
+      "id": 499,
+      "name": "Sk_BladeSpring",
+      "suppressed": false,
+      "param_names": [
+        "d240"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XY"
+        },
+        "distance": "120.7"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [-86.0, 119.8],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 4.0,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 1,
+            "r": 2.8,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2
+        }
+      }
+    },
+    {
+      "id": 500,
+      "name": "BladeSpring_Coil",
+      "suppressed": false,
+      "body_names": [
+        "BladeSpring"
+      ],
+      "requested_body_names": [
+        "BladeSpring"
+      ],
+      "param_names": [
+        "d241"
+      ],
+      "type": "extrude",
+      "sketch": 499,
+      "profiles": {
+        "type": "drawn_material"
+      },
+      "extent": {
+        "distance": "8.3",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 501,
+      "name": "F_BladeAxlePin",
+      "suppressed": false,
+      "body_names": [
+        "BladeAxlePin"
+      ],
+      "requested_body_names": [
+        "BladeAxlePin"
+      ],
+      "param_names": [
+        "d242",
+        "d243"
+      ],
+      "type": "cylinder",
+      "base": [-86.0, 118.5, 94.55],
+      "axis": [0.0, 1.0, 0.0],
+      "radius": "(7.9 mm) / 2",
+      "height": "5.5",
+      "operation": "new_body"
     }
   ],
-  "next_id": 391,
+  "next_id": 502,
   "deleted_feature_names": {
     "178": "ElectronicsTray_Floor",
     "179": "Bezel_Sk",
@@ -6945,19 +7528,67 @@
     "221": "Stand_CoreCone_Right_PlugJoin",
     "222": "Sk_FoamRoll_S2599",
     "223": "Ref_FoamRoll_S2599_Extrude",
-    "374": "ElectronicsTray_FrontCover"
+    "302": "F_MotorFeedBody",
+    "305": "Sk_PulleyFM_FA",
+    "306": "F_FM_FA",
+    "307": "Sk_PulleyFM_W",
+    "308": "F_FM_W",
+    "309": "Sk_PulleyFM_FB",
+    "310": "F_FM_FB",
+    "311": "Sk_PulleyFR_FA",
+    "312": "F_FR_FA",
+    "313": "Sk_PulleyFR_W",
+    "314": "F_FR_W",
+    "315": "Sk_PulleyFR_FB",
+    "316": "F_FR_FB",
+    "317": "Sk_BeltFeed",
+    "318": "F_BeltFeed",
+    "334": "F_LinearRodLower",
+    "335": "F_LinearRodUpper",
+    "336": "Sk_LM8Lower",
+    "337": "F_LM8Lower",
+    "338": "Sk_LM8Upper",
+    "339": "F_LM8Upper",
+    "340": "Sk_Carriage",
+    "341": "F_CarriageMain",
+    "347": "F_BladeAxlePin",
+    "374": "ElectronicsTray_FrontCover",
+    "455": "SidePlate_Left_GantryM5",
+    "459": "SidePlate_Right_GantryM5",
+    "460": "Sk_Extrusion_Gantry",
+    "461": "Extrusion_Gantry_Ext",
+    "462": "Sk_MGN12_Rail",
+    "463": "MGN12_Rail_Ext",
+    "464": "Sk_MGN12H_Block",
+    "465": "MGN12H_Block_Ext",
+    "466": "Sk_Carriage_TopPlate",
+    "467": "CutterCarriage_TopPlate",
+    "475": "Sk_BladeHolder",
+    "476": "BladeHolder_Slider",
+    "478": "Sk_BladeSpring",
+    "479": "BladeSpring_Coil",
+    "480": "F_BladeAxlePin"
   },
   "next_component_color_index": 0,
   "print_faces": {
+    "BladeHolder": {
+      "body": "BladeHolder",
+      "origin_feature": 497,
+      "name": "F497:top",
+      "point": [-65.08372344321293, 124.0, 124.16627655678707],
+      "certificate": {
+        "kind": "lineage"
+      }
+    },
     "CutterCarriage": {
       "body": "CutterCarriage",
-      "origin_feature": 341,
-      "name": "F341:cap:low:9a1244d13efa3e9d52c1ea8436b76f345b8e43cd23e1460dc6c0ad8b649fc661",
-      "point": [-100.0, 0.0, 0.0],
+      "origin_feature": 490,
+      "name": "F490:cap:high:1dc1d5caf4c7c5deb00f38b889afd865a663438152044a43e9f6c48b1e35553d",
+      "point": [0.0, 0.0, 135.2],
       "certificate": {
         "kind": "extrude_cap",
-        "sketch": 340,
-        "high": false,
+        "sketch": 489,
+        "high": true,
         "outer": [
           "l1",
           "l2",
@@ -6970,6 +7601,12 @@
           ],
           [
             "c2"
+          ],
+          [
+            "c3"
+          ],
+          [
+            "c4"
           ]
         ]
       }
@@ -6990,6 +7627,28 @@
       "point": [126.52048003769023, 64.87951996230977, 20.1],
       "certificate": {
         "kind": "lineage"
+      }
+    },
+    "FeedMotorMount": {
+      "body": "FeedMotorMount",
+      "origin_feature": 411,
+      "name": "F411:cap:low:cb08b3de06c6e86a8cf1f9ae705c52c99d60702b4cf0795e3ed4a3f4e12a5483",
+      "point": [0.0, 0.0, 34.0],
+      "certificate": {
+        "kind": "extrude_cap",
+        "sketch": 410,
+        "high": false,
+        "outer": [
+          "l1",
+          "l2",
+          "l3",
+          "l4",
+          "l5",
+          "l6",
+          "l7",
+          "l8"
+        ],
+        "holes": []
       }
     },
     "FrontCutDeck": {
@@ -7092,152 +7751,19 @@
     "SidePlate_Left": {
       "body": "SidePlate_Left",
       "origin_feature": 159,
-      "name": "F159:cap:low:f01fbd7c04e80aefc66abe41ec4b2d27e0c0c4e6e0b19697cf8846de4b2c9767",
-      "point": [-122.0, 0.0, 0.0],
+      "name": "F159:start",
+      "point": [-122.0, 192.94428463069136, -46.94428463069134],
       "certificate": {
-        "kind": "extrude_cap",
-        "sketch": 158,
-        "high": false,
-        "outer": [
-          "l1",
-          "l2",
-          "l3",
-          "l4",
-          "l5",
-          "l6",
-          "l7",
-          "l8"
-        ],
-        "holes": [
-          [
-            "c1"
-          ],
-          [
-            "c10"
-          ],
-          [
-            "c11"
-          ],
-          [
-            "c12"
-          ],
-          [
-            "c13"
-          ],
-          [
-            "c14"
-          ],
-          [
-            "c15"
-          ],
-          [
-            "c16"
-          ],
-          [
-            "c2"
-          ],
-          [
-            "c3"
-          ],
-          [
-            "c4"
-          ],
-          [
-            "c5"
-          ],
-          [
-            "c6"
-          ],
-          [
-            "c7"
-          ],
-          [
-            "c8"
-          ],
-          [
-            "c9"
-          ],
-          [
-            "l10",
-            "l11",
-            "l12",
-            "l9"
-          ],
-          [
-            "l13",
-            "l14",
-            "l15",
-            "l16"
-          ]
-        ]
+        "kind": "lineage"
       }
     },
     "SidePlate_Right": {
       "body": "SidePlate_Right",
       "origin_feature": 165,
-      "name": "F165:cap:high:405f70a6424cffe0605b2b9bfe35747679291f31e7a57a11099f8793e1de79b6",
-      "point": [122.0, 0.0, 0.0],
+      "name": "F165:top",
+      "point": [122.0, 192.94428463069136, -46.94428463069134],
       "certificate": {
-        "kind": "extrude_cap",
-        "sketch": 164,
-        "high": true,
-        "outer": [
-          "l1",
-          "l2",
-          "l3",
-          "l4",
-          "l5",
-          "l6",
-          "l7",
-          "l8"
-        ],
-        "holes": [
-          [
-            "c1"
-          ],
-          [
-            "c10"
-          ],
-          [
-            "c11"
-          ],
-          [
-            "c2"
-          ],
-          [
-            "c3"
-          ],
-          [
-            "c4"
-          ],
-          [
-            "c5"
-          ],
-          [
-            "c6"
-          ],
-          [
-            "c7"
-          ],
-          [
-            "c8"
-          ],
-          [
-            "c9"
-          ],
-          [
-            "l10",
-            "l11",
-            "l12",
-            "l9"
-          ],
-          [
-            "l13",
-            "l14",
-            "l15",
-            "l16"
-          ]
-        ]
+        "kind": "lineage"
       }
     }
   },
@@ -7303,23 +7829,43 @@
           "dielectric_ior": 1.5
         }
       },
-      "Belt_Feed": {
-        "name": "Custom",
-        "color": [32, 35, 40],
-        "opacity": 1.0,
-        "pbr": {
-          "metallic": 0.0,
-          "roughness": 0.85,
-          "dielectric_ior": 1.5
-        }
-      },
       "BladeAxlePin": {
         "name": "Custom",
         "color": [207, 214, 222],
         "opacity": 1.0,
         "pbr": {
-          "metallic": 0.95,
-          "roughness": 0.18,
+          "metallic": 0.92,
+          "roughness": 0.2,
+          "dielectric_ior": 1.5
+        }
+      },
+      "BladeHolder": {
+        "name": "Custom",
+        "color": [245, 158, 11],
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.45,
+          "dielectric_ior": 1.5
+        }
+      },
+      "BladeSpring": {
+        "name": "Custom",
+        "color": [173, 181, 189],
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.85,
+          "roughness": 0.3,
+          "dielectric_ior": 1.5
+        }
+      },
+      "Coupler_5x8": {
+        "name": "Custom",
+        "color": [196, 204, 212],
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.85,
+          "roughness": 0.25,
           "dielectric_ior": 1.5
         }
       },
@@ -7400,6 +7946,16 @@
         "pbr": {
           "metallic": 0.85,
           "roughness": 0.35,
+          "dielectric_ior": 1.5
+        }
+      },
+      "FeedMotorMount": {
+        "name": "Custom",
+        "color": [54, 60, 68],
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.55,
           "dielectric_ior": 1.5
         }
       },
@@ -7503,43 +8059,23 @@
           "dielectric_ior": 1.5
         }
       },
-      "LM8UU_Lower": {
+      "MGN12H_Block": {
         "name": "Custom",
-        "color": [173, 181, 189],
+        "color": [45, 106, 79],
         "opacity": 1.0,
         "pbr": {
-          "metallic": 0.8,
-          "roughness": 0.3,
+          "metallic": 0.4,
+          "roughness": 0.4,
           "dielectric_ior": 1.5
         }
       },
-      "LM8UU_Upper": {
-        "name": "Custom",
-        "color": [173, 181, 189],
-        "opacity": 1.0,
-        "pbr": {
-          "metallic": 0.8,
-          "roughness": 0.3,
-          "dielectric_ior": 1.5
-        }
-      },
-      "LinearRod_Lower": {
+      "MGN12_Rail": {
         "name": "Custom",
         "color": [207, 214, 222],
         "opacity": 1.0,
         "pbr": {
-          "metallic": 0.95,
-          "roughness": 0.18,
-          "dielectric_ior": 1.5
-        }
-      },
-      "LinearRod_Upper": {
-        "name": "Custom",
-        "color": [207, 214, 222],
-        "opacity": 1.0,
-        "pbr": {
-          "metallic": 0.95,
-          "roughness": 0.18,
+          "metallic": 0.92,
+          "roughness": 0.2,
           "dielectric_ior": 1.5
         }
       },
@@ -7574,26 +8110,6 @@
         }
       },
       "Pulley_CutterIdler_20T": {
-        "name": "Custom",
-        "color": [173, 181, 189],
-        "opacity": 1.0,
-        "pbr": {
-          "metallic": 0.8,
-          "roughness": 0.3,
-          "dielectric_ior": 1.5
-        }
-      },
-      "Pulley_FeedMotor_20T": {
-        "name": "Custom",
-        "color": [173, 181, 189],
-        "opacity": 1.0,
-        "pbr": {
-          "metallic": 0.8,
-          "roughness": 0.3,
-          "dielectric_ior": 1.5
-        }
-      },
-      "Pulley_FeedRoller_40T": {
         "name": "Custom",
         "color": [173, 181, 189],
         "opacity": 1.0,

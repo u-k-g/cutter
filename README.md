@@ -25,7 +25,7 @@ The cutter axis uses TMC2209 StallGuard sensorless homing against integral print
 
 ## CAD source
 
-The 40-body SolidCraft assembly is stored as plain JSON in [cad/foam_cutter.json](cad/foam_cutter.json). All 11 printed parts carry flat print-face metadata for zero-support slicer export.
+The 39-body SolidCraft assembly is stored as plain JSON in [cad/foam_cutter.json](cad/foam_cutter.json). All 13 printed parts carry flat print-face metadata for zero-support slicer export.
 
 ## Controller
 
@@ -53,43 +53,43 @@ The 40-body SolidCraft assembly is stored as plain JSON in [cad/foam_cutter.json
 | --- | --- | --- | --- |
 | BIGTREETECH SKR Pico V1.0 | 1 | RP2040, USB-C, 4x TMC2209 | Motion controller |
 | 12 V or 24 V DC power supply | 1 | >= 2 A | Controller and stepper power |
-| 2020 aluminum extrusion | 2 | 224 mm | Frame rails |
-| NEMA 17 stepper | 1 | 40 mm body | Feed drive |
-| NEMA 17 stepper | 1 | 34 mm body | Cutter drive |
+| 2020 aluminum extrusion | 2 | 224 mm (cut from Ender 3) | Front and rear base rails |
+| MGN12 linear rail + MGN12H block | 1 | 242 mm rail length, pocketed directly into side plates and clamped with 2x top M3 screws | Cutter linear gantry |
+| NEMA 17 stepper | 1 | 40 mm body (Ender 3 extruder motor) | Direct-drive pinch roller feed |
+| NEMA 17 stepper | 1 | 34 mm body (Ender 3 X/Y/Z motor) | Cutter belt drive |
 | 608ZZ bearing | 4 | 22x8x7 mm | Pinch rollers |
-| LM8UU linear bearing | 2 | 15x8x24 mm | Cutter carriage |
-| Hardened steel smooth rod | 2 | 8 mm diameter, 238 mm long | Cutter gantry |
-| Steel drive shaft | 1 | 8 mm diameter, 257 mm long | Pinch roller drive |
-| Steel idler shaft | 1 | 8 mm diameter, 240 mm long | Pinch roller idler |
+| Steel drive shaft | 1 | 8 mm (or 5/16 inch, 7.94 mm) x 257 mm | Pinch roller drive |
+| Steel idler shaft | 1 | 8 mm (or 5/16 inch, 7.94 mm) x 240 mm | Pinch roller idler |
 | TPU or rubber drive sleeve | 1 | 32 mm OD, 160 mm wide | Pinch roller drive |
 | TPU or rubber idler sleeve | 1 | 26 mm OD, 160 mm wide | Pinch roller idler |
-| GT2 40T pulley | 1 | 8 mm bore | Feed drive |
-| GT2 20T pulley | 2 | 5 mm bore | Feed and cutter drive |
+| 5 mm to 8 mm shaft coupler | 1 | 19 mm OD x 25 mm long (Ender 3 Z coupler) | Direct-drive feed shaft coupling |
+| GT2 20T pulley | 1 | 5 mm bore | Cutter motor drive |
 | GT2 20T smooth idler | 1 | 5 mm bore | Cutter belt idler |
-| GT2 closed-loop belt | 1 | 160 mm loop, 6 mm wide | Feed drive |
-| GT2 open belt | 1 | ~620 mm, 6 mm wide | Cutter axis |
+| GT2 open belt | 1 | ~630 mm, 6 mm wide | Cutter axis |
 | Rotary cutter blade | 1 | 45 mm, Olfa RB45 style, 8 mm bore | Cross-cut blade |
 | Cutting mat or HDPE anvil strip | 1 | 200 x 10 x 3 mm, self-healing mat or HDPE | Blade anvil |
-| Light compression spring | 2 | OD 9 mm, free length ~15 mm | Upper pinch roller tension |
-| Fasteners | as required | M5 | 2020 ends, idler bolt, tray mounts, and spring tensioners |
+| Light compression spring | 3 | 8 to 9 mm OD, ~15 mm free length | 2x upper pinch roller tension, 1x spring-loaded blade holder |
+| Fasteners | as required | M5 | 2020 ends (4x), idler bolt, tray mounts, and spring tensioners |
 | Fasteners | as required | M4 | Decks and motor brackets |
-| Fasteners | as required | M3 | NEMA 17 mounts |
+| Fasteners | as required | M3 | NEMA 17 mounts, MGN12H block (4x M3), and side-plate rail clamp screws (2x M3) |
 | Fasteners | 4 | M2.5 x 6 mm | SKR Pico V1.0 mounting |
 
 ## 3D printed parts
 
-All 11 parts print flat without supports. The largest dimension on any part is 223.6 mm (`RearFeedDeck`).
+All 13 parts print flat without supports. The largest dimension on any part is 223.6 mm (`RearFeedDeck`).
 
 | Part | Function |
 | --- | --- |
-| `SidePlate_Left` | Left frame side plate with feed motor mount and StallGuard hard-stop |
+| `SidePlate_Left` | Left frame side plate with StallGuard hard-stop and feed motor mount holes |
 | `SidePlate_Right` | Right frame side plate with StallGuard hard-stop, USB-C window, and power slot |
+| `FeedMotorMount` | Open-sided U-bracket holding `Motor_Feed` over the 5x8 mm shaft coupler |
 | `RearFeedDeck` | Rear flared guide (156 mm channel) and feed deck |
 | `FrontCutDeck` | Front cut bed with recessed anvil groove |
 | `HoldDownBridge` | Anti-lift hold-down bridge (2.5 mm foam exit throat) |
 | `ElectronicsTray` | SKR Pico V1.0 tray with 58 x 49 mm M2.5 standoffs |
 | `IdlerBlock_Left` | Left spring-loaded idler bearing block |
 | `IdlerBlock_Right` | Right spring-loaded idler bearing block |
-| `CutterCarriage` | Rotary blade carriage on dual 8 mm rods |
+| `CutterCarriage` | Fixed saddle bolted to MGN12H block with vertical slide channel, spring cap, and belt clamp |
+| `BladeHolder` | Vertical-float rotary blade carrier preloaded by `BladeSpring` |
 | `CutterMotorBracket` | Right vertical cutter NEMA 17 mount |
 | `IdlerPulleyBracket` | Left cutter belt idler mount |
