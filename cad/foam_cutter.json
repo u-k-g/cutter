@@ -62,12 +62,6 @@
       "expr": "26 mm",
       "unit": "mm",
       "model": false
-    },
-    {
-      "name": "blade_od",
-      "expr": "45 mm",
-      "unit": "mm",
-      "model": false
     }
   ],
   "features": [
@@ -2032,48 +2026,6 @@
       "operation": "new_body"
     },
     {
-      "id": 174,
-      "name": "FrontCutDeck_AnvilGroove",
-      "suppressed": false,
-      "param_names": [
-        "d31",
-        "d32",
-        "d33"
-      ],
-      "participants": [
-        "FrontCutDeck"
-      ],
-      "name_kept_by": [],
-      "type": "box",
-      "corner": [-100.0, 115.0, 69.0],
-      "length": "200",
-      "width": "10",
-      "height": "4",
-      "operation": "cut"
-    },
-    {
-      "id": 175,
-      "name": "CuttingMatStrip_Solid",
-      "suppressed": false,
-      "body_names": [
-        "CuttingMatStrip"
-      ],
-      "requested_body_names": [
-        "CuttingMatStrip"
-      ],
-      "param_names": [
-        "d34",
-        "d35",
-        "d36"
-      ],
-      "type": "box",
-      "corner": [-99.8, 115.2, 69.1],
-      "length": "199.6",
-      "width": "9.6",
-      "height": "2.9",
-      "operation": "new_body"
-    },
-    {
       "id": 176,
       "name": "HoldDownBridge_Sk",
       "suppressed": false,
@@ -2474,42 +2426,6 @@
         "direction": "positive"
       },
       "operation": "new_body"
-    },
-    {
-      "id": 303,
-      "name": "F_MotorFeedBoss",
-      "suppressed": false,
-      "param_names": [
-        "d104",
-        "d105"
-      ],
-      "participants": [
-        "Motor_Feed"
-      ],
-      "type": "cylinder",
-      "base": [-114.0, 24.0, 44.0],
-      "axis": [1.0, 0.0, 0.0],
-      "radius": "(22 mm) / 2",
-      "height": "3.2",
-      "operation": "join"
-    },
-    {
-      "id": 304,
-      "name": "F_MotorFeedShaft",
-      "suppressed": false,
-      "param_names": [
-        "d106",
-        "d107"
-      ],
-      "participants": [
-        "Motor_Feed"
-      ],
-      "type": "cylinder",
-      "base": [-136.0, 24.0, 44.0],
-      "axis": [1.0, 0.0, 0.0],
-      "radius": "(4.9 mm) / 2",
-      "height": "24.2",
-      "operation": "join"
     },
     {
       "id": 319,
@@ -3143,139 +3059,6 @@
       },
       "extent": {
         "distance": "10",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "new_body"
-    },
-    {
-      "id": 342,
-      "name": "F_CarriageBeltTab",
-      "suppressed": false,
-      "param_names": [
-        "d148",
-        "d149",
-        "d150"
-      ],
-      "participants": [
-        "CutterCarriage"
-      ],
-      "type": "box",
-      "corner": [-92.0, 144.7, 105.0],
-      "length": "12",
-      "width": "1.3",
-      "height": "8",
-      "operation": "join"
-    },
-    {
-      "id": 343,
-      "name": "F_CarriageBladeBoss",
-      "suppressed": false,
-      "param_names": [
-        "d151",
-        "d152",
-        "d153"
-      ],
-      "participants": [
-        "CutterCarriage"
-      ],
-      "type": "box",
-      "corner": [-94.0, 121.2, 86.0],
-      "length": "16",
-      "width": "5.3",
-      "height": "17",
-      "operation": "join"
-    },
-    {
-      "id": 344,
-      "name": "F_CarriageAxleBore",
-      "suppressed": false,
-      "param_names": [
-        "d154",
-        "d155"
-      ],
-      "participants": [
-        "CutterCarriage"
-      ],
-      "name_kept_by": [],
-      "type": "cylinder",
-      "base": [-86.0, 120.0, 94.55],
-      "axis": [0.0, 1.0, 0.0],
-      "radius": "(8.2 mm) / 2",
-      "height": "6.6",
-      "operation": "cut"
-    },
-    {
-      "id": 345,
-      "name": "Sk_Blade",
-      "suppressed": false,
-      "param_names": [
-        "d156"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "XZ"
-        },
-        "distance": "119.8"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "c1.center",
-            "pos": [-86.0, -94.55],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 1,
-            "r": 22.5,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 1,
-            "r": 4.1,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 2
-        }
-      }
-    },
-    {
-      "id": 346,
-      "name": "F_RotaryBlade",
-      "suppressed": false,
-      "body_names": [
-        "RotaryBlade_45mm"
-      ],
-      "requested_body_names": [
-        "RotaryBlade_45mm"
-      ],
-      "param_names": [
-        "d157"
-      ],
-      "type": "extrude",
-      "sketch": 345,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "0.4",
         "convention": "total_distance",
         "direction": "positive"
       },
@@ -6413,158 +6196,6 @@
       "operation": "join"
     },
     {
-      "id": 468,
-      "name": "CutterCarriage_UpperNeck",
-      "suppressed": false,
-      "param_names": [
-        "d192",
-        "d193",
-        "d194"
-      ],
-      "participants": [
-        "CutterCarriage"
-      ],
-      "type": "box",
-      "corner": [-100.0, 121.0, 135.5],
-      "length": "28",
-      "width": "3.3",
-      "height": "12.5",
-      "operation": "join"
-    },
-    {
-      "id": 469,
-      "name": "CutterCarriage_SpringCap",
-      "suppressed": false,
-      "param_names": [
-        "d195",
-        "d196",
-        "d197"
-      ],
-      "participants": [
-        "CutterCarriage"
-      ],
-      "type": "box",
-      "corner": [-100.0, 115.5, 132.0],
-      "length": "28",
-      "width": "12.3",
-      "height": "4.8",
-      "operation": "join"
-    },
-    {
-      "id": 470,
-      "name": "CutterCarriage_GuideBack",
-      "suppressed": false,
-      "param_names": [
-        "d198",
-        "d199",
-        "d200"
-      ],
-      "participants": [
-        "CutterCarriage"
-      ],
-      "type": "box",
-      "corner": [-100.0, 124.8, 84.0],
-      "length": "28",
-      "width": "3",
-      "height": "49",
-      "operation": "join"
-    },
-    {
-      "id": 471,
-      "name": "CutterCarriage_CheekL",
-      "suppressed": false,
-      "param_names": [
-        "d201",
-        "d202",
-        "d203"
-      ],
-      "participants": [
-        "CutterCarriage"
-      ],
-      "type": "box",
-      "corner": [-100.0, 121.0, 84.0],
-      "length": "5.8",
-      "width": "6.8",
-      "height": "49",
-      "operation": "join"
-    },
-    {
-      "id": 472,
-      "name": "CutterCarriage_CheekR",
-      "suppressed": false,
-      "param_names": [
-        "d204",
-        "d205",
-        "d206"
-      ],
-      "participants": [
-        "CutterCarriage"
-      ],
-      "type": "box",
-      "corner": [-77.8, 121.0, 84.0],
-      "length": "5.8",
-      "width": "6.8",
-      "height": "49",
-      "operation": "join"
-    },
-    {
-      "id": 473,
-      "name": "CutterCarriage_HardStopBumper",
-      "suppressed": false,
-      "param_names": [
-        "d207",
-        "d208",
-        "d209"
-      ],
-      "participants": [
-        "CutterCarriage"
-      ],
-      "type": "box",
-      "corner": [-100.0, 125.0, 105.0],
-      "length": "28",
-      "width": "16",
-      "height": "7.5",
-      "operation": "join"
-    },
-    {
-      "id": 474,
-      "name": "CutterCarriage_BeltClamp",
-      "suppressed": false,
-      "param_names": [
-        "d210",
-        "d211",
-        "d212"
-      ],
-      "participants": [
-        "CutterCarriage"
-      ],
-      "type": "box",
-      "corner": [-92.0, 125.0, 105.0],
-      "length": "12",
-      "width": "21",
-      "height": "7.5",
-      "operation": "join"
-    },
-    {
-      "id": 477,
-      "name": "BladeHolder_SpringShelf",
-      "suppressed": false,
-      "param_names": [
-        "d215",
-        "d216",
-        "d217"
-      ],
-      "participants": [
-        "BladeHolder"
-      ],
-      "type": "box",
-      "corner": [-94.0, 115.8, 117.5],
-      "length": "16",
-      "width": "8.8",
-      "height": "3",
-      "operation": "join"
-    },
-    {
       "id": 481,
       "name": "SidePlate_Left_MGN12Pocket",
       "suppressed": false,
@@ -6997,11 +6628,69 @@
       "operation": "new_body"
     },
     {
-      "id": 489,
-      "name": "Sk_Carriage_TopPlate",
+      "id": 502,
+      "name": "FrontCutDeck_RazorSlot",
       "suppressed": false,
       "param_names": [
-        "d218"
+        "d31",
+        "d32",
+        "d33"
+      ],
+      "participants": [
+        "FrontCutDeck"
+      ],
+      "name_kept_by": [],
+      "type": "box",
+      "corner": [-98.0, 119.2, 66.0],
+      "length": "196",
+      "width": "1.6",
+      "height": "7",
+      "operation": "cut"
+    },
+    {
+      "id": 503,
+      "name": "SidePlate_Left_PivotM3",
+      "suppressed": false,
+      "param_names": [
+        "d34",
+        "d35"
+      ],
+      "participants": [
+        "SidePlate_Left"
+      ],
+      "name_kept_by": [],
+      "type": "cylinder",
+      "base": [-123.0, 138.0, 76.5],
+      "axis": [1.0, 0.0, 0.0],
+      "radius": "(3.3 mm) / 2",
+      "height": "12",
+      "operation": "cut"
+    },
+    {
+      "id": 504,
+      "name": "SidePlate_Right_PivotM3",
+      "suppressed": false,
+      "param_names": [
+        "d36",
+        "d104"
+      ],
+      "participants": [
+        "SidePlate_Right"
+      ],
+      "name_kept_by": [],
+      "type": "cylinder",
+      "base": [111.0, 138.0, 76.5],
+      "axis": [1.0, 0.0, 0.0],
+      "radius": "(3.3 mm) / 2",
+      "height": "12",
+      "operation": "cut"
+    },
+    {
+      "id": 505,
+      "name": "Carriage_TopPlate_Sk_Razor",
+      "suppressed": false,
+      "param_names": [
+        "d105"
       ],
       "type": "sketch",
       "plane": {
@@ -7021,12 +6710,12 @@
           },
           {
             "id": "l1.start",
-            "pos": [-108.7, 115.5],
+            "pos": [-108.7, 115.0],
             "fixed": false
           },
           {
             "id": "l1.end",
-            "pos": [-63.3, 115.5],
+            "pos": [-63.3, 115.0],
             "fixed": false
           },
           {
@@ -7126,8 +6815,8 @@
       }
     },
     {
-      "id": 490,
-      "name": "CutterCarriage_TopPlate",
+      "id": 506,
+      "name": "Carriage_TopPlate_Extrude",
       "suppressed": false,
       "body_names": [
         "CutterCarriage"
@@ -7136,10 +6825,10 @@
         "CutterCarriage"
       ],
       "param_names": [
-        "d219"
+        "d106"
       ],
       "type": "extrude",
-      "sketch": 489,
+      "sketch": 505,
       "profiles": {
         "type": "drawn_material"
       },
@@ -7151,106 +6840,125 @@
       "operation": "new_body"
     },
     {
-      "id": 491,
-      "name": "CutterCarriage_CheekL",
+      "id": 507,
+      "name": "Carriage_BladeSpine",
       "suppressed": false,
       "param_names": [
-        "d220",
-        "d221",
-        "d222"
+        "d107",
+        "d148",
+        "d149"
       ],
       "participants": [
         "CutterCarriage"
       ],
       "type": "box",
-      "corner": [-100.0, 121.0, 84.0],
-      "length": "5.8",
-      "width": "3.3",
-      "height": "45.5",
-      "operation": "join"
-    },
-    {
-      "id": 492,
-      "name": "CutterCarriage_CheekR",
-      "suppressed": false,
-      "param_names": [
-        "d223",
-        "d224",
-        "d225"
-      ],
-      "participants": [
-        "CutterCarriage"
-      ],
-      "type": "box",
-      "corner": [-77.8, 121.0, 84.0],
-      "length": "5.8",
-      "width": "3.3",
-      "height": "45.5",
-      "operation": "join"
-    },
-    {
-      "id": 493,
-      "name": "CutterCarriage_GuideBack",
-      "suppressed": false,
-      "param_names": [
-        "d226",
-        "d227",
-        "d228"
-      ],
-      "participants": [
-        "CutterCarriage"
-      ],
-      "type": "box",
-      "corner": [-100.0, 124.2, 84.0],
+      "corner": [-98.0, 115.0, 76.0],
       "length": "28",
-      "width": "3.6",
-      "height": "34.4",
+      "width": "4.6",
+      "height": "53.5",
       "operation": "join"
     },
     {
-      "id": 494,
-      "name": "CutterCarriage_HardStopBumper",
+      "id": 508,
+      "name": "Carriage_SpineHole_A",
       "suppressed": false,
       "param_names": [
-        "d229",
-        "d230",
-        "d231"
+        "d150",
+        "d151"
+      ],
+      "participants": [
+        "CutterCarriage"
+      ],
+      "name_kept_by": [],
+      "type": "cylinder",
+      "base": [-91.0, 114.5, 94.0],
+      "axis": [0.0, 1.0, 0.0],
+      "radius": "(3.2 mm) / 2",
+      "height": "6",
+      "operation": "cut"
+    },
+    {
+      "id": 509,
+      "name": "Carriage_SpineHole_B",
+      "suppressed": false,
+      "param_names": [
+        "d152",
+        "d153"
+      ],
+      "participants": [
+        "CutterCarriage"
+      ],
+      "name_kept_by": [],
+      "type": "cylinder",
+      "base": [-78.0, 114.5, 96.0],
+      "axis": [0.0, 1.0, 0.0],
+      "radius": "(3.2 mm) / 2",
+      "height": "6",
+      "operation": "cut"
+    },
+    {
+      "id": 510,
+      "name": "Carriage_HardStopBumper",
+      "suppressed": false,
+      "param_names": [
+        "d154",
+        "d155",
+        "d156"
       ],
       "participants": [
         "CutterCarriage"
       ],
       "type": "box",
-      "corner": [-100.0, 125.0, 105.0],
+      "corner": [-100.0, 118.0, 105.0],
       "length": "28",
-      "width": "16",
+      "width": "23",
       "height": "7.5",
       "operation": "join"
     },
     {
-      "id": 495,
-      "name": "CutterCarriage_BeltClamp",
+      "id": 511,
+      "name": "Carriage_BeltClamp",
       "suppressed": false,
       "param_names": [
-        "d232",
-        "d233",
-        "d234"
+        "d157",
+        "d192",
+        "d193"
       ],
       "participants": [
         "CutterCarriage"
       ],
       "type": "box",
-      "corner": [-92.0, 125.0, 105.0],
+      "corner": [-92.0, 138.0, 105.0],
       "length": "12",
-      "width": "21",
+      "width": "8",
       "height": "7.5",
       "operation": "join"
     },
     {
-      "id": 496,
-      "name": "Sk_BladeHolder",
+      "id": 512,
+      "name": "Carriage_CamStrut",
       "suppressed": false,
       "param_names": [
-        "d235"
+        "d194",
+        "d195",
+        "d196"
+      ],
+      "participants": [
+        "CutterCarriage"
+      ],
+      "type": "box",
+      "corner": [-98.0, 126.0, 92.5],
+      "length": "6",
+      "width": "7",
+      "height": "13",
+      "operation": "join"
+    },
+    {
+      "id": 513,
+      "name": "Carriage_CamWedge_Sk",
+      "suppressed": false,
+      "param_names": [
+        "d197"
       ],
       "type": "sketch",
       "plane": {
@@ -7259,7 +6967,7 @@
           "type": "origin",
           "name": "XZ"
         },
-        "distance": "121"
+        "distance": "126"
       },
       "sketch": {
         "points": [
@@ -7270,27 +6978,134 @@
           },
           {
             "id": "l1.start",
-            "pos": [-94.0, -86.0],
+            "pos": [-105.5, -88.0],
             "fixed": false
           },
           {
             "id": "l1.end",
-            "pos": [-78.0, -86.0],
+            "pos": [-92.0, -88.0],
             "fixed": false
           },
           {
             "id": "l2.end",
-            "pos": [-78.0, -120.5],
+            "pos": [-92.0, -92.8],
             "fixed": false
           },
           {
             "id": "l3.end",
-            "pos": [-94.0, -120.5],
+            "pos": [-101.0, -92.8],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 1,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "l": 4
+        }
+      }
+    },
+    {
+      "id": 514,
+      "name": "Carriage_CamWedge",
+      "suppressed": false,
+      "param_names": [
+        "d198"
+      ],
+      "type": "extrude",
+      "sketch": 513,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "7",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "join",
+      "targets": [
+        "CutterCarriage"
+      ]
+    },
+    {
+      "id": 515,
+      "name": "BladeClampCap_Sk",
+      "suppressed": false,
+      "param_names": [
+        "d199"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XZ"
+        },
+        "distance": "120.4"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [-96.0, -84.5],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [-73.0, -84.5],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [-73.0, -102.0],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [-96.0, -102.0],
             "fixed": false
           },
           {
             "id": "c1.center",
-            "pos": [-86.0, -94.55],
+            "pos": [-91.0, -94.0],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [-78.0, -96.0],
             "fixed": false
           }
         ],
@@ -7327,7 +7142,259 @@
             "id": "c1",
             "type": "circle",
             "c": 5,
-            "r": 4.1,
+            "r": 1.7,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 6,
+            "r": 1.7,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2,
+          "l": 4
+        }
+      }
+    },
+    {
+      "id": 516,
+      "name": "BladeClampCap_Extrude",
+      "suppressed": false,
+      "body_names": [
+        "BladeClampCap"
+      ],
+      "requested_body_names": [
+        "BladeClampCap"
+      ],
+      "param_names": [
+        "d200"
+      ],
+      "type": "extrude",
+      "sketch": 515,
+      "profiles": {
+        "type": "drawn_material"
+      },
+      "extent": {
+        "distance": "2",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 517,
+      "name": "UtilityBlade18_Sk",
+      "suppressed": false,
+      "param_names": [
+        "d201"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XZ"
+        },
+        "distance": "119.75"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [-89.69, -69.42],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [-66.75, -85.48],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [-77.08, -100.22],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [-100.02, -84.16],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 1,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "l": 4
+        }
+      }
+    },
+    {
+      "id": 518,
+      "name": "UtilityBlade18_Extrude",
+      "suppressed": false,
+      "body_names": [
+        "UtilityBlade_18mm"
+      ],
+      "requested_body_names": [
+        "UtilityBlade_18mm"
+      ],
+      "param_names": [
+        "d202"
+      ],
+      "type": "extrude",
+      "sketch": 517,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "0.5",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 519,
+      "name": "FrontClampBar_Beam",
+      "suppressed": false,
+      "body_names": [
+        "FrontClampBar"
+      ],
+      "requested_body_names": [
+        "FrontClampBar"
+      ],
+      "param_names": [
+        "d203",
+        "d204",
+        "d205"
+      ],
+      "type": "box",
+      "corner": [-111.5, 123.0, 75.0],
+      "length": "223",
+      "width": "10",
+      "height": "8",
+      "operation": "new_body"
+    },
+    {
+      "id": 520,
+      "name": "FrontClampBar_PivotArmL_Sk",
+      "suppressed": false,
+      "param_names": [
+        "d206"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-111.5"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [126.0, 72.5],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [142.0, 72.5],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [142.0, 80.5],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [126.0, 80.5],
+            "fixed": false
+          },
+          {
+            "id": "c1.center",
+            "pos": [138.0, 76.5],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 1,
+            "construction": false
+          },
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 5,
+            "r": 1.65,
             "construction": false
           }
         ],
@@ -7339,64 +7406,42 @@
       }
     },
     {
-      "id": 497,
-      "name": "BladeHolder_Slider",
+      "id": 521,
+      "name": "FrontClampBar_PivotArmL",
       "suppressed": false,
-      "body_names": [
-        "BladeHolder"
-      ],
-      "requested_body_names": [
-        "BladeHolder"
-      ],
       "param_names": [
-        "d236"
+        "d207"
       ],
       "type": "extrude",
-      "sketch": 496,
+      "sketch": 520,
       "profiles": {
         "type": "drawn_material"
       },
       "extent": {
-        "distance": "3",
+        "distance": "8",
         "convention": "total_distance",
         "direction": "positive"
       },
-      "operation": "new_body"
+      "operation": "join",
+      "targets": [
+        "FrontClampBar"
+      ]
     },
     {
-      "id": 498,
-      "name": "BladeHolder_SpringShelf",
+      "id": 522,
+      "name": "FrontClampBar_PivotArmR_Sk",
       "suppressed": false,
       "param_names": [
-        "d237",
-        "d238",
-        "d239"
-      ],
-      "participants": [
-        "BladeHolder"
-      ],
-      "type": "box",
-      "corner": [-94.0, 115.8, 117.5],
-      "length": "16",
-      "width": "8.2",
-      "height": "3",
-      "operation": "join"
-    },
-    {
-      "id": 499,
-      "name": "Sk_BladeSpring",
-      "suppressed": false,
-      "param_names": [
-        "d240"
+        "d208"
       ],
       "type": "sketch",
       "plane": {
         "type": "offset",
         "base": {
           "type": "origin",
-          "name": "XY"
+          "name": "YZ"
         },
-        "distance": "120.7"
+        "distance": "103.5"
       },
       "sketch": {
         "points": [
@@ -7406,82 +7451,182 @@
             "fixed": true
           },
           {
+            "id": "l1.start",
+            "pos": [126.0, 72.5],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [142.0, 72.5],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [142.0, 80.5],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [126.0, 80.5],
+            "fixed": false
+          },
+          {
             "id": "c1.center",
-            "pos": [-86.0, 119.8],
+            "pos": [138.0, 76.5],
             "fixed": false
           }
         ],
         "curves": [
           {
-            "id": "c1",
-            "type": "circle",
-            "c": 1,
-            "r": 4.0,
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
             "construction": false
           },
           {
-            "id": "c2",
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 1,
+            "construction": false
+          },
+          {
+            "id": "c1",
             "type": "circle",
-            "c": 1,
-            "r": 2.8,
+            "c": 5,
+            "r": 1.65,
             "construction": false
           }
         ],
         "constraints": [],
         "counters": {
-          "c": 2
+          "c": 1,
+          "l": 4
         }
       }
     },
     {
-      "id": 500,
-      "name": "BladeSpring_Coil",
+      "id": 523,
+      "name": "FrontClampBar_PivotArmR",
       "suppressed": false,
-      "body_names": [
-        "BladeSpring"
-      ],
-      "requested_body_names": [
-        "BladeSpring"
-      ],
       "param_names": [
-        "d241"
+        "d209"
       ],
       "type": "extrude",
-      "sketch": 499,
+      "sketch": 522,
       "profiles": {
         "type": "drawn_material"
       },
       "extent": {
-        "distance": "8.3",
+        "distance": "8",
         "convention": "total_distance",
         "direction": "positive"
       },
+      "operation": "join",
+      "targets": [
+        "FrontClampBar"
+      ]
+    },
+    {
+      "id": 524,
+      "name": "ClampBar_LiftStem",
+      "suppressed": false,
+      "param_names": [
+        "d210",
+        "d211",
+        "d212"
+      ],
+      "participants": [
+        "FrontClampBar"
+      ],
+      "type": "box",
+      "corner": [-111.5, 126.0, 82.5],
+      "length": "4",
+      "width": "7",
+      "height": "14.5",
+      "operation": "join"
+    },
+    {
+      "id": 525,
+      "name": "ClampBar_FollowerEar",
+      "suppressed": false,
+      "param_names": [
+        "d215",
+        "d216",
+        "d217"
+      ],
+      "participants": [
+        "FrontClampBar"
+      ],
+      "type": "box",
+      "corner": [-111.5, 126.0, 93.0],
+      "length": "12.5",
+      "width": "7",
+      "height": "4",
+      "operation": "join"
+    },
+    {
+      "id": 526,
+      "name": "ClampPivotPin_Left_Extrude",
+      "suppressed": false,
+      "body_names": [
+        "ClampPivotPin_Left"
+      ],
+      "requested_body_names": [
+        "ClampPivotPin_Left"
+      ],
+      "param_names": [
+        "d218",
+        "d219"
+      ],
+      "type": "cylinder",
+      "base": [-122.0, 138.0, 76.5],
+      "axis": [1.0, 0.0, 0.0],
+      "radius": "(2.9 mm) / 2",
+      "height": "18.5",
       "operation": "new_body"
     },
     {
-      "id": 501,
-      "name": "F_BladeAxlePin",
+      "id": 527,
+      "name": "ClampPivotPin_Right_Extrude",
       "suppressed": false,
       "body_names": [
-        "BladeAxlePin"
+        "ClampPivotPin_Right"
       ],
       "requested_body_names": [
-        "BladeAxlePin"
+        "ClampPivotPin_Right"
       ],
       "param_names": [
-        "d242",
-        "d243"
+        "d220",
+        "d221"
       ],
       "type": "cylinder",
-      "base": [-86.0, 118.5, 94.55],
-      "axis": [0.0, 1.0, 0.0],
-      "radius": "(7.9 mm) / 2",
-      "height": "5.5",
+      "base": [103.5, 138.0, 76.5],
+      "axis": [1.0, 0.0, 0.0],
+      "radius": "(2.9 mm) / 2",
+      "height": "18.5",
       "operation": "new_body"
     }
   ],
-  "next_id": 502,
+  "next_id": 528,
   "deleted_feature_names": {
+    "174": "FrontCutDeck_AnvilGroove",
+    "175": "CuttingMatStrip_Solid",
     "178": "ElectronicsTray_Floor",
     "179": "Bezel_Sk",
     "180": "ElectronicsTray_Bezel",
@@ -7529,6 +7674,8 @@
     "222": "Sk_FoamRoll_S2599",
     "223": "Ref_FoamRoll_S2599_Extrude",
     "302": "F_MotorFeedBody",
+    "303": "F_MotorFeedBoss",
+    "304": "F_MotorFeedShaft",
     "305": "Sk_PulleyFM_FA",
     "306": "F_FM_FA",
     "307": "Sk_PulleyFM_W",
@@ -7551,6 +7698,11 @@
     "339": "F_LM8Upper",
     "340": "Sk_Carriage",
     "341": "F_CarriageMain",
+    "342": "F_CarriageBeltTab",
+    "343": "F_CarriageBladeBoss",
+    "344": "F_CarriageAxleBore",
+    "345": "Sk_Blade",
+    "346": "F_RotaryBlade",
     "347": "F_BladeAxlePin",
     "374": "ElectronicsTray_FrontCover",
     "455": "SidePlate_Left_GantryM5",
@@ -7563,31 +7715,68 @@
     "465": "MGN12H_Block_Ext",
     "466": "Sk_Carriage_TopPlate",
     "467": "CutterCarriage_TopPlate",
+    "468": "CutterCarriage_UpperNeck",
+    "469": "CutterCarriage_SpringCap",
+    "470": "CutterCarriage_GuideBack",
+    "471": "CutterCarriage_CheekL",
+    "472": "CutterCarriage_CheekR",
+    "473": "CutterCarriage_HardStopBumper",
+    "474": "CutterCarriage_BeltClamp",
     "475": "Sk_BladeHolder",
     "476": "BladeHolder_Slider",
+    "477": "BladeHolder_SpringShelf",
     "478": "Sk_BladeSpring",
     "479": "BladeSpring_Coil",
-    "480": "F_BladeAxlePin"
+    "480": "F_BladeAxlePin",
+    "489": "Sk_Carriage_TopPlate",
+    "490": "CutterCarriage_TopPlate",
+    "491": "CutterCarriage_CheekL",
+    "492": "CutterCarriage_CheekR",
+    "493": "CutterCarriage_GuideBack",
+    "494": "CutterCarriage_HardStopBumper",
+    "495": "CutterCarriage_BeltClamp",
+    "496": "Sk_BladeHolder",
+    "497": "BladeHolder_Slider",
+    "498": "BladeHolder_SpringShelf",
+    "499": "Sk_BladeSpring",
+    "500": "BladeSpring_Coil",
+    "501": "F_BladeAxlePin"
   },
   "next_component_color_index": 0,
   "print_faces": {
-    "BladeHolder": {
-      "body": "BladeHolder",
-      "origin_feature": 497,
-      "name": "F497:top",
-      "point": [-65.08372344321293, 124.0, 124.16627655678707],
+    "BladeClampCap": {
+      "body": "BladeClampCap",
+      "origin_feature": 516,
+      "name": "F516:cap:high:9a1244d13efa3e9d52c1ea8436b76f345b8e43cd23e1460dc6c0ad8b649fc661",
+      "point": [0.0, 122.4, 0.0],
       "certificate": {
-        "kind": "lineage"
+        "kind": "extrude_cap",
+        "sketch": 515,
+        "high": true,
+        "outer": [
+          "l1",
+          "l2",
+          "l3",
+          "l4"
+        ],
+        "holes": [
+          [
+            "c1"
+          ],
+          [
+            "c2"
+          ]
+        ]
       }
     },
     "CutterCarriage": {
       "body": "CutterCarriage",
-      "origin_feature": 490,
-      "name": "F490:cap:high:1dc1d5caf4c7c5deb00f38b889afd865a663438152044a43e9f6c48b1e35553d",
+      "origin_feature": 506,
+      "name": "F506:cap:high:1dc1d5caf4c7c5deb00f38b889afd865a663438152044a43e9f6c48b1e35553d",
       "point": [0.0, 0.0, 135.2],
       "certificate": {
         "kind": "extrude_cap",
-        "sketch": 489,
+        "sketch": 505,
         "high": true,
         "outer": [
           "l1",
@@ -7649,6 +7838,17 @@
           "l8"
         ],
         "holes": []
+      }
+    },
+    "FrontClampBar": {
+      "body": "FrontClampBar",
+      "origin_feature": 519,
+      "name": "F519:-z",
+      "point": [0.0, 0.0, 75.0],
+      "certificate": {
+        "kind": "box",
+        "axis": 2,
+        "high": false
       }
     },
     "FrontCutDeck": {
@@ -7829,33 +8029,33 @@
           "dielectric_ior": 1.5
         }
       },
-      "BladeAxlePin": {
+      "BladeClampCap": {
         "name": "Custom",
-        "color": [207, 214, 222],
-        "opacity": 1.0,
-        "pbr": {
-          "metallic": 0.92,
-          "roughness": 0.2,
-          "dielectric_ior": 1.5
-        }
-      },
-      "BladeHolder": {
-        "name": "Custom",
-        "color": [245, 158, 11],
+        "color": [54, 60, 68],
         "opacity": 1.0,
         "pbr": {
           "metallic": 0.0,
-          "roughness": 0.45,
+          "roughness": 0.55,
           "dielectric_ior": 1.5
         }
       },
-      "BladeSpring": {
+      "ClampPivotPin_Left": {
         "name": "Custom",
-        "color": [173, 181, 189],
+        "color": [220, 226, 232],
         "opacity": 1.0,
         "pbr": {
-          "metallic": 0.85,
-          "roughness": 0.3,
+          "metallic": 0.95,
+          "roughness": 0.18,
+          "dielectric_ior": 1.5
+        }
+      },
+      "ClampPivotPin_Right": {
+        "name": "Custom",
+        "color": [220, 226, 232],
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.95,
+          "roughness": 0.18,
           "dielectric_ior": 1.5
         }
       },
@@ -7886,16 +8086,6 @@
         "pbr": {
           "metallic": 0.0,
           "roughness": 0.55,
-          "dielectric_ior": 1.5
-        }
-      },
-      "CuttingMatStrip": {
-        "name": "Custom",
-        "color": [29, 107, 82],
-        "opacity": 1.0,
-        "pbr": {
-          "metallic": 0.0,
-          "roughness": 0.7,
           "dielectric_ior": 1.5
         }
       },
@@ -7956,6 +8146,16 @@
         "pbr": {
           "metallic": 0.0,
           "roughness": 0.55,
+          "dielectric_ior": 1.5
+        }
+      },
+      "FrontClampBar": {
+        "name": "Custom",
+        "color": [245, 158, 11],
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.45,
           "dielectric_ior": 1.5
         }
       },
@@ -8129,16 +8329,6 @@
           "dielectric_ior": 1.5
         }
       },
-      "RotaryBlade_45mm": {
-        "name": "Custom",
-        "color": [207, 214, 222],
-        "opacity": 1.0,
-        "pbr": {
-          "metallic": 0.95,
-          "roughness": 0.18,
-          "dielectric_ior": 1.5
-        }
-      },
       "SidePlate_Left": {
         "name": "Custom",
         "color": [54, 60, 68],
@@ -8156,6 +8346,16 @@
         "pbr": {
           "metallic": 0.0,
           "roughness": 0.55,
+          "dielectric_ior": 1.5
+        }
+      },
+      "UtilityBlade_18mm": {
+        "name": "Custom",
+        "color": [220, 226, 232],
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.95,
+          "roughness": 0.18,
           "dielectric_ior": 1.5
         }
       }
