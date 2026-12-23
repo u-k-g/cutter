@@ -4963,136 +4963,6 @@
       "operation": "join"
     },
     {
-      "id": 380,
-      "name": "Sk_PicoStandoffs",
-      "suppressed": false,
-      "param_names": [
-        "d46"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "XY"
-        },
-        "distance": "24"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "c1.center",
-            "pos": [30.0, 100.5],
-            "fixed": false
-          },
-          {
-            "id": "c3.center",
-            "pos": [88.0, 100.5],
-            "fixed": false
-          },
-          {
-            "id": "c5.center",
-            "pos": [30.0, 149.5],
-            "fixed": false
-          },
-          {
-            "id": "c7.center",
-            "pos": [88.0, 149.5],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 1,
-            "r": 3.0,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 1,
-            "r": 1.25,
-            "construction": false
-          },
-          {
-            "id": "c3",
-            "type": "circle",
-            "c": 2,
-            "r": 3.0,
-            "construction": false
-          },
-          {
-            "id": "c4",
-            "type": "circle",
-            "c": 2,
-            "r": 1.25,
-            "construction": false
-          },
-          {
-            "id": "c5",
-            "type": "circle",
-            "c": 3,
-            "r": 3.0,
-            "construction": false
-          },
-          {
-            "id": "c6",
-            "type": "circle",
-            "c": 3,
-            "r": 1.25,
-            "construction": false
-          },
-          {
-            "id": "c7",
-            "type": "circle",
-            "c": 4,
-            "r": 3.0,
-            "construction": false
-          },
-          {
-            "id": "c8",
-            "type": "circle",
-            "c": 4,
-            "r": 1.25,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 8
-        }
-      }
-    },
-    {
-      "id": 381,
-      "name": "ElectronicsTray_PicoStandoffs",
-      "suppressed": false,
-      "param_names": [
-        "d47"
-      ],
-      "type": "extrude",
-      "sketch": 380,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "5.1",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "join",
-      "targets": [
-        "ElectronicsTray"
-      ]
-    },
-    {
       "id": 382,
       "name": "Sk_SKR_Pico_PCB",
       "suppressed": false,
@@ -7621,9 +7491,627 @@
       "radius": "(2.9 mm) / 2",
       "height": "18.5",
       "operation": "new_body"
+    },
+    {
+      "id": 528,
+      "name": "Sk_TrayLocatingShoulders",
+      "suppressed": false,
+      "param_names": [
+        "d46"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XY"
+        },
+        "distance": "23.8"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [30.0, 100.5],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [88.0, 100.5],
+            "fixed": false
+          },
+          {
+            "id": "c3.center",
+            "pos": [30.0, 149.5],
+            "fixed": false
+          },
+          {
+            "id": "c4.center",
+            "pos": [88.0, 149.5],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 3.0,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 2,
+            "r": 3.0,
+            "construction": false
+          },
+          {
+            "id": "c3",
+            "type": "circle",
+            "c": 3,
+            "r": 3.0,
+            "construction": false
+          },
+          {
+            "id": "c4",
+            "type": "circle",
+            "c": 4,
+            "r": 3.0,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 4
+        }
+      }
+    },
+    {
+      "id": 529,
+      "name": "ElectronicsTray_LocatingShoulders",
+      "suppressed": false,
+      "param_names": [
+        "d47"
+      ],
+      "type": "extrude",
+      "sketch": 528,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "5.3",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "join",
+      "targets": [
+        "ElectronicsTray"
+      ]
+    },
+    {
+      "id": 530,
+      "name": "Sk_TrayLocatingPegs",
+      "suppressed": false,
+      "param_names": [
+        "d222"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XY"
+        },
+        "distance": "28.8"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [30.0, 100.5],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [88.0, 100.5],
+            "fixed": false
+          },
+          {
+            "id": "c3.center",
+            "pos": [30.0, 149.5],
+            "fixed": false
+          },
+          {
+            "id": "c4.center",
+            "pos": [88.0, 149.5],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 1.225,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 2,
+            "r": 1.225,
+            "construction": false
+          },
+          {
+            "id": "c3",
+            "type": "circle",
+            "c": 3,
+            "r": 1.225,
+            "construction": false
+          },
+          {
+            "id": "c4",
+            "type": "circle",
+            "c": 4,
+            "r": 1.225,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 4
+        }
+      }
+    },
+    {
+      "id": 531,
+      "name": "ElectronicsTray_LocatingPegs",
+      "suppressed": false,
+      "param_names": [
+        "d223"
+      ],
+      "type": "extrude",
+      "sketch": 530,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "2.8",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "join",
+      "targets": [
+        "ElectronicsTray"
+      ]
+    },
+    {
+      "id": 532,
+      "name": "Sk_TraySnapClipLeft",
+      "suppressed": false,
+      "param_names": [
+        "d224"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XZ"
+        },
+        "distance": "120"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [23.5, -23.8],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [26.2, -23.8],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [26.2, -31.0],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [27.7, -31.0],
+            "fixed": false
+          },
+          {
+            "id": "l4.end",
+            "pos": [27.7, -32.4],
+            "fixed": false
+          },
+          {
+            "id": "l5.end",
+            "pos": [25.5, -34.2],
+            "fixed": false
+          },
+          {
+            "id": "l6.end",
+            "pos": [23.5, -34.2],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 5,
+            "construction": false
+          },
+          {
+            "id": "l5",
+            "type": "line",
+            "a": 5,
+            "b": 6,
+            "construction": false
+          },
+          {
+            "id": "l6",
+            "type": "line",
+            "a": 6,
+            "b": 7,
+            "construction": false
+          },
+          {
+            "id": "l7",
+            "type": "line",
+            "a": 7,
+            "b": 1,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "l": 7
+        }
+      }
+    },
+    {
+      "id": 533,
+      "name": "ElectronicsTray_SnapClipLeft",
+      "suppressed": false,
+      "param_names": [
+        "d225"
+      ],
+      "type": "extrude",
+      "sketch": 532,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "10",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "join",
+      "targets": [
+        "ElectronicsTray"
+      ]
+    },
+    {
+      "id": 534,
+      "name": "Sk_TraySnapClipRearRight",
+      "suppressed": false,
+      "param_names": [
+        "d226"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "88"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [95.0, 23.8],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [96.7, 23.8],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [96.7, 31.0],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [98.2, 31.0],
+            "fixed": false
+          },
+          {
+            "id": "l4.end",
+            "pos": [98.2, 32.4],
+            "fixed": false
+          },
+          {
+            "id": "l5.end",
+            "pos": [96.2, 34.2],
+            "fixed": false
+          },
+          {
+            "id": "l6.end",
+            "pos": [95.0, 34.2],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 5,
+            "construction": false
+          },
+          {
+            "id": "l5",
+            "type": "line",
+            "a": 5,
+            "b": 6,
+            "construction": false
+          },
+          {
+            "id": "l6",
+            "type": "line",
+            "a": 6,
+            "b": 7,
+            "construction": false
+          },
+          {
+            "id": "l7",
+            "type": "line",
+            "a": 7,
+            "b": 1,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "l": 7
+        }
+      }
+    },
+    {
+      "id": 535,
+      "name": "ElectronicsTray_SnapClipRearRight",
+      "suppressed": false,
+      "param_names": [
+        "d227"
+      ],
+      "type": "extrude",
+      "sketch": 534,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "10",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "join",
+      "targets": [
+        "ElectronicsTray"
+      ]
+    },
+    {
+      "id": 536,
+      "name": "Sk_TraySnapClipFront",
+      "suppressed": false,
+      "param_names": [
+        "d228"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "54"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [153.3, 23.8],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [156.5, 23.8],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [156.5, 34.2],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [154.0, 34.2],
+            "fixed": false
+          },
+          {
+            "id": "l4.end",
+            "pos": [151.8, 32.4],
+            "fixed": false
+          },
+          {
+            "id": "l5.end",
+            "pos": [151.8, 31.0],
+            "fixed": false
+          },
+          {
+            "id": "l6.end",
+            "pos": [153.3, 31.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 5,
+            "construction": false
+          },
+          {
+            "id": "l5",
+            "type": "line",
+            "a": 5,
+            "b": 6,
+            "construction": false
+          },
+          {
+            "id": "l6",
+            "type": "line",
+            "a": 6,
+            "b": 7,
+            "construction": false
+          },
+          {
+            "id": "l7",
+            "type": "line",
+            "a": 7,
+            "b": 1,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "l": 7
+        }
+      }
+    },
+    {
+      "id": 537,
+      "name": "ElectronicsTray_SnapClipFront",
+      "suppressed": false,
+      "param_names": [
+        "d229"
+      ],
+      "type": "extrude",
+      "sketch": 536,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "10",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "join",
+      "targets": [
+        "ElectronicsTray"
+      ]
     }
   ],
-  "next_id": 528,
+  "next_id": 538,
   "deleted_feature_names": {
     "174": "FrontCutDeck_AnvilGroove",
     "175": "CuttingMatStrip_Solid",
@@ -7705,6 +8193,8 @@
     "346": "F_RotaryBlade",
     "347": "F_BladeAxlePin",
     "374": "ElectronicsTray_FrontCover",
+    "380": "Sk_PicoStandoffs",
+    "381": "ElectronicsTray_PicoStandoffs",
     "455": "SidePlate_Left_GantryM5",
     "459": "SidePlate_Right_GantryM5",
     "460": "Sk_Extrusion_Gantry",

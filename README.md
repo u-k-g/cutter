@@ -27,7 +27,7 @@ The cutter axis uses TMC2209 StallGuard sensorless homing against integral print
 
 ## CAD source
 
-The 39-body SolidCraft assembly is stored as plain JSON in [cad/foam_cutter.json](cad/foam_cutter.json). All 14 printed parts carry flat print-face metadata for zero-support slicer export.
+The 39-body SolidCraft assembly is stored as plain JSON in [cad/foam_cutter.json](cad/foam_cutter.json). All 14 structural printed parts carry flat print-face metadata for zero-support slicer export.
 
 ## Controller
 
@@ -39,58 +39,60 @@ The 39-body SolidCraft assembly is stored as plain JSON in [cad/foam_cutter.json
 | Host and programming port | Onboard USB-C directly to the RP2040, exposed through a 14 x 9 mm cutout on `SidePlate_Right` |
 | Stepper drivers | 4x onboard TMC2209 in UART mode with onboard DIAG jumpers for StallGuard sensorless homing |
 | Power input | 12 V to 24 V DC screw terminal with onboard 5 V and 3.3 V regulation, routed through a 16 x 12 mm slot on `SidePlate_Right` |
-| Footprint | 85 x 56 mm, 58 x 49 mm M2.5 Raspberry Pi mounting pattern |
+| Footprint | 85 x 56 mm PCB, 58 x 49 mm mounting hole pattern |
 | Bay clearance | 26.0 mm vertical headroom below `FrontCutDeck`, 6.5 mm rear clearance to `DriveRoller_Rubber` |
+
+`BTT_SKR_Pico_V1` snaps directly onto `ElectronicsTray` via four printed locating pegs and three perimeter snap-fit clips. The board uses zero M2.5 screws.
 
 ### Wiring
 
 - Plug `Motor_Cutter` (NEMA 17, 34 mm) into the `X` 4-pin JST-XH stepper header and install the `X-DIAG` jumper for StallGuard sensorless homing.
 - Plug `Motor_Feed` (NEMA 17, 40 mm) into the `Y` 4-pin JST-XH stepper header (leave `Y-DIAG` open).
-- Connect a 12 V 2 A (or 24 V 2 A) DC supply to the board power screw terminal.
+- Connect the salvaged 24 V DC supply to the board power screw terminal.
 - Plug USB-C straight into `SidePlate_Right` to flash firmware or send length and count commands over USB serial.
 
 ## Hardware bill of materials
 
+See [BOM.md](BOM.md) for the full itemized bill of materials with exact counts for purchased parts, salvaged parts, fasteners, printed parts, and tools.
+
 | Item | Quantity | Specification | Use |
 | --- | --- | --- | --- |
-| BIGTREETECH SKR Pico V1.0 | 1 | RP2040, USB-C, 4x TMC2209 | Motion controller |
-| 12 V or 24 V DC power supply | 1 | >= 2 A | Controller and stepper power |
-| 2020 aluminum extrusion | 2 | 224 mm (cut from Ender 3) | Front and rear base rails |
-| MGN12 linear rail + MGN12H block | 1 | 242 mm rail length, pocketed directly into side plates and clamped with 2x top M3 screws | Cutter linear gantry |
-| NEMA 17 stepper | 1 | 40 mm body (Ender 3 extruder motor) | Direct-drive pinch roller feed |
-| NEMA 17 stepper | 1 | 34 mm body (Ender 3 X/Y/Z motor) | Cutter belt drive |
-| 608ZZ bearing | 4 | 22x8x7 mm | Pinch rollers |
-| Steel drive shaft | 1 | 8 mm (or 5/16 inch, 7.94 mm) x 257 mm | Pinch roller drive |
-| Steel idler shaft | 1 | 8 mm (or 5/16 inch, 7.94 mm) x 240 mm | Pinch roller idler |
-| TPU or rubber drive sleeve | 1 | 32 mm OD, 160 mm wide | Pinch roller drive |
-| TPU or rubber idler sleeve | 1 | 26 mm OD, 160 mm wide | Pinch roller idler |
+| BIGTREETECH SKR Pico V1.0 | 1 | RP2040, USB-C, 4x onboard TMC2209 with DIAG jumpers, install `X-DIAG` | Motion controller snapped onto `ElectronicsTray` |
+| USB-C data cable | 1 | USB-C to host USB | Firmware flashing and USB serial control |
+| 24 V DC power supply | 1 | Salvaged Ender 3 stock PSU | Controller and stepper power |
+| 2020 aluminum extrusion | 2 | 224 mm (cut from Ender 3 X-bar and top bar, M5 tap cut ends) | Front and rear base rails |
+| MGN12 linear rail + MGN12H block | 1 | 242 mm rail length, pocketed into side plates and clamped with 2x M3 x 12 mm screws | Cutter linear gantry |
+| NEMA 17 stepper | 1 | 40 mm body, D-shaft (Ender 3 extruder motor) | Direct-drive pinch roller feed on `Y` |
+| NEMA 17 stepper | 1 | 34 mm body (Ender 3 X/Y/Z motor) | Cutter belt drive on `X` |
+| 608ZZ bearing | 4 | 22 mm OD x 8 mm ID x 7 mm wide | Pinch rollers |
+| Steel drive shaft (`DriveShaft`) | 1 | 8 mm (or 5/16 inch, 7.94 mm) x 257 mm | Pinch roller drive |
+| Steel idler shaft (`IdlerShaft`) | 1 | 8 mm (or 5/16 inch, 7.94 mm) x 240 mm | Pinch roller idler |
+| TPU or rubber drive sleeve (`DriveRoller_Rubber`) | 1 | 32 mm OD, 160 mm wide, 95A TPU or rubber tubing | Pinch roller drive |
+| TPU or rubber idler sleeve (`IdlerRoller_Rubber`) | 1 | 26 mm OD, 160 mm wide, 95A TPU or rubber tubing | Pinch roller idler |
 | 5 mm to 8 mm shaft coupler | 1 | 19 mm OD x 25 mm long (Ender 3 Z coupler) | Direct-drive feed shaft coupling |
-| GT2 20T pulley | 1 | 5 mm bore | Cutter motor drive |
-| GT2 20T smooth idler | 1 | 5 mm bore | Cutter belt idler |
-| GT2 open belt | 1 | ~630 mm, 6 mm wide | Cutter axis |
-| 18 mm snap-off utility blade | 1 | Snapped to 3 segments, 28 x 18 x 0.5 mm | Cross-cut blade clamped at 35 deg on `CutterCarriage` by `BladeClampCap` |
-| Light compression spring | 2 | 8 to 9 mm OD, ~15 mm free length | Upper pinch roller tension only |
-| Silicone or rubber grip strip | Optional | Thin strip cut to clamp bar length | Glued under `FrontClampBar` if extra front friction on the foam is wanted |
-| Fasteners | as required | M5 | 2020 ends (4x), idler bolt, tray mounts, and spring tensioners |
-| Fasteners | as required | M4 | Decks and motor brackets |
-| Pivot screw | 2 | M3 x 16 mm (or M3 x 20 mm) | `FrontClampBar` hinge pins |
-| Clamp screw | 2 | M3 x 10 mm | `BladeClampCap` mounting screws |
-| Fasteners | as required | M3 | NEMA 17 mounts, MGN12H block (4x M3), and side-plate rail clamp screws (2x M3) |
-| Fasteners | 4 | M2.5 x 6 mm | SKR Pico V1.0 mounting |
+| GT2 20T drive pulley | 1 | 5 mm bore, 6 mm belt | Cutter motor drive |
+| GT2 20T smooth idler pulley | 1 | 5 mm bore | Cutter belt idler |
+| GT2 open belt | 1 | ~630 mm, 6 mm wide, zip-tied at the belt clamp | Cutter axis |
+| 18 mm snap-off utility blade | 1 | Olfa 18 mm snapped to 3 segments, 28 x 18 x 0.5 mm | Cross-cut blade clamped at 35 deg on `CutterCarriage` by `BladeClampCap` |
+| Light compression spring | 2 | 9 mm OD, ~15 mm free length (cut-down Ender 3 bed springs) | Upper pinch roller tension only |
+| Silicone or rubber grip strip | Optional | Thin strip about 155 x 8 mm | Glued under `FrontClampBar` if extra front friction on the foam is wanted |
+| M5 fasteners | 9 SHCS | 6x M5 x 16 mm, 2x M5 x 10 mm, 1x M5 x 35 mm, plus 2x M5 nuts, 1x M5 nyloc nut, 2x M5 T-nuts, and 2x M5 washers | 2020 ends, spring tensioners, tray mounts, and left idler axle |
+| M4 fasteners | 20 SHCS | 8x M4 x 16 mm and 12x M4 x 20 mm, plus 12x M4 heat-set inserts and 8x M4 nuts | Decks, feed motor mount, cutter motor bracket, and idler pulley bracket |
+| M3 fasteners | 20 SHCS | 14x M3 x 10 mm, 4x M3 x 12 mm, and 2x M3 x 20 mm, plus 4x M3 nuts and 2x M3 nyloc nuts | Motors, MGN12H saddle, rail clamps, blade cap, hold-down bridge, and clamp bar pivots |
 
 ## 3D printed parts
 
-All 14 parts print flat without supports. The largest dimension on any part is 223.6 mm.
+All 14 structural parts print flat without supports. The largest dimension on any structural part is 223.6 mm. Two 95A TPU grip sleeves (`DriveRoller_Rubber` and `IdlerRoller_Rubber`) cover the pinch rollers and can also be cut from rubber tubing. [BOM.md](BOM.md) lists overall sizes and recommended materials.
 
 | Part | Function |
 | --- | --- |
-| `SidePlate_Left` | Left frame side plate with StallGuard hard-stop and feed motor mount holes |
-| `SidePlate_Right` | Right frame side plate with StallGuard hard-stop, USB-C window, and power slot |
-| `FeedMotorMount` | Open-sided U-bracket holding `Motor_Feed` over the 5x8 mm shaft coupler |
+| `SidePlate_Left` | Left frame side plate with StallGuard hard-stop, MGN12 pocket, and feed motor mount holes |
+| `SidePlate_Right` | Right frame side plate with StallGuard hard-stop, MGN12 pocket, USB-C window, and power slot |
+| `FeedMotorMount` | Open-sided U-bracket holding `Motor_Feed` in line with the 5 mm to 8 mm shaft coupler |
 | `RearFeedDeck` | Rear flared guide (156 mm channel) and feed deck |
 | `FrontCutDeck` | Front cut bed with a 1.6 mm through-slot for the slanted utility razor and no anvil mat |
 | `HoldDownBridge` | Anti-lift hold-down bridge (2.5 mm foam exit throat) |
-| `ElectronicsTray` | SKR Pico V1.0 tray with 58 x 49 mm M2.5 standoffs |
+| `ElectronicsTray` | SKR Pico V1.0 snap-fit tray with four locating pegs, three perimeter snap-fit clips, and two M5 x 10 mm T-slot mounting holes |
 | `IdlerBlock_Left` | Left spring-loaded idler bearing block |
 | `IdlerBlock_Right` | Right spring-loaded idler bearing block |
 | `CutterCarriage` | Rigid MGN12H saddle with a 35 deg blade spine, belt clamp, StallGuard bumper, and integral cam-lift wedge |
