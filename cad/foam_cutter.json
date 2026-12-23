@@ -8109,9 +8109,669 @@
       "targets": [
         "ElectronicsTray"
       ]
+    },
+    {
+      "id": 554,
+      "name": "SidePlate_Left_PatchRearM5",
+      "suppressed": false,
+      "param_names": [
+        "d230",
+        "d231",
+        "d232"
+      ],
+      "participants": [
+        "SidePlate_Left"
+      ],
+      "type": "box",
+      "corner": [-122.0, 11.0, 5.0],
+      "length": "10",
+      "width": "10",
+      "height": "10",
+      "operation": "join"
+    },
+    {
+      "id": 555,
+      "name": "SidePlate_Left_PatchFrontM5",
+      "suppressed": false,
+      "param_names": [
+        "d233",
+        "d234",
+        "d235"
+      ],
+      "participants": [
+        "SidePlate_Left"
+      ],
+      "type": "box",
+      "corner": [-122.0, 141.0, 5.0],
+      "length": "10",
+      "width": "10",
+      "height": "10",
+      "operation": "join"
+    },
+    {
+      "id": 556,
+      "name": "SidePlate_Right_PatchRearM5",
+      "suppressed": false,
+      "param_names": [
+        "d236",
+        "d237",
+        "d238"
+      ],
+      "participants": [
+        "SidePlate_Right"
+      ],
+      "type": "box",
+      "corner": [112.0, 11.0, 5.0],
+      "length": "10",
+      "width": "10",
+      "height": "10",
+      "operation": "join"
+    },
+    {
+      "id": 557,
+      "name": "SidePlate_Right_PatchFrontM5",
+      "suppressed": false,
+      "param_names": [
+        "d239",
+        "d240",
+        "d241"
+      ],
+      "participants": [
+        "SidePlate_Right"
+      ],
+      "type": "box",
+      "corner": [112.0, 141.0, 5.0],
+      "length": "10",
+      "width": "10",
+      "height": "10",
+      "operation": "join"
+    },
+    {
+      "id": 558,
+      "name": "Sk_SidePlateL_TSlotBrackets",
+      "suppressed": false,
+      "param_names": [
+        "d242"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XY"
+        },
+        "distance": "0"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [-112.5, 26.2],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [-88.0, 26.2],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [-88.0, 31.2],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [-103.0, 31.2],
+            "fixed": false
+          },
+          {
+            "id": "l4.end",
+            "pos": [-112.5, 40.7],
+            "fixed": false
+          },
+          {
+            "id": "l6.start",
+            "pos": [-112.5, 135.8],
+            "fixed": false
+          },
+          {
+            "id": "l6.end",
+            "pos": [-88.0, 135.8],
+            "fixed": false
+          },
+          {
+            "id": "l7.end",
+            "pos": [-88.0, 130.8],
+            "fixed": false
+          },
+          {
+            "id": "l8.end",
+            "pos": [-103.0, 130.8],
+            "fixed": false
+          },
+          {
+            "id": "l9.end",
+            "pos": [-112.5, 121.3],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 5,
+            "construction": false
+          },
+          {
+            "id": "l5",
+            "type": "line",
+            "a": 5,
+            "b": 1,
+            "construction": false
+          },
+          {
+            "id": "l6",
+            "type": "line",
+            "a": 6,
+            "b": 7,
+            "construction": false
+          },
+          {
+            "id": "l7",
+            "type": "line",
+            "a": 7,
+            "b": 8,
+            "construction": false
+          },
+          {
+            "id": "l8",
+            "type": "line",
+            "a": 8,
+            "b": 9,
+            "construction": false
+          },
+          {
+            "id": "l9",
+            "type": "line",
+            "a": 9,
+            "b": 10,
+            "construction": false
+          },
+          {
+            "id": "l10",
+            "type": "line",
+            "a": 10,
+            "b": 6,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "l": 10
+        }
+      }
+    },
+    {
+      "id": 559,
+      "name": "SidePlate_Left_TSlotBrackets",
+      "suppressed": false,
+      "param_names": [
+        "d243"
+      ],
+      "type": "extrude",
+      "sketch": 558,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "19.8",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "join",
+      "targets": [
+        "SidePlate_Left"
+      ]
+    },
+    {
+      "id": 560,
+      "name": "Sk_SidePlateR_TSlotBrackets",
+      "suppressed": false,
+      "param_names": [
+        "d244"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XY"
+        },
+        "distance": "0"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [112.5, 26.2],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [88.0, 26.2],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [88.0, 31.2],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [103.0, 31.2],
+            "fixed": false
+          },
+          {
+            "id": "l4.end",
+            "pos": [112.5, 40.7],
+            "fixed": false
+          },
+          {
+            "id": "l6.start",
+            "pos": [112.5, 135.8],
+            "fixed": false
+          },
+          {
+            "id": "l6.end",
+            "pos": [88.0, 135.8],
+            "fixed": false
+          },
+          {
+            "id": "l7.end",
+            "pos": [88.0, 130.8],
+            "fixed": false
+          },
+          {
+            "id": "l8.end",
+            "pos": [103.0, 130.8],
+            "fixed": false
+          },
+          {
+            "id": "l9.end",
+            "pos": [112.5, 121.3],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 5,
+            "construction": false
+          },
+          {
+            "id": "l5",
+            "type": "line",
+            "a": 5,
+            "b": 1,
+            "construction": false
+          },
+          {
+            "id": "l6",
+            "type": "line",
+            "a": 6,
+            "b": 7,
+            "construction": false
+          },
+          {
+            "id": "l7",
+            "type": "line",
+            "a": 7,
+            "b": 8,
+            "construction": false
+          },
+          {
+            "id": "l8",
+            "type": "line",
+            "a": 8,
+            "b": 9,
+            "construction": false
+          },
+          {
+            "id": "l9",
+            "type": "line",
+            "a": 9,
+            "b": 10,
+            "construction": false
+          },
+          {
+            "id": "l10",
+            "type": "line",
+            "a": 10,
+            "b": 6,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "l": 10
+        }
+      }
+    },
+    {
+      "id": 561,
+      "name": "SidePlate_Right_TSlotBrackets",
+      "suppressed": false,
+      "param_names": [
+        "d245"
+      ],
+      "type": "extrude",
+      "sketch": 560,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "19.8",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "join",
+      "targets": [
+        "SidePlate_Right"
+      ]
+    },
+    {
+      "id": 562,
+      "name": "SidePlate_Left_RearStop",
+      "suppressed": false,
+      "param_names": [
+        "d246",
+        "d247",
+        "d248"
+      ],
+      "participants": [
+        "SidePlate_Left"
+      ],
+      "type": "box",
+      "corner": [-112.5, 0.0, 0.0],
+      "length": "3.5",
+      "width": "5.8",
+      "height": "19.8",
+      "operation": "join"
+    },
+    {
+      "id": 563,
+      "name": "SidePlate_Left_FrontStop",
+      "suppressed": false,
+      "param_names": [
+        "d249",
+        "d250",
+        "d251"
+      ],
+      "participants": [
+        "SidePlate_Left"
+      ],
+      "type": "box",
+      "corner": [-112.5, 156.2, 0.0],
+      "length": "3.5",
+      "width": "1.8",
+      "height": "19.8",
+      "operation": "join"
+    },
+    {
+      "id": 564,
+      "name": "SidePlate_Right_RearStop",
+      "suppressed": false,
+      "param_names": [
+        "d252",
+        "d253",
+        "d254"
+      ],
+      "participants": [
+        "SidePlate_Right"
+      ],
+      "type": "box",
+      "corner": [109.0, 0.0, 0.0],
+      "length": "3.5",
+      "width": "5.8",
+      "height": "19.8",
+      "operation": "join"
+    },
+    {
+      "id": 565,
+      "name": "SidePlate_Right_FrontStop",
+      "suppressed": false,
+      "param_names": [
+        "d255",
+        "d256",
+        "d257"
+      ],
+      "participants": [
+        "SidePlate_Right"
+      ],
+      "type": "box",
+      "corner": [109.0, 156.2, 0.0],
+      "length": "3.5",
+      "width": "1.8",
+      "height": "19.8",
+      "operation": "join"
+    },
+    {
+      "id": 566,
+      "name": "Sk_RearTSlotHoles",
+      "suppressed": false,
+      "param_names": [
+        "d258"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XZ"
+        },
+        "distance": "25.5"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [-96.0, -10.0],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [96.0, -10.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 2.7,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 2,
+            "r": 2.7,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2
+        }
+      }
+    },
+    {
+      "id": 567,
+      "name": "SidePlates_RearTSlotHoles",
+      "suppressed": false,
+      "param_names": [
+        "d259"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 566,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "6.5",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "cut",
+      "targets": [
+        "SidePlate_Left",
+        "SidePlate_Right"
+      ]
+    },
+    {
+      "id": 568,
+      "name": "Sk_FrontTSlotHoles",
+      "suppressed": false,
+      "param_names": [
+        "d260"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XZ"
+        },
+        "distance": "130"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [-96.0, -10.0],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [96.0, -10.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 2.7,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 2,
+            "r": 2.7,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2
+        }
+      }
+    },
+    {
+      "id": 569,
+      "name": "SidePlates_FrontTSlotHoles",
+      "suppressed": false,
+      "param_names": [
+        "d261"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 568,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "6.5",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "cut",
+      "targets": [
+        "SidePlate_Left",
+        "SidePlate_Right"
+      ]
     }
   ],
-  "next_id": 538,
+  "next_id": 570,
   "deleted_feature_names": {
     "174": "FrontCutDeck_AnvilGroove",
     "175": "CuttingMatStrip_Solid",
@@ -8821,7 +9481,7 @@
       },
       "SidePlate_Left": {
         "name": "Custom",
-        "color": [54, 60, 68],
+        "color": [30, 36, 43],
         "opacity": 1.0,
         "pbr": {
           "metallic": 0.0,
@@ -8831,7 +9491,7 @@
       },
       "SidePlate_Right": {
         "name": "Custom",
-        "color": [54, 60, 68],
+        "color": [30, 36, 43],
         "opacity": 1.0,
         "pbr": {
           "metallic": 0.0,

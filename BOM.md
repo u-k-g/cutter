@@ -14,7 +14,7 @@ This list covers the current build in [cad/foam_cutter.json](cad/foam_cutter.jso
 ## Parts salvaged from spare rail and scrapped Ender 3
 
 - 1x MGN12 linear rail with MGN12H block. Cut the rail to 242 mm so it seats in the side-plate pockets, and clamp it with the top M3 screws.
-- 2x 2020 aluminum extrusion. Cut the Ender 3 X-bar and top bar to 224 mm each and M5 tap the freshly cut ends.
+- 2x 2020 aluminum extrusion. Cut the Ender 3 X-bar and top bar to 224 mm each with zero tapping needed.
 - 1x NEMA 17 40 mm stepper from the Ender 3 extruder. It has a D-shaft and plugs into the `Y` stepper header for the pinch roller feed.
 - 1x NEMA 17 34 mm stepper from an Ender 3 X, Y, or Z axis. It plugs into the `X` stepper header for the cutter belt drive.
 - 1x 5 mm to 8 mm aluminum Z shaft coupler, 19 mm OD x 25 mm long, from the Ender 3 Z axis. It joins the 5 mm feed motor shaft to the 8 mm drive shaft.
@@ -29,9 +29,8 @@ This list covers the current build in [cad/foam_cutter.json](cad/foam_cutter.jso
 
 Exact counts below cover the full assembly. The build uses zero M2.5 screws.
 
-- 4x M5 x 16 mm SHCS for the side plates to the tapped 2020 ends.
 - 2x M5 x 16 mm SHCS + 2x M5 nuts for the upper pinch roller spring tensioners.
-- 2x M5 x 10 mm SHCS + 2x M5 2020 T-nuts for `ElectronicsTray` to the front 2020 top T-slot.
+- 6x M5 x 10 mm SHCS + 6x M5 2020 T-nuts. 4x for the four integral angled T-slot corner brackets on `SidePlate_Left` and `SidePlate_Right` to the inboard 2020 T-slots, and 2x for `ElectronicsTray` to the front 2020 top T-slot.
 - 1x M5 x 35 mm SHCS + 1x M5 nyloc nut + 2x M5 washers for the left cutter idler axle (`IdlerBolt_M5`).
 - 8x M4 x 16 mm SHCS + 8x M4 heat-set inserts for the side plates to `RearFeedDeck` and `FrontCutDeck`.
 - 4x M4 x 20 mm SHCS + 4x M4 heat-set inserts for `SidePlate_Left` to `FeedMotorMount`.
@@ -51,8 +50,8 @@ The 14 structural bodies print flat with zero supports. The two grip sleeves pri
 
 | Body | Overall size (mm) | Function |
 | --- | --- | --- |
-| `SidePlate_Left` | 21.8 x 158 x 134 | Left frame side plate with 10 mm plate thickness, hard-stop boss, MGN12 pocket and clamp hole, and feed motor mount holes |
-| `SidePlate_Right` | 21.8 x 158 x 134 | Right frame side plate with 10 mm plate thickness, hard-stop boss, MGN12 pocket and clamp hole, USB-C window, and power slot |
+| `SidePlate_Left` | 34 x 158 x 134 | Left frame side plate with 10 mm plate thickness, integral 45 deg angled T-slot corner brackets and 2020 registration stops (no end-tapping), hard-stop boss, MGN12 pocket and clamp hole, and feed motor mount holes |
+| `SidePlate_Right` | 34 x 158 x 134 | Right frame side plate with 10 mm plate thickness, integral 45 deg angled T-slot corner brackets and 2020 registration stops (no end-tapping), hard-stop boss, MGN12 pocket and clamp hole, USB-C window, and power slot |
 | `RearFeedDeck` | 223.6 x 53 x 16 | Rear feed deck with flared 156 mm guide fences and four M4 insert locations |
 | `FrontCutDeck` | 223.6 x 67 x 5 | Front cutting bed with a 1.6 mm through-slot for the blade |
 | `HoldDownBridge` | 223.6 x 16 x 9.9 | Anti-lift bridge forming the 2.5 mm foam exit throat |
@@ -78,7 +77,6 @@ Use PETG as the baseline material for all structural parts. Use PA612-CF or PPA-
 ## Tools needed
 
 - Hacksaw or angle grinder to cut the 2020 extrusion, MGN12 rail, and steel shafts to length.
-- M5 tap and tap wrench to cut M5 threads in the freshly cut 2020 center bores.
 - Soldering iron with a flat tip to heat-set the 12x M4 inserts into the decks and motor mount.
 - 2 mm, 2.5 mm, 3 mm, and 4 mm hex keys for the M3, M4, and M5 socket-head screws and small pulley or coupler fasteners.
 - Zip ties to lock both ends of the GT2 open belt at the `CutterCarriage` belt clamp.

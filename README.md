@@ -60,7 +60,7 @@ See [BOM.md](BOM.md) for the full itemized bill of materials with exact counts f
 | BIGTREETECH SKR Pico V1.0 | 1 | RP2040, USB-C, 4x onboard TMC2209 with DIAG jumpers, install `X-DIAG` | Motion controller snapped onto `ElectronicsTray` |
 | USB-C data cable | 1 | USB-C to host USB | Firmware flashing and USB serial control |
 | 24 V DC power supply | 1 | Salvaged Ender 3 stock PSU | Controller and stepper power |
-| 2020 aluminum extrusion | 2 | 224 mm (cut from Ender 3 X-bar and top bar, M5 tap cut ends) | Front and rear base rails |
+| 2020 aluminum extrusion | 2 | 224 mm (cut from Ender 3 X-bar and top bar, zero tapping) | Front and rear base rails |
 | MGN12 linear rail + MGN12H block | 1 | 242 mm rail length, pocketed into side plates and clamped with 2x M3 x 12 mm screws | Cutter linear gantry |
 | NEMA 17 stepper | 1 | 40 mm body, D-shaft (Ender 3 extruder motor) | Direct-drive pinch roller feed on `Y` |
 | NEMA 17 stepper | 1 | 34 mm body (Ender 3 X/Y/Z motor) | Cutter belt drive on `X` |
@@ -76,7 +76,7 @@ See [BOM.md](BOM.md) for the full itemized bill of materials with exact counts f
 | 18 mm snap-off utility blade | 1 | Olfa 18 mm snapped to 3 segments, 28 x 18 x 0.5 mm | Cross-cut blade clamped at 35 deg on `CutterCarriage` by `BladeClampCap` |
 | Light compression spring | 2 | 9 mm OD, ~15 mm free length (cut-down Ender 3 bed springs) | Upper pinch roller tension only |
 | Silicone or rubber grip strip | Optional | Thin strip about 155 x 8 mm | Glued under `FrontClampBar` if extra front friction on the foam is wanted |
-| M5 fasteners | 9 SHCS | 6x M5 x 16 mm, 2x M5 x 10 mm, 1x M5 x 35 mm, plus 2x M5 nuts, 1x M5 nyloc nut, 2x M5 T-nuts, and 2x M5 washers | 2020 ends, spring tensioners, tray mounts, and left idler axle |
+| M5 fasteners | 9 SHCS | 6x M5 x 10 mm, 2x M5 x 16 mm, 1x M5 x 35 mm, plus 6x M5 T-nuts, 2x M5 nuts, 1x M5 nyloc nut, and 2x M5 washers | Integral side-plate T-slot brackets, `ElectronicsTray`, spring tensioners, and left idler axle |
 | M4 fasteners | 20 SHCS | 8x M4 x 16 mm and 12x M4 x 20 mm, plus 12x M4 heat-set inserts and 8x M4 nuts | Decks, feed motor mount, cutter motor bracket, and idler pulley bracket |
 | M3 fasteners | 20 SHCS | 14x M3 x 10 mm, 4x M3 x 12 mm, and 2x M3 x 20 mm, plus 4x M3 nuts and 2x M3 nyloc nuts | Motors, MGN12H saddle, rail clamps, blade cap, hold-down bridge, and clamp bar pivots |
 
@@ -86,8 +86,8 @@ All 14 structural parts print flat without supports. The largest dimension on an
 
 | Part | Function |
 | --- | --- |
-| `SidePlate_Left` | Left frame side plate with StallGuard hard-stop, MGN12 pocket, and feed motor mount holes |
-| `SidePlate_Right` | Right frame side plate with StallGuard hard-stop, MGN12 pocket, USB-C window, and power slot |
+| `SidePlate_Left` | Left frame side plate with integral angled T-slot corner brackets, StallGuard hard-stop, MGN12 pocket, and feed motor mount holes |
+| `SidePlate_Right` | Right frame side plate with integral angled T-slot corner brackets, StallGuard hard-stop, MGN12 pocket, USB-C window, and power slot |
 | `FeedMotorMount` | Open-sided U-bracket holding `Motor_Feed` in line with the 5 mm to 8 mm shaft coupler |
 | `RearFeedDeck` | Rear flared guide (156 mm channel) and feed deck |
 | `FrontCutDeck` | Front cut bed with a 1.6 mm through-slot for the slanted utility razor and no anvil mat |
