@@ -460,501 +460,6 @@
       "operation": "cut"
     },
     {
-      "id": 10,
-      "name": "CutterTower_Right_Main_Sk",
-      "suppressed": false,
-      "param_names": [
-        "d16"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "112"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "l1.start",
-            "pos": [98.0, 33.2],
-            "fixed": false
-          },
-          {
-            "id": "l1.end",
-            "pos": [158.0, 33.2],
-            "fixed": false
-          },
-          {
-            "id": "l2.end",
-            "pos": [158.0, 134.0],
-            "fixed": false
-          },
-          {
-            "id": "l3.end",
-            "pos": [124.0, 134.0],
-            "fixed": false
-          },
-          {
-            "id": "l4.end",
-            "pos": [98.0, 116.7],
-            "fixed": false
-          },
-          {
-            "id": "c1.center",
-            "pos": [104.0, 69.5],
-            "fixed": false
-          },
-          {
-            "id": "c2.center",
-            "pos": [146.0, 69.5],
-            "fixed": false
-          },
-          {
-            "id": "c3.center",
-            "pos": [128.0, 60.0],
-            "fixed": false
-          },
-          {
-            "id": "c4.center",
-            "pos": [128.0, 82.0],
-            "fixed": false
-          },
-          {
-            "id": "c5.center",
-            "pos": [148.0, 60.0],
-            "fixed": false
-          },
-          {
-            "id": "c6.center",
-            "pos": [148.0, 82.0],
-            "fixed": false
-          },
-          {
-            "id": "c7.center",
-            "pos": [138.0, 76.5],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "l1",
-            "type": "line",
-            "a": 1,
-            "b": 2,
-            "construction": false
-          },
-          {
-            "id": "l2",
-            "type": "line",
-            "a": 2,
-            "b": 3,
-            "construction": false
-          },
-          {
-            "id": "l3",
-            "type": "line",
-            "a": 3,
-            "b": 4,
-            "construction": false
-          },
-          {
-            "id": "l4",
-            "type": "line",
-            "a": 4,
-            "b": 5,
-            "construction": false
-          },
-          {
-            "id": "l5",
-            "type": "line",
-            "a": 5,
-            "b": 1,
-            "construction": false
-          },
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 6,
-            "r": 2.15,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 7,
-            "r": 2.15,
-            "construction": false
-          },
-          {
-            "id": "c3",
-            "type": "circle",
-            "c": 8,
-            "r": 2.15,
-            "construction": false
-          },
-          {
-            "id": "c4",
-            "type": "circle",
-            "c": 9,
-            "r": 2.15,
-            "construction": false
-          },
-          {
-            "id": "c5",
-            "type": "circle",
-            "c": 10,
-            "r": 2.15,
-            "construction": false
-          },
-          {
-            "id": "c6",
-            "type": "circle",
-            "c": 11,
-            "r": 2.15,
-            "construction": false
-          },
-          {
-            "id": "c7",
-            "type": "circle",
-            "c": 12,
-            "r": 1.65,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 7,
-          "l": 5
-        }
-      }
-    },
-    {
-      "id": 11,
-      "name": "CutterTower_Right_MainPlate",
-      "suppressed": false,
-      "body_names": [
-        "CutterTower_Right"
-      ],
-      "requested_body_names": [
-        "CutterTower_Right"
-      ],
-      "param_names": [
-        "d17"
-      ],
-      "type": "extrude",
-      "sketch": 10,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "10",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "new_body"
-    },
-    {
-      "id": 12,
-      "name": "CutterTower_Right_Foot_Sk",
-      "suppressed": false,
-      "param_names": [
-        "d18"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "118"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "l1.start",
-            "pos": [98.0, 22.2],
-            "fixed": false
-          },
-          {
-            "id": "l1.end",
-            "pos": [158.0, 22.2],
-            "fixed": false
-          },
-          {
-            "id": "l2.end",
-            "pos": [158.0, 33.6],
-            "fixed": false
-          },
-          {
-            "id": "l3.end",
-            "pos": [98.0, 33.6],
-            "fixed": false
-          },
-          {
-            "id": "c1.center",
-            "pos": [120.0, 27.5],
-            "fixed": false
-          },
-          {
-            "id": "c2.center",
-            "pos": [153.5, 27.5],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "l1",
-            "type": "line",
-            "a": 1,
-            "b": 2,
-            "construction": false
-          },
-          {
-            "id": "l2",
-            "type": "line",
-            "a": 2,
-            "b": 3,
-            "construction": false
-          },
-          {
-            "id": "l3",
-            "type": "line",
-            "a": 3,
-            "b": 4,
-            "construction": false
-          },
-          {
-            "id": "l4",
-            "type": "line",
-            "a": 4,
-            "b": 1,
-            "construction": false
-          },
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 5,
-            "r": 2.15,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 6,
-            "r": 2.15,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 2,
-          "l": 4
-        }
-      }
-    },
-    {
-      "id": 13,
-      "name": "CutterTower_Right_LapFoot",
-      "suppressed": false,
-      "param_names": [
-        "d19"
-      ],
-      "type": "extrude",
-      "sketch": 12,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "4",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "join",
-      "targets": [
-        "CutterTower_Right"
-      ]
-    },
-    {
-      "id": 14,
-      "name": "CutterTower_Right_HardStop",
-      "suppressed": false,
-      "param_names": [
-        "d20",
-        "d21",
-        "d22"
-      ],
-      "participants": [
-        "CutterTower_Right"
-      ],
-      "type": "box",
-      "corner": [100.2, 129.0, 103.5],
-      "length": "12.8",
-      "width": "14",
-      "height": "10",
-      "operation": "join"
-    },
-    {
-      "id": 15,
-      "name": "CutterTower_Right_MGN12Pocket",
-      "suppressed": false,
-      "param_names": [
-        "d23",
-        "d24",
-        "d25"
-      ],
-      "participants": [
-        "CutterTower_Right"
-      ],
-      "name_kept_by": [],
-      "type": "box",
-      "corner": [111.0, 131.8, 115.8],
-      "length": "12",
-      "width": "12.4",
-      "height": "8.4",
-      "operation": "cut"
-    },
-    {
-      "id": 16,
-      "name": "CutterTower_Right_MGN12ClampM3_Sk",
-      "suppressed": false,
-      "param_names": [
-        "d26"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "XY"
-        },
-        "distance": "123.5"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "c1.center",
-            "pos": [117.0, 138.0],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 1,
-            "r": 1.5,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 1
-        }
-      }
-    },
-    {
-      "id": 17,
-      "name": "CutterTower_Right_MGN12ClampM3",
-      "suppressed": false,
-      "param_names": [
-        "d27"
-      ],
-      "name_kept_by": [],
-      "type": "extrude",
-      "sketch": 16,
-      "profiles": {
-        "type": "all"
-      },
-      "extent": {
-        "distance": "11",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "cut",
-      "targets": [
-        "CutterTower_Right"
-      ]
-    },
-    {
-      "id": 18,
-      "name": "CutterTower_Right_BeltPassThrough",
-      "suppressed": false,
-      "param_names": [
-        "d28",
-        "d29",
-        "d30"
-      ],
-      "participants": [
-        "CutterTower_Right"
-      ],
-      "name_kept_by": [],
-      "type": "box",
-      "corner": [111.0, 145.2, 105.0],
-      "length": "12",
-      "width": "3.3",
-      "height": "8",
-      "operation": "cut"
-    },
-    {
-      "id": 19,
-      "name": "CutterTower_Right_USBC_Arch",
-      "suppressed": false,
-      "param_names": [
-        "d31",
-        "d32",
-        "d33"
-      ],
-      "participants": [
-        "CutterTower_Right"
-      ],
-      "name_kept_by": [],
-      "type": "box",
-      "corner": [111.5, 99.0, 22.0],
-      "length": "11",
-      "width": "12",
-      "height": "18",
-      "operation": "cut"
-    },
-    {
-      "id": 20,
-      "name": "CutterTower_Right_PowerArch",
-      "suppressed": false,
-      "param_names": [
-        "d34",
-        "d35",
-        "d36"
-      ],
-      "participants": [
-        "CutterTower_Right"
-      ],
-      "name_kept_by": [],
-      "type": "box",
-      "corner": [111.5, 133.0, 22.0],
-      "length": "11",
-      "width": "16",
-      "height": "22",
-      "operation": "cut"
-    },
-    {
       "id": 21,
       "name": "Sk_BracketLeftFlange",
       "suppressed": false,
@@ -4136,9 +3641,517 @@
         "direction": "positive"
       },
       "operation": "new_body"
+    },
+    {
+      "id": 78,
+      "name": "CutterTower_Right_Main_Sk_v2",
+      "suppressed": false,
+      "param_names": [
+        "d16"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "112"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [94.0, 33.2],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [158.0, 33.2],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [158.0, 134.0],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [124.0, 134.0],
+            "fixed": false
+          },
+          {
+            "id": "l4.end",
+            "pos": [94.0, 114.0],
+            "fixed": false
+          },
+          {
+            "id": "c1.center",
+            "pos": [104.0, 69.5],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [146.0, 69.5],
+            "fixed": false
+          },
+          {
+            "id": "c3.center",
+            "pos": [128.0, 60.0],
+            "fixed": false
+          },
+          {
+            "id": "c4.center",
+            "pos": [128.0, 82.0],
+            "fixed": false
+          },
+          {
+            "id": "c5.center",
+            "pos": [148.0, 60.0],
+            "fixed": false
+          },
+          {
+            "id": "c6.center",
+            "pos": [148.0, 82.0],
+            "fixed": false
+          },
+          {
+            "id": "c7.center",
+            "pos": [138.0, 76.5],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 5,
+            "construction": false
+          },
+          {
+            "id": "l5",
+            "type": "line",
+            "a": 5,
+            "b": 1,
+            "construction": false
+          },
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 6,
+            "r": 2.15,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 7,
+            "r": 2.15,
+            "construction": false
+          },
+          {
+            "id": "c3",
+            "type": "circle",
+            "c": 8,
+            "r": 2.15,
+            "construction": false
+          },
+          {
+            "id": "c4",
+            "type": "circle",
+            "c": 9,
+            "r": 2.15,
+            "construction": false
+          },
+          {
+            "id": "c5",
+            "type": "circle",
+            "c": 10,
+            "r": 2.15,
+            "construction": false
+          },
+          {
+            "id": "c6",
+            "type": "circle",
+            "c": 11,
+            "r": 2.15,
+            "construction": false
+          },
+          {
+            "id": "c7",
+            "type": "circle",
+            "c": 12,
+            "r": 1.65,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 7,
+          "l": 5
+        }
+      }
+    },
+    {
+      "id": 79,
+      "name": "CutterTower_Right_MainPlate_v2",
+      "suppressed": false,
+      "body_names": [
+        "CutterTower_Right"
+      ],
+      "requested_body_names": [
+        "CutterTower_Right"
+      ],
+      "param_names": [
+        "d17"
+      ],
+      "type": "extrude",
+      "sketch": 78,
+      "profiles": {
+        "type": "drawn_material"
+      },
+      "extent": {
+        "distance": "10",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 80,
+      "name": "CutterTower_Right_Foot_Sk_v2",
+      "suppressed": false,
+      "param_names": [
+        "d18"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "118"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [94.0, 22.2],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [158.0, 22.2],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [158.0, 33.6],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [94.0, 33.6],
+            "fixed": false
+          },
+          {
+            "id": "c1.center",
+            "pos": [120.0, 27.5],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [153.5, 27.5],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 1,
+            "construction": false
+          },
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 5,
+            "r": 2.15,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 6,
+            "r": 2.15,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2,
+          "l": 4
+        }
+      }
+    },
+    {
+      "id": 81,
+      "name": "CutterTower_Right_LapFoot_v2",
+      "suppressed": false,
+      "param_names": [
+        "d19"
+      ],
+      "type": "extrude",
+      "sketch": 80,
+      "profiles": {
+        "type": "drawn_material"
+      },
+      "extent": {
+        "distance": "4",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "join",
+      "targets": [
+        "CutterTower_Right"
+      ]
+    },
+    {
+      "id": 82,
+      "name": "CutterTower_Right_HardStop_v2",
+      "suppressed": false,
+      "param_names": [
+        "d20",
+        "d21",
+        "d22"
+      ],
+      "participants": [
+        "CutterTower_Right"
+      ],
+      "type": "box",
+      "corner": [100.2, 129.0, 103.5],
+      "length": "12.8",
+      "width": "14",
+      "height": "10",
+      "operation": "join"
+    },
+    {
+      "id": 83,
+      "name": "CutterTower_Right_MGN12Pocket_v2",
+      "suppressed": false,
+      "param_names": [
+        "d23",
+        "d24",
+        "d25"
+      ],
+      "participants": [
+        "CutterTower_Right"
+      ],
+      "name_kept_by": [],
+      "type": "box",
+      "corner": [111.0, 131.8, 115.8],
+      "length": "12",
+      "width": "12.4",
+      "height": "8.4",
+      "operation": "cut"
+    },
+    {
+      "id": 84,
+      "name": "CutterTower_Right_MGN12ClampM3_Sk_v2",
+      "suppressed": false,
+      "param_names": [
+        "d26"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XY"
+        },
+        "distance": "123.5"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [117.0, 138.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 1.5,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 1
+        }
+      }
+    },
+    {
+      "id": 85,
+      "name": "CutterTower_Right_MGN12ClampM3_v2",
+      "suppressed": false,
+      "param_names": [
+        "d27"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 84,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "11",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "cut",
+      "targets": [
+        "CutterTower_Right"
+      ]
+    },
+    {
+      "id": 86,
+      "name": "CutterTower_Right_BeltPassThrough_v2",
+      "suppressed": false,
+      "param_names": [
+        "d28",
+        "d29",
+        "d30"
+      ],
+      "participants": [
+        "CutterTower_Right"
+      ],
+      "name_kept_by": [],
+      "type": "box",
+      "corner": [111.0, 145.2, 105.0],
+      "length": "12",
+      "width": "3.3",
+      "height": "8",
+      "operation": "cut"
+    },
+    {
+      "id": 87,
+      "name": "CutterTower_Right_USBC_Arch_v2",
+      "suppressed": false,
+      "param_names": [
+        "d31",
+        "d32",
+        "d33"
+      ],
+      "participants": [
+        "CutterTower_Right"
+      ],
+      "name_kept_by": [],
+      "type": "box",
+      "corner": [111.5, 99.0, 22.0],
+      "length": "11",
+      "width": "12",
+      "height": "18",
+      "operation": "cut"
+    },
+    {
+      "id": 88,
+      "name": "CutterTower_Right_PowerArch_v2",
+      "suppressed": false,
+      "param_names": [
+        "d34",
+        "d35",
+        "d36"
+      ],
+      "participants": [
+        "CutterTower_Right"
+      ],
+      "name_kept_by": [],
+      "type": "box",
+      "corner": [111.5, 134.0, 22.0],
+      "length": "11",
+      "width": "14",
+      "height": "21",
+      "operation": "cut"
     }
   ],
-  "next_id": 78,
+  "next_id": 89,
+  "deleted_feature_names": {
+    "10": "CutterTower_Right_Main_Sk",
+    "11": "CutterTower_Right_MainPlate",
+    "12": "CutterTower_Right_Foot_Sk",
+    "13": "CutterTower_Right_LapFoot",
+    "14": "CutterTower_Right_HardStop",
+    "15": "CutterTower_Right_MGN12Pocket",
+    "16": "CutterTower_Right_MGN12ClampM3_Sk",
+    "17": "CutterTower_Right_MGN12ClampM3",
+    "18": "CutterTower_Right_BeltPassThrough",
+    "19": "CutterTower_Right_USBC_Arch",
+    "20": "CutterTower_Right_PowerArch"
+  },
   "next_component_color_index": 0,
   "print_faces": {
     "BladeClampCap": {
@@ -4217,9 +4230,9 @@
     },
     "CutterTower_Right": {
       "body": "CutterTower_Right",
-      "origin_feature": 11,
-      "name": "F11:top",
-      "point": [122.0, 192.51816488400766, 19.08183511599232],
+      "origin_feature": 79,
+      "name": "F79:top",
+      "point": [122.0, 191.67064488795586, 17.92935511204415],
       "certificate": {
         "kind": "lineage"
       }

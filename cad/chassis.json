@@ -1625,26 +1625,6 @@
       "operation": "cut"
     },
     {
-      "id": 30,
-      "name": "BaseRail_Right_24V_Notch",
-      "suppressed": false,
-      "param_names": [
-        "d48",
-        "d49",
-        "d50"
-      ],
-      "participants": [
-        "BaseRail_Right"
-      ],
-      "name_kept_by": [],
-      "type": "box",
-      "corner": [111.5, 133.0, 29.0],
-      "length": "11",
-      "width": "16",
-      "height": "4.5",
-      "operation": "cut"
-    },
-    {
       "id": 31,
       "name": "Sk_PicoTray_Floor",
       "suppressed": false,
@@ -2697,9 +2677,32 @@
       "width": "9",
       "height": "6.2",
       "operation": "join"
+    },
+    {
+      "id": 53,
+      "name": "BaseRail_Right_24V_Notch_v2",
+      "suppressed": false,
+      "param_names": [
+        "d48",
+        "d49",
+        "d50"
+      ],
+      "participants": [
+        "BaseRail_Right"
+      ],
+      "name_kept_by": [],
+      "type": "box",
+      "corner": [111.5, 134.0, 29.0],
+      "length": "11",
+      "width": "14",
+      "height": "4.5",
+      "operation": "cut"
     }
   ],
-  "next_id": 53,
+  "next_id": 54,
+  "deleted_feature_names": {
+    "30": "BaseRail_Right_24V_Notch"
+  },
   "next_component_color_index": 0,
   "print_faces": {
     "BaseRail_Left": {

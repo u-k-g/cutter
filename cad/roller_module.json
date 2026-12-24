@@ -542,495 +542,6 @@
       "operation": "join"
     },
     {
-      "id": 11,
-      "name": "Sk_FeedTower_Right",
-      "suppressed": false,
-      "param_names": [
-        "d15"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "112"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "l1.start",
-            "pos": [42.0, 33.2],
-            "fixed": false
-          },
-          {
-            "id": "l1.end",
-            "pos": [97.5, 33.2],
-            "fixed": false
-          },
-          {
-            "id": "l2.end",
-            "pos": [97.5, 114.0],
-            "fixed": false
-          },
-          {
-            "id": "l3.end",
-            "pos": [50.0, 114.0],
-            "fixed": false
-          },
-          {
-            "id": "l4.end",
-            "pos": [40.0, 84.0],
-            "fixed": false
-          },
-          {
-            "id": "l5.end",
-            "pos": [4.0, 84.0],
-            "fixed": false
-          },
-          {
-            "id": "l6.end",
-            "pos": [4.0, 67.0],
-            "fixed": false
-          },
-          {
-            "id": "c1.center",
-            "pos": [72.0, 56.0],
-            "fixed": false
-          },
-          {
-            "id": "c2.center",
-            "pos": [14.0, 69.5],
-            "fixed": false
-          },
-          {
-            "id": "c3.center",
-            "pos": [40.0, 69.5],
-            "fixed": false
-          },
-          {
-            "id": "c4.center",
-            "pos": [50.0, 85.6],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "l1",
-            "type": "line",
-            "a": 1,
-            "b": 2,
-            "construction": false
-          },
-          {
-            "id": "l2",
-            "type": "line",
-            "a": 2,
-            "b": 3,
-            "construction": false
-          },
-          {
-            "id": "l3",
-            "type": "line",
-            "a": 3,
-            "b": 4,
-            "construction": false
-          },
-          {
-            "id": "l4",
-            "type": "line",
-            "a": 4,
-            "b": 5,
-            "construction": false
-          },
-          {
-            "id": "l5",
-            "type": "line",
-            "a": 5,
-            "b": 6,
-            "construction": false
-          },
-          {
-            "id": "l6",
-            "type": "line",
-            "a": 6,
-            "b": 7,
-            "construction": false
-          },
-          {
-            "id": "l7",
-            "type": "line",
-            "a": 7,
-            "b": 1,
-            "construction": false
-          },
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 8,
-            "r": 6.0,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 9,
-            "r": 2.15,
-            "construction": false
-          },
-          {
-            "id": "c3",
-            "type": "circle",
-            "c": 10,
-            "r": 2.15,
-            "construction": false
-          },
-          {
-            "id": "c4",
-            "type": "circle",
-            "c": 11,
-            "r": 2.15,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 4,
-          "l": 7
-        }
-      }
-    },
-    {
-      "id": 12,
-      "name": "FeedTower_Right_Main",
-      "suppressed": false,
-      "body_names": [
-        "FeedTower_Right"
-      ],
-      "requested_body_names": [
-        "FeedTower_Right"
-      ],
-      "param_names": [
-        "d16"
-      ],
-      "type": "extrude",
-      "sketch": 11,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "10",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "new_body"
-    },
-    {
-      "id": 13,
-      "name": "Sk_FeedTower_Right_BearingPocket",
-      "suppressed": false,
-      "param_names": [
-        "d17"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "111.5"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "c1.center",
-            "pos": [72.0, 56.0],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 1,
-            "r": 11.15,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 1
-        }
-      }
-    },
-    {
-      "id": 14,
-      "name": "FeedTower_Right_BearingPocket",
-      "suppressed": false,
-      "param_names": [
-        "d18"
-      ],
-      "name_kept_by": [],
-      "type": "extrude",
-      "sketch": 13,
-      "profiles": {
-        "type": "all"
-      },
-      "extent": {
-        "distance": "8",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "cut",
-      "targets": [
-        "FeedTower_Right"
-      ]
-    },
-    {
-      "id": 15,
-      "name": "Sk_FeedTower_Right_Foot",
-      "suppressed": false,
-      "param_names": [
-        "d19"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "118"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "l1.start",
-            "pos": [42.0, 22.2],
-            "fixed": false
-          },
-          {
-            "id": "l1.end",
-            "pos": [97.5, 22.2],
-            "fixed": false
-          },
-          {
-            "id": "l2.end",
-            "pos": [97.5, 33.6],
-            "fixed": false
-          },
-          {
-            "id": "l3.end",
-            "pos": [42.0, 33.6],
-            "fixed": false
-          },
-          {
-            "id": "c1.center",
-            "pos": [54.0, 27.5],
-            "fixed": false
-          },
-          {
-            "id": "c2.center",
-            "pos": [86.0, 27.5],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "l1",
-            "type": "line",
-            "a": 1,
-            "b": 2,
-            "construction": false
-          },
-          {
-            "id": "l2",
-            "type": "line",
-            "a": 2,
-            "b": 3,
-            "construction": false
-          },
-          {
-            "id": "l3",
-            "type": "line",
-            "a": 3,
-            "b": 4,
-            "construction": false
-          },
-          {
-            "id": "l4",
-            "type": "line",
-            "a": 4,
-            "b": 1,
-            "construction": false
-          },
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 5,
-            "r": 2.15,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 6,
-            "r": 2.15,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 2,
-          "l": 4
-        }
-      }
-    },
-    {
-      "id": 16,
-      "name": "FeedTower_Right_Foot",
-      "suppressed": false,
-      "param_names": [
-        "d20"
-      ],
-      "type": "extrude",
-      "sketch": 15,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "4",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "join",
-      "targets": [
-        "FeedTower_Right"
-      ]
-    },
-    {
-      "id": 17,
-      "name": "FeedTower_Right_SpringShelf",
-      "suppressed": false,
-      "param_names": [
-        "d21",
-        "d22",
-        "d23"
-      ],
-      "participants": [
-        "FeedTower_Right"
-      ],
-      "type": "box",
-      "corner": [100.5, 64.0, 108.0],
-      "length": "12",
-      "width": "16",
-      "height": "6",
-      "operation": "join"
-    },
-    {
-      "id": 18,
-      "name": "Sk_FeedTower_Right_SpringM5",
-      "suppressed": false,
-      "param_names": [
-        "d24"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "XY"
-        },
-        "distance": "107.5"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "c1.center",
-            "pos": [106.5, 72.0],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 1,
-            "r": 2.6,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 1
-        }
-      }
-    },
-    {
-      "id": 19,
-      "name": "FeedTower_Right_SpringM5",
-      "suppressed": false,
-      "param_names": [
-        "d25"
-      ],
-      "name_kept_by": [],
-      "type": "extrude",
-      "sketch": 18,
-      "profiles": {
-        "type": "all"
-      },
-      "extent": {
-        "distance": "7",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "cut",
-      "targets": [
-        "FeedTower_Right"
-      ]
-    },
-    {
-      "id": 20,
-      "name": "FeedTower_Right_ArmStop",
-      "suppressed": false,
-      "param_names": [
-        "d26",
-        "d27",
-        "d28"
-      ],
-      "participants": [
-        "FeedTower_Right"
-      ],
-      "type": "box",
-      "corner": [101.5, 85.5, 72.2],
-      "length": "11",
-      "width": "5.1",
-      "height": "3.6",
-      "operation": "join"
-    },
-    {
       "id": 21,
       "name": "RearFeedDeck_Base",
       "suppressed": false,
@@ -3043,9 +2554,510 @@
         "direction": "positive"
       },
       "operation": "new_body"
+    },
+    {
+      "id": 64,
+      "name": "Sk_FeedTower_Right_v2",
+      "suppressed": false,
+      "param_names": [
+        "d15"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "112"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [42.0, 33.2],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [93.5, 33.2],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [93.5, 114.0],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [50.0, 114.0],
+            "fixed": false
+          },
+          {
+            "id": "l4.end",
+            "pos": [40.0, 84.0],
+            "fixed": false
+          },
+          {
+            "id": "l5.end",
+            "pos": [4.0, 84.0],
+            "fixed": false
+          },
+          {
+            "id": "l6.end",
+            "pos": [4.0, 67.0],
+            "fixed": false
+          },
+          {
+            "id": "c1.center",
+            "pos": [72.0, 56.0],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [14.0, 69.5],
+            "fixed": false
+          },
+          {
+            "id": "c3.center",
+            "pos": [40.0, 69.5],
+            "fixed": false
+          },
+          {
+            "id": "c4.center",
+            "pos": [50.0, 85.6],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 5,
+            "construction": false
+          },
+          {
+            "id": "l5",
+            "type": "line",
+            "a": 5,
+            "b": 6,
+            "construction": false
+          },
+          {
+            "id": "l6",
+            "type": "line",
+            "a": 6,
+            "b": 7,
+            "construction": false
+          },
+          {
+            "id": "l7",
+            "type": "line",
+            "a": 7,
+            "b": 1,
+            "construction": false
+          },
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 8,
+            "r": 6.0,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 9,
+            "r": 2.15,
+            "construction": false
+          },
+          {
+            "id": "c3",
+            "type": "circle",
+            "c": 10,
+            "r": 2.15,
+            "construction": false
+          },
+          {
+            "id": "c4",
+            "type": "circle",
+            "c": 11,
+            "r": 2.15,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 4,
+          "l": 7
+        }
+      }
+    },
+    {
+      "id": 65,
+      "name": "FeedTower_Right_Main_v2",
+      "suppressed": false,
+      "body_names": [
+        "FeedTower_Right"
+      ],
+      "requested_body_names": [
+        "FeedTower_Right"
+      ],
+      "param_names": [
+        "d16"
+      ],
+      "type": "extrude",
+      "sketch": 64,
+      "profiles": {
+        "type": "drawn_material"
+      },
+      "extent": {
+        "distance": "10",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 66,
+      "name": "Sk_FeedTower_Right_BearingPocket_v2",
+      "suppressed": false,
+      "param_names": [
+        "d17"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "111.5"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [72.0, 56.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 11.15,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 1
+        }
+      }
+    },
+    {
+      "id": 67,
+      "name": "FeedTower_Right_BearingPocket_v2",
+      "suppressed": false,
+      "param_names": [
+        "d18"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 66,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "8",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "cut",
+      "targets": [
+        "FeedTower_Right"
+      ]
+    },
+    {
+      "id": 68,
+      "name": "Sk_FeedTower_Right_Foot_v2",
+      "suppressed": false,
+      "param_names": [
+        "d19"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "118"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [42.0, 22.2],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [93.5, 22.2],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [93.5, 33.6],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [42.0, 33.6],
+            "fixed": false
+          },
+          {
+            "id": "c1.center",
+            "pos": [54.0, 27.5],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [86.0, 27.5],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 1,
+            "construction": false
+          },
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 5,
+            "r": 2.15,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 6,
+            "r": 2.15,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2,
+          "l": 4
+        }
+      }
+    },
+    {
+      "id": 69,
+      "name": "FeedTower_Right_Foot_v2",
+      "suppressed": false,
+      "param_names": [
+        "d20"
+      ],
+      "type": "extrude",
+      "sketch": 68,
+      "profiles": {
+        "type": "drawn_material"
+      },
+      "extent": {
+        "distance": "4",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "join",
+      "targets": [
+        "FeedTower_Right"
+      ]
+    },
+    {
+      "id": 70,
+      "name": "FeedTower_Right_SpringShelf_v2",
+      "suppressed": false,
+      "param_names": [
+        "d21",
+        "d22",
+        "d23"
+      ],
+      "participants": [
+        "FeedTower_Right"
+      ],
+      "type": "box",
+      "corner": [100.5, 64.0, 108.0],
+      "length": "12",
+      "width": "16",
+      "height": "6",
+      "operation": "join"
+    },
+    {
+      "id": 71,
+      "name": "Sk_FeedTower_Right_SpringM5_v2",
+      "suppressed": false,
+      "param_names": [
+        "d24"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XY"
+        },
+        "distance": "107.5"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [106.5, 72.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 2.6,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 1
+        }
+      }
+    },
+    {
+      "id": 72,
+      "name": "FeedTower_Right_SpringM5_v2",
+      "suppressed": false,
+      "param_names": [
+        "d25"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 71,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "7",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "cut",
+      "targets": [
+        "FeedTower_Right"
+      ]
+    },
+    {
+      "id": 73,
+      "name": "FeedTower_Right_ArmStop_v2",
+      "suppressed": false,
+      "param_names": [
+        "d26",
+        "d27",
+        "d28"
+      ],
+      "participants": [
+        "FeedTower_Right"
+      ],
+      "type": "box",
+      "corner": [101.5, 85.5, 72.2],
+      "length": "11",
+      "width": "5.1",
+      "height": "3.6",
+      "operation": "join"
     }
   ],
-  "next_id": 64,
+  "next_id": 74,
+  "deleted_feature_names": {
+    "11": "Sk_FeedTower_Right",
+    "12": "FeedTower_Right_Main",
+    "13": "Sk_FeedTower_Right_BearingPocket",
+    "14": "FeedTower_Right_BearingPocket",
+    "15": "Sk_FeedTower_Right_Foot",
+    "16": "FeedTower_Right_Foot",
+    "17": "FeedTower_Right_SpringShelf",
+    "18": "Sk_FeedTower_Right_SpringM5",
+    "19": "FeedTower_Right_SpringM5",
+    "20": "FeedTower_Right_ArmStop"
+  },
   "next_component_color_index": 0,
   "print_faces": {
     "FeedMotorMount": {
@@ -3081,9 +3093,9 @@
     },
     "FeedTower_Right": {
       "body": "FeedTower_Right",
-      "origin_feature": 12,
-      "name": "F12:top",
-      "point": [122.0, 118.71649339932142, 5.633506600678572],
+      "origin_feature": 65,
+      "name": "F65:top",
+      "point": [122.0, 115.06752577561984, 7.282474224380152],
       "certificate": {
         "kind": "lineage"
       }

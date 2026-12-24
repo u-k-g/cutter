@@ -63,9 +63,9 @@ The 18 structural bodies print flat with zero supports. The two grip sleeves pri
 | `BaseRail_Left` | 34 x 116 x 33 | Left chassis base rail with 116 mm footprint, integral 45 deg T-slot corner brackets and 3 mm stops (no end-tapping), and a 5.8 mm inner lap registration tongue with 4x M4 heat-set insert holes |
 | `BaseRail_Right` | 34 x 116 x 33 | Right chassis base rail mirrored from left with a 5.8 mm inner lap registration tongue, 4x M4 heat-set insert holes, and open USB-C and 24 V port relief notches |
 | `FeedTower_Left` | 21.5 x 93.5 x 91.8 | Left roller module cheek with a 4.0 mm outer lap foot, single 45 deg cantilevered rear funnel horn, 608ZZ bearing pocket, feed motor mount holes, inward top spring shelf, bottom stop ledge, and M4 idler pivot bore |
-| `FeedTower_Right` | 21.5 x 93.5 x 91.8 | Right roller module cheek mirrored from left without feed motor mount holes |
+| `FeedTower_Right` | 21.5 x 89.5 x 91.8 | Right roller module cheek mirrored from left without feed motor mount holes, trimmed at Y = 93.5 mm so the right cutter tower keeps a 5 mm rear wall behind the USB-C arch |
 | `CutterTower_Left` | 21.8 x 60 x 111.8 | Left cutter module gantry cheek with a 4.0 mm outer lap foot, StallGuard hard-stop boss, MGN12 pocket and M3 clamp hole, idler bracket mount holes, and M3 clamp-bar pivot bore |
-| `CutterTower_Right` | 21.8 x 60 x 111.8 | Right cutter module gantry cheek mirrored from left with cutter motor mount holes and open bottom arches for unobstructed USB-C and 24 V power cable access |
+| `CutterTower_Right` | 21.8 x 64 x 111.8 | Right cutter module gantry cheek mirrored from left with cutter motor mount holes and open bottom arches for unobstructed USB-C (5 mm rear wall) and 24 V power cable access (3.35 mm wall to front M4 hole) |
 | `RearFeedDeck` | 223.6 x 53 x 16 | Rear feed deck mounted across the cantilevered 45 deg tower horns, with flared 156 mm guide fences and four M4 insert locations |
 | `FrontCutDeck` | 223.6 x 67 x 5 | Front cutting bed with a 1.6 mm through-slot for the blade |
 | `HoldDownBridge` | 223.6 x 16 x 9.9 | Anti-lift bridge forming the 2.5 mm foam exit throat |
