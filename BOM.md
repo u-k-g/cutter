@@ -1,6 +1,14 @@
 # Bill of materials
 
-This list covers the current build in [cad/foam_cutter.json](cad/foam_cutter.json) for Uline S-2599 foam roll stock. It uses salvaged Ender 3 hardware where listed and uses zero M2.5 screws.
+This list covers the current build in [cad/foam_cutter.json](cad/foam_cutter.json) and its three linked module files [cad/chassis.json](cad/chassis.json), [cad/roller_module.json](cad/roller_module.json), and [cad/cutter_module.json](cad/cutter_module.json) for Uline S-2599 foam roll stock. It uses salvaged Ender 3 hardware where listed and uses zero M2.5 screws.
+
+## Modules
+
+The master linked assembly [cad/foam_cutter.json](cad/foam_cutter.json) contains 3 linked module components, 45 closed bodies, and 18 structural printed parts.
+
+- Chassis in [cad/chassis.json](cad/chassis.json). 6 bodies. Printed parts `BaseRail_Left`, `BaseRail_Right`, and `ElectronicsTray`, plus `Extrusion_Rear`, `Extrusion_Front`, and `BTT_SKR_Pico_V1`.
+- Roller and feed module in [cad/roller_module.json](cad/roller_module.json). 20 bodies. Printed parts `FeedTower_Left`, `FeedTower_Right`, `RearFeedDeck`, `FeedMotorMount`, `IdlerArm_Left`, and `IdlerArm_Right`, plus shafts, rollers, 608ZZ bearings, `Motor_Feed`, `Coupler_5x8`, pivot bolts, and springs.
+- Cutter and toolhead module in [cad/cutter_module.json](cad/cutter_module.json). 19 bodies. Printed parts `CutterTower_Left`, `CutterTower_Right`, `FrontCutDeck`, `HoldDownBridge`, `FrontClampBar`, `CutterCarriage`, `BladeClampCap`, `CutterMotorBracket`, and `IdlerPulleyBracket`, plus `MGN12_Rail`, `MGN12H_Block`, `UtilityBlade_18mm`, `ClampPivotPin_Left`, `ClampPivotPin_Right`, `Motor_Cutter`, pulleys, idler bolt, and GT2 belt.
 
 ## Parts to buy
 
@@ -13,7 +21,7 @@ This list covers the current build in [cad/foam_cutter.json](cad/foam_cutter.jso
 
 ## Parts salvaged from spare rail and scrapped Ender 3
 
-- 1x MGN12 linear rail with MGN12H block. Cut the rail to 242 mm so it seats in the side-plate pockets, and clamp it with the top M3 screws.
+- 1x MGN12 linear rail with MGN12H block. Cut the rail to 242 mm so it seats in the cutter tower pockets, and clamp it with the top M3 screws.
 - 2x 2020 aluminum extrusion. Cut the Ender 3 X-bar and top bar to 224 mm each with zero tapping needed.
 - 1x NEMA 17 40 mm stepper from the Ender 3 extruder. It has a D-shaft and plugs into the `Y` stepper header for the pinch roller feed.
 - 1x NEMA 17 34 mm stepper from an Ender 3 X, Y, or Z axis. It plugs into the `X` stepper header for the cutter belt drive.
@@ -31,15 +39,16 @@ Exact counts below cover the full assembly. The build uses zero M2.5 screws.
 
 - 2x M5 x 16 mm SHCS + 2x M5 nuts for the upper pinch roller spring tensioners.
 - 2x M4 x 20 mm SHCS + 2x M4 nyloc nuts for the `IdlerArm_Left` and `IdlerArm_Right` hinge pivots.
-- 6x M5 x 10 mm SHCS + 6x M5 2020 T-nuts. 4x for the four integral angled T-slot corner brackets on `SidePlate_Left` and `SidePlate_Right` to the inboard 2020 T-slots, and 2x for `ElectronicsTray` to the front 2020 top T-slot.
-- 1x M5 x 35 mm SHCS + 1x M5 nyloc nut + 2x M5 washers for the left cutter idler axle (`IdlerBolt_M5`).
-- 8x M4 x 16 mm SHCS + 8x M4 heat-set inserts for the side plates to `RearFeedDeck` and `FrontCutDeck`.
-- 4x M4 x 20 mm SHCS + 4x M4 heat-set inserts for `SidePlate_Left` to `FeedMotorMount`.
-- 8x M4 x 20 mm SHCS + 8x M4 nuts for `CutterMotorBracket` and `IdlerPulleyBracket` to the side plates.
+- 6x M5 x 10 mm SHCS + 6x M5 2020 T-nuts. 4x for the four integral angled T-slot corner brackets on `BaseRail_Left` and `BaseRail_Right` to the inboard 2020 T-slots, and 2x for `ElectronicsTray` to the front 2020 top T-slot.
+- 1x M5 x 35 mm SHCS + 1x M5 nyloc nut + 2x M5 washers for the left cutter idler axle (`IdlerBolt_M5`) in the slotted tensioner on `IdlerPulleyBracket`.
+- 8x M4 x 16 mm SHCS + 8x M4 heat-set inserts for the roller and cutter towers to `RearFeedDeck` and `FrontCutDeck`.
+- 4x M4 x 20 mm SHCS + 4x M4 heat-set inserts for `FeedTower_Left` to `FeedMotorMount`.
+- 8x M4 x 20 mm SHCS + 8x M4 nuts for `CutterMotorBracket` to `CutterTower_Right` and `IdlerPulleyBracket` to `CutterTower_Left`.
+- 8x M4 x 10 mm SHCS + 8x M4 heat-set inserts for `FeedTower_Left` and `FeedTower_Right` (4x) and `CutterTower_Left` and `CutterTower_Right` (4x) onto `BaseRail_Left` and `BaseRail_Right` through the stepped lap joints, with zero protrusion past the inner walls into `ElectronicsTray`.
 - 8x M3 x 10 mm SHCS split 4x to mount `Motor_Feed` to `FeedMotorMount` and 4x to mount `Motor_Cutter` to `CutterMotorBracket`.
 - 4x M3 x 10 mm SHCS for the `CutterCarriage` top saddle to `MGN12H_Block` on the 20 x 20 mm hole pattern.
 - 2x M3 x 10 mm SHCS + 2x M3 nuts for `BladeClampCap` to the `CutterCarriage` blade spine.
-- 2x M3 x 12 mm SHCS for the top side-plate clamp screws that lock `MGN12_Rail` in its pockets.
+- 2x M3 x 12 mm SHCS for the top tower clamp screws that lock `MGN12_Rail` in the cutter tower pockets.
 - 2x M3 x 12 mm SHCS + 2x M3 nuts for `HoldDownBridge` to `FrontCutDeck`.
 - 2x M3 x 20 mm SHCS + 2x M3 nyloc nuts for the `FrontClampBar` hinge pivot pins.
 
@@ -47,13 +56,17 @@ Exact counts below cover the full assembly. The build uses zero M2.5 screws.
 
 ## 3D printed parts
 
-The 14 structural bodies print flat with zero supports. The two grip sleeves print in 95A TPU or can be replaced by rubber tubing cut to width. Overall sizes below are assembly bounding boxes in X x Y x Z order, including bosses, clips, and tabs.
+The 18 structural bodies print flat with zero supports. The two grip sleeves print in 95A TPU or can be replaced by rubber tubing cut to width. Overall sizes below are assembly bounding boxes in X x Y x Z order, including bosses, clips, and tabs.
 
 | Body | Overall size (mm) | Function |
 | --- | --- | --- |
-| `SidePlate_Left` | 34 x 154 x 134 | Left frame side plate with 116 mm base footprint, 10 mm plate thickness, 45 deg cantilevered rear funnel horn, integral 45 deg angled T-slot corner brackets and 2020 registration stops (no end-tapping), hard-stop boss, MGN12 pocket and clamp hole, feed motor mount holes, solid closed upper wall with inward top spring shelf and M5 tensioner hole, M4 idler hinge pivot hole, and inward bottom stop ledge with 0.6 mm empty pinch gap |
-| `SidePlate_Right` | 34 x 154 x 134 | Right frame side plate with 116 mm base footprint, 10 mm plate thickness, 45 deg cantilevered rear funnel horn, integral 45 deg angled T-slot corner brackets and 2020 registration stops (no end-tapping), hard-stop boss, MGN12 pocket and clamp hole, USB-C window, power slot, solid closed upper wall with inward top spring shelf and M5 tensioner hole, M4 idler hinge pivot hole, and inward bottom stop ledge with 0.6 mm empty pinch gap |
-| `RearFeedDeck` | 223.6 x 53 x 16 | Rear feed deck mounted across the cantilevered 45 deg side-plate horns, with flared 156 mm guide fences and four M4 insert locations |
+| `BaseRail_Left` | 34 x 116 x 33 | Left chassis base rail with 116 mm footprint, integral 45 deg T-slot corner brackets and 3 mm stops (no end-tapping), and a 5.8 mm inner lap registration tongue with 4x M4 heat-set insert holes |
+| `BaseRail_Right` | 34 x 116 x 33 | Right chassis base rail mirrored from left with a 5.8 mm inner lap registration tongue, 4x M4 heat-set insert holes, and open USB-C and 24 V port relief notches |
+| `FeedTower_Left` | 21.5 x 93.5 x 91.8 | Left roller module cheek with a 4.0 mm outer lap foot, single 45 deg cantilevered rear funnel horn, 608ZZ bearing pocket, feed motor mount holes, inward top spring shelf, bottom stop ledge, and M4 idler pivot bore |
+| `FeedTower_Right` | 21.5 x 93.5 x 91.8 | Right roller module cheek mirrored from left without feed motor mount holes |
+| `CutterTower_Left` | 21.8 x 60 x 111.8 | Left cutter module gantry cheek with a 4.0 mm outer lap foot, StallGuard hard-stop boss, MGN12 pocket and M3 clamp hole, idler bracket mount holes, and M3 clamp-bar pivot bore |
+| `CutterTower_Right` | 21.8 x 60 x 111.8 | Right cutter module gantry cheek mirrored from left with cutter motor mount holes and open bottom arches for unobstructed USB-C and 24 V power cable access |
+| `RearFeedDeck` | 223.6 x 53 x 16 | Rear feed deck mounted across the cantilevered 45 deg tower horns, with flared 156 mm guide fences and four M4 insert locations |
 | `FrontCutDeck` | 223.6 x 67 x 5 | Front cutting bed with a 1.6 mm through-slot for the blade |
 | `HoldDownBridge` | 223.6 x 16 x 9.9 | Anti-lift bridge forming the 2.5 mm foam exit throat |
 | `FrontClampBar` | 223 x 19 x 24.5 | Hinged front clamp beam with pivot arms, lift stem, and cam-follower ear |
@@ -63,8 +76,8 @@ The 14 structural bodies print flat with zero supports. The two grip sleeves pri
 | `IdlerArm_Right` | 10 x 50 x 26 | Right hinged trailing rocker arm for the upper pinch roller shaft with M4 pivot bore, 608ZZ bearing bore, top spring seat, and front thumb-lift tab |
 | `CutterCarriage` | 45.4 x 36.5 x 59.2 | MGN12H saddle with 35 deg blade spine, belt clamp, StallGuard bumper, and integral cam wedge |
 | `BladeClampCap` | 23 x 2 x 17.5 | Two-screw clamp plate that holds the 18 mm blade at 35 deg on the blade spine |
-| `CutterMotorBracket` | 49.8 x 56 x 36 | Right vertical cutter NEMA 17 bracket with motor shelf and side-plate flange |
-| `IdlerPulleyBracket` | 21.8 x 44 x 36 | Left cutter belt idler bracket for the M5 idler axle |
+| `CutterMotorBracket` | 49.8 x 56 x 36 | Right vertical cutter NEMA 17 bracket with motor shelf and `CutterTower_Right` mounting flange |
+| `IdlerPulleyBracket` | 21.8 x 44 x 36 | Left cutter belt idler bracket with a 5 mm horizontal X-axis tensioning slot for the M5 idler axle |
 
 **Grip sleeves and materials**
 
@@ -78,6 +91,6 @@ Use PETG as the baseline material for all structural parts. Use PA612-CF or PPA-
 ## Tools needed
 
 - Hacksaw or angle grinder to cut the 2020 extrusion, MGN12 rail, and steel shafts to length.
-- Soldering iron with a flat tip to heat-set the 12x M4 inserts into the decks and motor mount.
+- Soldering iron with a flat tip to heat-set the 20x M4 inserts into the base rails, decks, and motor mount.
 - 2 mm, 2.5 mm, 3 mm, and 4 mm hex keys for the M3, M4, and M5 socket-head screws and small pulley or coupler fasteners.
 - Zip ties to lock both ends of the GT2 open belt at the `CutterCarriage` belt clamp.
