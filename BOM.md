@@ -6,7 +6,7 @@ This list covers the current build in [cad/foam_cutter.json](cad/foam_cutter.jso
 
 - 1x BIGTREETECH SKR Pico V1.0 with an RP2040 MCU, USB-C, and 4x onboard TMC2209 UART drivers with DIAG jumpers. Install the `X-DIAG` jumper for StallGuard homing on the cutter axis and leave `Y-DIAG` open.
 - 4x 608ZZ ball bearings, 22 mm OD x 8 mm ID x 7 mm wide, for the lower drive roller and upper pinch roller.
-- 2x steel roller shafts using 8 mm or 5/16 inch (7.94 mm) hardware-store rod. Cut `DriveShaft` to 257 mm and `IdlerShaft` to 240 mm.
+- 2x steel roller shafts using 8 mm or 5/16 inch (7.94 mm) hardware-store rod. Cut `DriveShaft` to 257 mm and `IdlerShaft` to 221 mm.
 - 1x 18 mm snap-off utility blade, Olfa 18 mm, snapped to 3 segments for a 28 x 18 x 0.5 mm blade.
 - 1x USB-C data cable for firmware flashing and USB serial commands.
 - 1x optional thin silicone or rubber grip strip cut to about 155 x 8 mm. Glue it under `FrontClampBar` only if the clamp needs extra friction on the foam.
@@ -30,6 +30,7 @@ This list covers the current build in [cad/foam_cutter.json](cad/foam_cutter.jso
 Exact counts below cover the full assembly. The build uses zero M2.5 screws.
 
 - 2x M5 x 16 mm SHCS + 2x M5 nuts for the upper pinch roller spring tensioners.
+- 2x M4 x 20 mm SHCS + 2x M4 nyloc nuts for the `IdlerArm_Left` and `IdlerArm_Right` hinge pivots.
 - 6x M5 x 10 mm SHCS + 6x M5 2020 T-nuts. 4x for the four integral angled T-slot corner brackets on `SidePlate_Left` and `SidePlate_Right` to the inboard 2020 T-slots, and 2x for `ElectronicsTray` to the front 2020 top T-slot.
 - 1x M5 x 35 mm SHCS + 1x M5 nyloc nut + 2x M5 washers for the left cutter idler axle (`IdlerBolt_M5`).
 - 8x M4 x 16 mm SHCS + 8x M4 heat-set inserts for the side plates to `RearFeedDeck` and `FrontCutDeck`.
@@ -50,16 +51,16 @@ The 14 structural bodies print flat with zero supports. The two grip sleeves pri
 
 | Body | Overall size (mm) | Function |
 | --- | --- | --- |
-| `SidePlate_Left` | 34 x 154 x 134 | Left frame side plate with 116 mm base footprint, 10 mm plate thickness, 45 deg cantilevered rear funnel horn, integral 45 deg angled T-slot corner brackets and 2020 registration stops (no end-tapping), hard-stop boss, MGN12 pocket and clamp hole, and feed motor mount holes |
-| `SidePlate_Right` | 34 x 154 x 134 | Right frame side plate with 116 mm base footprint, 10 mm plate thickness, 45 deg cantilevered rear funnel horn, integral 45 deg angled T-slot corner brackets and 2020 registration stops (no end-tapping), hard-stop boss, MGN12 pocket and clamp hole, USB-C window, and power slot |
+| `SidePlate_Left` | 34 x 154 x 134 | Left frame side plate with 116 mm base footprint, 10 mm plate thickness, 45 deg cantilevered rear funnel horn, integral 45 deg angled T-slot corner brackets and 2020 registration stops (no end-tapping), hard-stop boss, MGN12 pocket and clamp hole, feed motor mount holes, solid closed upper wall with inward top spring shelf and M5 tensioner hole, M4 idler hinge pivot hole, and inward bottom stop ledge with 0.6 mm empty pinch gap |
+| `SidePlate_Right` | 34 x 154 x 134 | Right frame side plate with 116 mm base footprint, 10 mm plate thickness, 45 deg cantilevered rear funnel horn, integral 45 deg angled T-slot corner brackets and 2020 registration stops (no end-tapping), hard-stop boss, MGN12 pocket and clamp hole, USB-C window, power slot, solid closed upper wall with inward top spring shelf and M5 tensioner hole, M4 idler hinge pivot hole, and inward bottom stop ledge with 0.6 mm empty pinch gap |
 | `RearFeedDeck` | 223.6 x 53 x 16 | Rear feed deck mounted across the cantilevered 45 deg side-plate horns, with flared 156 mm guide fences and four M4 insert locations |
 | `FrontCutDeck` | 223.6 x 67 x 5 | Front cutting bed with a 1.6 mm through-slot for the blade |
 | `HoldDownBridge` | 223.6 x 16 x 9.9 | Anti-lift bridge forming the 2.5 mm foam exit throat |
 | `FrontClampBar` | 223 x 19 x 24.5 | Hinged front clamp beam with pivot arms, lift stem, and cam-follower ear |
 | `ElectronicsTray` | 91.8 x 63 x 14.1 | SKR Pico tray with four locating pegs, three perimeter snap-fit clips, and two M5 mounting holes for the front 2020 top T-slot |
 | `FeedMotorMount` | 36.6 x 48 x 44 | Open-sided U-bracket holding `Motor_Feed` in line with the 5 mm to 8 mm coupler |
-| `IdlerBlock_Left` | 9.6 x 28 x 24 | Left spring-loaded bearing block for the upper pinch roller shaft |
-| `IdlerBlock_Right` | 9.6 x 28 x 24 | Right spring-loaded bearing block for the upper pinch roller shaft |
+| `IdlerArm_Left` | 10 x 50 x 26 | Left hinged trailing rocker arm for the upper pinch roller shaft with M4 pivot bore, 608ZZ bearing bore, top spring seat, and front thumb-lift tab |
+| `IdlerArm_Right` | 10 x 50 x 26 | Right hinged trailing rocker arm for the upper pinch roller shaft with M4 pivot bore, 608ZZ bearing bore, top spring seat, and front thumb-lift tab |
 | `CutterCarriage` | 45.4 x 36.5 x 59.2 | MGN12H saddle with 35 deg blade spine, belt clamp, StallGuard bumper, and integral cam wedge |
 | `BladeClampCap` | 23 x 2 x 17.5 | Two-screw clamp plate that holds the 18 mm blade at 35 deg on the blade spine |
 | `CutterMotorBracket` | 49.8 x 56 x 36 | Right vertical cutter NEMA 17 bracket with motor shelf and side-plate flange |
@@ -72,7 +73,7 @@ The 14 structural bodies print flat with zero supports. The two grip sleeves pri
 | `DriveRoller_Rubber` | 1x, 32 mm OD x 160 mm wide | 95A TPU sleeve or rubber tubing on `DriveShaft` for the lower pinch roller |
 | `IdlerRoller_Rubber` | 1x, 26 mm OD x 160 mm wide | 95A TPU sleeve or rubber tubing on `IdlerShaft` for the upper pinch roller |
 
-Use PETG as the baseline material for all structural parts. Use PA612-CF or PPA-CF for stiffer motor mounts and a stiffer carriage where higher stiffness matters more than sliding friction. For sliding cam and idler contact surfaces, use unfilled PA612 or PETG instead of carbon-filled filament to reduce abrasion against the cam follower and bearing blocks. Print `ElectronicsTray` in PETG or unfilled PA612 so the locating pegs and three snap-fit clips flex without brittle filler damage.
+Use PETG as the baseline material for all structural parts. Use PA612-CF or PPA-CF for stiffer motor mounts and a stiffer carriage where higher stiffness matters more than sliding friction. For sliding cam and idler hinge surfaces, use unfilled PA612 or PETG instead of carbon-filled filament to reduce abrasion against the cam follower and hinged idler arms. Print `ElectronicsTray` in PETG or unfilled PA612 so the locating pegs and three snap-fit clips flex without brittle filler damage.
 
 ## Tools needed
 

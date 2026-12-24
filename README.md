@@ -27,7 +27,7 @@ The cutter axis uses TMC2209 StallGuard sensorless homing against integral print
 
 ## CAD source
 
-The 39-body SolidCraft assembly is stored as plain JSON in [cad/foam_cutter.json](cad/foam_cutter.json). All 14 structural printed parts carry flat print-face metadata for zero-support slicer export.
+The 41-body SolidCraft assembly is stored as plain JSON in [cad/foam_cutter.json](cad/foam_cutter.json). All 14 structural printed parts carry flat print-face metadata for zero-support slicer export.
 
 ## Controller
 
@@ -66,7 +66,7 @@ See [BOM.md](BOM.md) for the full itemized bill of materials with exact counts f
 | NEMA 17 stepper | 1 | 34 mm body (Ender 3 X/Y/Z motor) | Cutter belt drive on `X` |
 | 608ZZ bearing | 4 | 22 mm OD x 8 mm ID x 7 mm wide | Pinch rollers |
 | Steel drive shaft (`DriveShaft`) | 1 | 8 mm (or 5/16 inch, 7.94 mm) x 257 mm | Pinch roller drive |
-| Steel idler shaft (`IdlerShaft`) | 1 | 8 mm (or 5/16 inch, 7.94 mm) x 240 mm | Pinch roller idler |
+| Steel idler shaft (`IdlerShaft`) | 1 | 8 mm (or 5/16 inch, 7.94 mm) x 221 mm | Pinch roller idler |
 | TPU or rubber drive sleeve (`DriveRoller_Rubber`) | 1 | 32 mm OD, 160 mm wide, 95A TPU or rubber tubing | Pinch roller drive |
 | TPU or rubber idler sleeve (`IdlerRoller_Rubber`) | 1 | 26 mm OD, 160 mm wide, 95A TPU or rubber tubing | Pinch roller idler |
 | 5 mm to 8 mm shaft coupler | 1 | 19 mm OD x 25 mm long (Ender 3 Z coupler) | Direct-drive feed shaft coupling |
@@ -77,7 +77,7 @@ See [BOM.md](BOM.md) for the full itemized bill of materials with exact counts f
 | Light compression spring | 2 | 9 mm OD, ~15 mm free length (cut-down Ender 3 bed springs) | Upper pinch roller tension only |
 | Silicone or rubber grip strip | Optional | Thin strip about 155 x 8 mm | Glued under `FrontClampBar` if extra front friction on the foam is wanted |
 | M5 fasteners | 9 SHCS | 6x M5 x 10 mm, 2x M5 x 16 mm, 1x M5 x 35 mm, plus 6x M5 T-nuts, 2x M5 nuts, 1x M5 nyloc nut, and 2x M5 washers | Integral side-plate T-slot brackets, `ElectronicsTray`, spring tensioners, and left idler axle |
-| M4 fasteners | 20 SHCS | 8x M4 x 16 mm and 12x M4 x 20 mm, plus 12x M4 heat-set inserts and 8x M4 nuts | Decks, feed motor mount, cutter motor bracket, and idler pulley bracket |
+| M4 fasteners | 22 SHCS | 8x M4 x 16 mm and 14x M4 x 20 mm, plus 12x M4 heat-set inserts, 8x M4 nuts, and 2x M4 nyloc nuts | Decks, feed motor mount, cutter motor bracket, idler pulley bracket, and idler arm hinge pivots |
 | M3 fasteners | 20 SHCS | 14x M3 x 10 mm, 4x M3 x 12 mm, and 2x M3 x 20 mm, plus 4x M3 nuts and 2x M3 nyloc nuts | Motors, MGN12H saddle, rail clamps, blade cap, hold-down bridge, and clamp bar pivots |
 
 ## 3D printed parts
@@ -93,8 +93,8 @@ All 14 structural parts print flat without supports. The largest dimension on an
 | `FrontCutDeck` | Front cut bed with a 1.6 mm through-slot for the slanted utility razor and no anvil mat |
 | `HoldDownBridge` | Anti-lift hold-down bridge (2.5 mm foam exit throat) |
 | `ElectronicsTray` | SKR Pico V1.0 snap-fit tray with four locating pegs, three perimeter snap-fit clips, and two M5 x 10 mm T-slot mounting holes |
-| `IdlerBlock_Left` | Left spring-loaded idler bearing block |
-| `IdlerBlock_Right` | Right spring-loaded idler bearing block |
+| `IdlerArm_Left` | Left hinged trailing rocker arm with M4 pivot bore, 608ZZ bearing bore, top spring seat, and front thumb-lift tab |
+| `IdlerArm_Right` | Right hinged trailing rocker arm with M4 pivot bore, 608ZZ bearing bore, top spring seat, and front thumb-lift tab |
 | `CutterCarriage` | Rigid MGN12H saddle with a 35 deg blade spine, belt clamp, StallGuard bumper, and integral cam-lift wedge |
 | `BladeClampCap` | Two-screw clamp plate locking the 18 mm blade at 35 deg on `CutterCarriage` |
 | `FrontClampBar` | Hinged 223 mm front clamp beam with a left cam-follower tab lifted by the `CutterCarriage` cam wedge |

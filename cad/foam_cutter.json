@@ -1246,25 +1246,6 @@
       ]
     },
     {
-      "id": 163,
-      "name": "SidePlate_Left_SpringScrew",
-      "suppressed": false,
-      "param_names": [
-        "d12",
-        "d13"
-      ],
-      "participants": [
-        "SidePlate_Left"
-      ],
-      "name_kept_by": [],
-      "type": "cylinder",
-      "base": [-117.0, 72.0, 107.0],
-      "axis": [0.0, 0.0, 1.0],
-      "radius": "(5.2 mm) / 2",
-      "height": "8",
-      "operation": "cut"
-    },
-    {
       "id": 164,
       "name": "SidePlate_Right_Sk",
       "suppressed": false,
@@ -1763,25 +1744,6 @@
       "targets": [
         "SidePlate_Right"
       ]
-    },
-    {
-      "id": 169,
-      "name": "SidePlate_Right_SpringScrew",
-      "suppressed": false,
-      "param_names": [
-        "d21",
-        "d22"
-      ],
-      "participants": [
-        "SidePlate_Right"
-      ],
-      "name_kept_by": [],
-      "type": "cylinder",
-      "base": [117.0, 72.0, 107.0],
-      "axis": [0.0, 0.0, 1.0],
-      "radius": "(5.2 mm) / 2",
-      "height": "8",
-      "operation": "cut"
     },
     {
       "id": 170,
@@ -2428,27 +2390,6 @@
       "operation": "new_body"
     },
     {
-      "id": 319,
-      "name": "F_IdlerShaft",
-      "suppressed": false,
-      "body_names": [
-        "IdlerShaft"
-      ],
-      "requested_body_names": [
-        "IdlerShaft"
-      ],
-      "param_names": [
-        "d122",
-        "d123"
-      ],
-      "type": "cylinder",
-      "base": [-120.0, 72.0, 85.6],
-      "axis": [1.0, 0.0, 0.0],
-      "radius": "(7.9 mm) / 2",
-      "height": "240",
-      "operation": "new_body"
-    },
-    {
       "id": 320,
       "name": "Sk_IdlerRoller",
       "suppressed": false,
@@ -2519,546 +2460,6 @@
       },
       "extent": {
         "distance": "160",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "new_body"
-    },
-    {
-      "id": 322,
-      "name": "Sk_IdlerBlockL",
-      "suppressed": false,
-      "param_names": [
-        "d126"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "-121.8"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "l1.start",
-            "pos": [58.0, 73.6],
-            "fixed": false
-          },
-          {
-            "id": "l1.end",
-            "pos": [86.0, 73.6],
-            "fixed": false
-          },
-          {
-            "id": "l2.end",
-            "pos": [86.0, 97.6],
-            "fixed": false
-          },
-          {
-            "id": "l3.end",
-            "pos": [58.0, 97.6],
-            "fixed": false
-          },
-          {
-            "id": "c1.center",
-            "pos": [72.0, 85.6],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "l1",
-            "type": "line",
-            "a": 1,
-            "b": 2,
-            "construction": false
-          },
-          {
-            "id": "l2",
-            "type": "line",
-            "a": 2,
-            "b": 3,
-            "construction": false
-          },
-          {
-            "id": "l3",
-            "type": "line",
-            "a": 3,
-            "b": 4,
-            "construction": false
-          },
-          {
-            "id": "l4",
-            "type": "line",
-            "a": 4,
-            "b": 1,
-            "construction": false
-          },
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 5,
-            "r": 11.15,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 1,
-          "l": 4
-        }
-      }
-    },
-    {
-      "id": 323,
-      "name": "F_IdlerBlockL",
-      "suppressed": false,
-      "body_names": [
-        "IdlerBlock_Left"
-      ],
-      "requested_body_names": [
-        "IdlerBlock_Left"
-      ],
-      "param_names": [
-        "d127"
-      ],
-      "type": "extrude",
-      "sketch": 322,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "9.6",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "new_body"
-    },
-    {
-      "id": 324,
-      "name": "Sk_IdlerBlockR",
-      "suppressed": false,
-      "param_names": [
-        "d128"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "112.2"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "l1.start",
-            "pos": [58.0, 73.6],
-            "fixed": false
-          },
-          {
-            "id": "l1.end",
-            "pos": [86.0, 73.6],
-            "fixed": false
-          },
-          {
-            "id": "l2.end",
-            "pos": [86.0, 97.6],
-            "fixed": false
-          },
-          {
-            "id": "l3.end",
-            "pos": [58.0, 97.6],
-            "fixed": false
-          },
-          {
-            "id": "c1.center",
-            "pos": [72.0, 85.6],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "l1",
-            "type": "line",
-            "a": 1,
-            "b": 2,
-            "construction": false
-          },
-          {
-            "id": "l2",
-            "type": "line",
-            "a": 2,
-            "b": 3,
-            "construction": false
-          },
-          {
-            "id": "l3",
-            "type": "line",
-            "a": 3,
-            "b": 4,
-            "construction": false
-          },
-          {
-            "id": "l4",
-            "type": "line",
-            "a": 4,
-            "b": 1,
-            "construction": false
-          },
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 5,
-            "r": 11.15,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 1,
-          "l": 4
-        }
-      }
-    },
-    {
-      "id": 325,
-      "name": "F_IdlerBlockR",
-      "suppressed": false,
-      "body_names": [
-        "IdlerBlock_Right"
-      ],
-      "requested_body_names": [
-        "IdlerBlock_Right"
-      ],
-      "param_names": [
-        "d129"
-      ],
-      "type": "extrude",
-      "sketch": 324,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "9.6",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "new_body"
-    },
-    {
-      "id": 326,
-      "name": "Sk_BearingIL",
-      "suppressed": false,
-      "param_names": [
-        "d130"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "-120.5"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "c1.center",
-            "pos": [72.0, 85.6],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 1,
-            "r": 11.0,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 1,
-            "r": 4.05,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 2
-        }
-      }
-    },
-    {
-      "id": 327,
-      "name": "F_BearingIL",
-      "suppressed": false,
-      "body_names": [
-        "Bearing_608_IL"
-      ],
-      "requested_body_names": [
-        "Bearing_608_IL"
-      ],
-      "param_names": [
-        "d131"
-      ],
-      "type": "extrude",
-      "sketch": 326,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "7",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "new_body"
-    },
-    {
-      "id": 328,
-      "name": "Sk_BearingIR",
-      "suppressed": false,
-      "param_names": [
-        "d132"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "113.5"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "c1.center",
-            "pos": [72.0, 85.6],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 1,
-            "r": 11.0,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 1,
-            "r": 4.05,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 2
-        }
-      }
-    },
-    {
-      "id": 329,
-      "name": "F_BearingIR",
-      "suppressed": false,
-      "body_names": [
-        "Bearing_608_IR"
-      ],
-      "requested_body_names": [
-        "Bearing_608_IR"
-      ],
-      "param_names": [
-        "d133"
-      ],
-      "type": "extrude",
-      "sketch": 328,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "7",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "new_body"
-    },
-    {
-      "id": 330,
-      "name": "Sk_SpringL",
-      "suppressed": false,
-      "param_names": [
-        "d134"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "XY"
-        },
-        "distance": "97.8"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "c1.center",
-            "pos": [-117.0, 72.0],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 1,
-            "r": 4.5,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 1,
-            "r": 3.2,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 2
-        }
-      }
-    },
-    {
-      "id": 331,
-      "name": "F_SpringL",
-      "suppressed": false,
-      "body_names": [
-        "IdlerSpring_Left"
-      ],
-      "requested_body_names": [
-        "IdlerSpring_Left"
-      ],
-      "param_names": [
-        "d135"
-      ],
-      "type": "extrude",
-      "sketch": 330,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "10",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "new_body"
-    },
-    {
-      "id": 332,
-      "name": "Sk_SpringR",
-      "suppressed": false,
-      "param_names": [
-        "d136"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "XY"
-        },
-        "distance": "97.8"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "c1.center",
-            "pos": [117.0, 72.0],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 1,
-            "r": 4.5,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 1,
-            "r": 3.2,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 2
-        }
-      }
-    },
-    {
-      "id": 333,
-      "name": "F_SpringR",
-      "suppressed": false,
-      "body_names": [
-        "IdlerSpring_Right"
-      ],
-      "requested_body_names": [
-        "IdlerSpring_Right"
-      ],
-      "param_names": [
-        "d137"
-      ],
-      "type": "extrude",
-      "sketch": 332,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "10",
         "convention": "total_distance",
         "direction": "positive"
       },
@@ -8878,10 +8279,1165 @@
         "SidePlate_Left",
         "SidePlate_Right"
       ]
+    },
+    {
+      "id": 613,
+      "name": "SidePlate_Left_FillIdlerWindow",
+      "suppressed": false,
+      "param_names": [
+        "d12",
+        "d13",
+        "d21"
+      ],
+      "participants": [
+        "SidePlate_Left"
+      ],
+      "type": "box",
+      "corner": [-122.0, 57.0, 73.0],
+      "length": "10",
+      "width": "30",
+      "height": "36",
+      "operation": "join"
+    },
+    {
+      "id": 614,
+      "name": "SidePlate_Right_FillIdlerWindow",
+      "suppressed": false,
+      "param_names": [
+        "d22",
+        "d122",
+        "d123"
+      ],
+      "participants": [
+        "SidePlate_Right"
+      ],
+      "type": "box",
+      "corner": [112.0, 57.0, 73.0],
+      "length": "10",
+      "width": "30",
+      "height": "36",
+      "operation": "join"
+    },
+    {
+      "id": 615,
+      "name": "SidePlate_Left_SpringShelf",
+      "suppressed": false,
+      "param_names": [
+        "d126",
+        "d127",
+        "d128"
+      ],
+      "participants": [
+        "SidePlate_Left"
+      ],
+      "type": "box",
+      "corner": [-112.5, 64.0, 108.0],
+      "length": "12",
+      "width": "16",
+      "height": "6",
+      "operation": "join"
+    },
+    {
+      "id": 616,
+      "name": "SidePlate_Right_SpringShelf",
+      "suppressed": false,
+      "param_names": [
+        "d129",
+        "d130",
+        "d131"
+      ],
+      "participants": [
+        "SidePlate_Right"
+      ],
+      "type": "box",
+      "corner": [100.5, 64.0, 108.0],
+      "length": "12",
+      "width": "16",
+      "height": "6",
+      "operation": "join"
+    },
+    {
+      "id": 617,
+      "name": "Sk_SpringShelfM5Holes",
+      "suppressed": false,
+      "param_names": [
+        "d132"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XY"
+        },
+        "distance": "107.5"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [-106.5, 72.0],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [106.5, 72.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 2.6,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 2,
+            "r": 2.6,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2
+        }
+      }
+    },
+    {
+      "id": 618,
+      "name": "SidePlates_SpringShelfM5Holes",
+      "suppressed": false,
+      "param_names": [
+        "d133"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 617,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "7",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "cut",
+      "targets": [
+        "SidePlate_Left",
+        "SidePlate_Right"
+      ]
+    },
+    {
+      "id": 619,
+      "name": "SidePlate_Left_ArmStop",
+      "suppressed": false,
+      "param_names": [
+        "d134",
+        "d135",
+        "d136"
+      ],
+      "participants": [
+        "SidePlate_Left"
+      ],
+      "type": "box",
+      "corner": [-112.5, 85.5, 72.2],
+      "length": "11",
+      "width": "5.1",
+      "height": "3.6",
+      "operation": "join"
+    },
+    {
+      "id": 620,
+      "name": "SidePlate_Right_ArmStop",
+      "suppressed": false,
+      "param_names": [
+        "d137",
+        "d261",
+        "d262"
+      ],
+      "participants": [
+        "SidePlate_Right"
+      ],
+      "type": "box",
+      "corner": [101.5, 85.5, 72.2],
+      "length": "11",
+      "width": "5.1",
+      "height": "3.6",
+      "operation": "join"
+    },
+    {
+      "id": 621,
+      "name": "Sk_SidePlates_IdlerPivotM4",
+      "suppressed": false,
+      "param_names": [
+        "d263"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-123"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [50.0, 85.6],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 2.15,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 1
+        }
+      }
+    },
+    {
+      "id": 622,
+      "name": "SidePlates_IdlerPivotM4",
+      "suppressed": false,
+      "param_names": [
+        "d264"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 621,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "246",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "cut",
+      "targets": [
+        "SidePlate_Left",
+        "SidePlate_Right"
+      ]
+    },
+    {
+      "id": 623,
+      "name": "Sk_IdlerArm_Left",
+      "suppressed": false,
+      "param_names": [
+        "d265"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-111.5"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [43.0, 80.0],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [58.0, 72.6],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [85.0, 72.6],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [85.0, 76.0],
+            "fixed": false
+          },
+          {
+            "id": "l4.end",
+            "pos": [93.0, 76.0],
+            "fixed": false
+          },
+          {
+            "id": "l5.end",
+            "pos": [93.0, 84.0],
+            "fixed": false
+          },
+          {
+            "id": "l6.end",
+            "pos": [85.0, 98.6],
+            "fixed": false
+          },
+          {
+            "id": "l7.end",
+            "pos": [60.0, 98.6],
+            "fixed": false
+          },
+          {
+            "id": "l8.end",
+            "pos": [43.0, 91.2],
+            "fixed": false
+          },
+          {
+            "id": "c1.center",
+            "pos": [50.0, 85.6],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [72.0, 85.6],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 5,
+            "construction": false
+          },
+          {
+            "id": "l5",
+            "type": "line",
+            "a": 5,
+            "b": 6,
+            "construction": false
+          },
+          {
+            "id": "l6",
+            "type": "line",
+            "a": 6,
+            "b": 7,
+            "construction": false
+          },
+          {
+            "id": "l7",
+            "type": "line",
+            "a": 7,
+            "b": 8,
+            "construction": false
+          },
+          {
+            "id": "l8",
+            "type": "line",
+            "a": 8,
+            "b": 9,
+            "construction": false
+          },
+          {
+            "id": "l9",
+            "type": "line",
+            "a": 9,
+            "b": 1,
+            "construction": false
+          },
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 10,
+            "r": 2.15,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 11,
+            "r": 11.05,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2,
+          "l": 9
+        }
+      }
+    },
+    {
+      "id": 624,
+      "name": "F_IdlerArm_Left",
+      "suppressed": false,
+      "body_names": [
+        "IdlerArm_Left"
+      ],
+      "requested_body_names": [
+        "IdlerArm_Left"
+      ],
+      "param_names": [
+        "d266"
+      ],
+      "type": "extrude",
+      "sketch": 623,
+      "profiles": {
+        "type": "drawn_material"
+      },
+      "extent": {
+        "distance": "10",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 625,
+      "name": "Sk_IdlerArm_Right",
+      "suppressed": false,
+      "param_names": [
+        "d267"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "101.5"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [43.0, 80.0],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [58.0, 72.6],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [85.0, 72.6],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [85.0, 76.0],
+            "fixed": false
+          },
+          {
+            "id": "l4.end",
+            "pos": [93.0, 76.0],
+            "fixed": false
+          },
+          {
+            "id": "l5.end",
+            "pos": [93.0, 84.0],
+            "fixed": false
+          },
+          {
+            "id": "l6.end",
+            "pos": [85.0, 98.6],
+            "fixed": false
+          },
+          {
+            "id": "l7.end",
+            "pos": [60.0, 98.6],
+            "fixed": false
+          },
+          {
+            "id": "l8.end",
+            "pos": [43.0, 91.2],
+            "fixed": false
+          },
+          {
+            "id": "c1.center",
+            "pos": [50.0, 85.6],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [72.0, 85.6],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 5,
+            "construction": false
+          },
+          {
+            "id": "l5",
+            "type": "line",
+            "a": 5,
+            "b": 6,
+            "construction": false
+          },
+          {
+            "id": "l6",
+            "type": "line",
+            "a": 6,
+            "b": 7,
+            "construction": false
+          },
+          {
+            "id": "l7",
+            "type": "line",
+            "a": 7,
+            "b": 8,
+            "construction": false
+          },
+          {
+            "id": "l8",
+            "type": "line",
+            "a": 8,
+            "b": 9,
+            "construction": false
+          },
+          {
+            "id": "l9",
+            "type": "line",
+            "a": 9,
+            "b": 1,
+            "construction": false
+          },
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 10,
+            "r": 2.15,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 11,
+            "r": 11.05,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2,
+          "l": 9
+        }
+      }
+    },
+    {
+      "id": 626,
+      "name": "F_IdlerArm_Right",
+      "suppressed": false,
+      "body_names": [
+        "IdlerArm_Right"
+      ],
+      "requested_body_names": [
+        "IdlerArm_Right"
+      ],
+      "param_names": [
+        "d268"
+      ],
+      "type": "extrude",
+      "sketch": 625,
+      "profiles": {
+        "type": "drawn_material"
+      },
+      "extent": {
+        "distance": "10",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 627,
+      "name": "Sk_BearingIL_V2",
+      "suppressed": false,
+      "param_names": [
+        "d269"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-110"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [72.0, 85.6],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 11.0,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 1,
+            "r": 4.05,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2
+        }
+      }
+    },
+    {
+      "id": 628,
+      "name": "F_BearingIL_V2",
+      "suppressed": false,
+      "body_names": [
+        "Bearing_608_IL"
+      ],
+      "requested_body_names": [
+        "Bearing_608_IL"
+      ],
+      "param_names": [
+        "d270"
+      ],
+      "type": "extrude",
+      "sketch": 627,
+      "profiles": {
+        "type": "drawn_material"
+      },
+      "extent": {
+        "distance": "7",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 629,
+      "name": "Sk_BearingIR_V2",
+      "suppressed": false,
+      "param_names": [
+        "d271"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "103"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [72.0, 85.6],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 11.0,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 1,
+            "r": 4.05,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2
+        }
+      }
+    },
+    {
+      "id": 630,
+      "name": "F_BearingIR_V2",
+      "suppressed": false,
+      "body_names": [
+        "Bearing_608_IR"
+      ],
+      "requested_body_names": [
+        "Bearing_608_IR"
+      ],
+      "param_names": [
+        "d272"
+      ],
+      "type": "extrude",
+      "sketch": 629,
+      "profiles": {
+        "type": "drawn_material"
+      },
+      "extent": {
+        "distance": "7",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 631,
+      "name": "Sk_IdlerShaft_V2",
+      "suppressed": false,
+      "param_names": [
+        "d273"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-110.5"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [72.0, 85.6],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 3.95,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 1
+        }
+      }
+    },
+    {
+      "id": 632,
+      "name": "F_IdlerShaft_V2",
+      "suppressed": false,
+      "body_names": [
+        "IdlerShaft"
+      ],
+      "requested_body_names": [
+        "IdlerShaft"
+      ],
+      "param_names": [
+        "d274"
+      ],
+      "type": "extrude",
+      "sketch": 631,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "221",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 633,
+      "name": "Sk_SpringL_V2",
+      "suppressed": false,
+      "param_names": [
+        "d275"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XY"
+        },
+        "distance": "98.8"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [-106.5, 72.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 4.5,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 1,
+            "r": 3.2,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2
+        }
+      }
+    },
+    {
+      "id": 634,
+      "name": "F_SpringL_V2",
+      "suppressed": false,
+      "body_names": [
+        "IdlerSpring_Left"
+      ],
+      "requested_body_names": [
+        "IdlerSpring_Left"
+      ],
+      "param_names": [
+        "d276"
+      ],
+      "type": "extrude",
+      "sketch": 633,
+      "profiles": {
+        "type": "drawn_material"
+      },
+      "extent": {
+        "distance": "9",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 635,
+      "name": "Sk_SpringR_V2",
+      "suppressed": false,
+      "param_names": [
+        "d277"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XY"
+        },
+        "distance": "98.8"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [106.5, 72.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 4.5,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 1,
+            "r": 3.2,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2
+        }
+      }
+    },
+    {
+      "id": 636,
+      "name": "F_SpringR_V2",
+      "suppressed": false,
+      "body_names": [
+        "IdlerSpring_Right"
+      ],
+      "requested_body_names": [
+        "IdlerSpring_Right"
+      ],
+      "param_names": [
+        "d278"
+      ],
+      "type": "extrude",
+      "sketch": 635,
+      "profiles": {
+        "type": "drawn_material"
+      },
+      "extent": {
+        "distance": "9",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 637,
+      "name": "Sk_IdlerPivotBoltL",
+      "suppressed": false,
+      "param_names": [
+        "d279"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-122"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [50.0, 85.6],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 2.0,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 1
+        }
+      }
+    },
+    {
+      "id": 638,
+      "name": "IdlerPivotBolt_Left_Extrude",
+      "suppressed": false,
+      "body_names": [
+        "IdlerPivotBolt_Left"
+      ],
+      "requested_body_names": [
+        "IdlerPivotBolt_Left"
+      ],
+      "param_names": [
+        "d280"
+      ],
+      "type": "extrude",
+      "sketch": 637,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "21",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 639,
+      "name": "Sk_IdlerPivotBoltR",
+      "suppressed": false,
+      "param_names": [
+        "d281"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "101"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [50.0, 85.6],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 2.0,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 1
+        }
+      }
+    },
+    {
+      "id": 640,
+      "name": "IdlerPivotBolt_Right_Extrude",
+      "suppressed": false,
+      "body_names": [
+        "IdlerPivotBolt_Right"
+      ],
+      "requested_body_names": [
+        "IdlerPivotBolt_Right"
+      ],
+      "param_names": [
+        "d282"
+      ],
+      "type": "extrude",
+      "sketch": 639,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "21",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
     }
   ],
-  "next_id": 585,
+  "next_id": 641,
   "deleted_feature_names": {
+    "163": "SidePlate_Left_SpringScrew",
+    "169": "SidePlate_Right_SpringScrew",
     "174": "FrontCutDeck_AnvilGroove",
     "175": "CuttingMatStrip_Solid",
     "178": "ElectronicsTray_Floor",
@@ -8947,6 +9503,19 @@
     "316": "F_FR_FB",
     "317": "Sk_BeltFeed",
     "318": "F_BeltFeed",
+    "319": "F_IdlerShaft",
+    "322": "Sk_IdlerBlockL",
+    "323": "F_IdlerBlockL",
+    "324": "Sk_IdlerBlockR",
+    "325": "F_IdlerBlockR",
+    "326": "Sk_BearingIL",
+    "327": "F_BearingIL",
+    "328": "Sk_BearingIR",
+    "329": "F_BearingIR",
+    "330": "Sk_SpringL",
+    "331": "F_SpringL",
+    "332": "Sk_SpringR",
+    "333": "F_SpringR",
     "334": "F_LinearRodLower",
     "335": "F_LinearRodUpper",
     "336": "Sk_LM8Lower",
@@ -9157,46 +9726,62 @@
         "holes": []
       }
     },
-    "IdlerBlock_Left": {
-      "body": "IdlerBlock_Left",
-      "origin_feature": 323,
-      "name": "F323:cap:low:713fe809815720ed40c0dac92b322dd566747425d9439f1b5ee0bdf26e319aae",
-      "point": [-121.8, 0.0, 0.0],
+    "IdlerArm_Left": {
+      "body": "IdlerArm_Left",
+      "origin_feature": 624,
+      "name": "F624:cap:low:1f3ab1c948db085baddd784e75f0386c1fe624ebc7deb24286f25b89b7b95f27",
+      "point": [-111.5, 0.0, 0.0],
       "certificate": {
         "kind": "extrude_cap",
-        "sketch": 322,
+        "sketch": 623,
         "high": false,
         "outer": [
           "l1",
           "l2",
           "l3",
-          "l4"
+          "l4",
+          "l5",
+          "l6",
+          "l7",
+          "l8",
+          "l9"
         ],
         "holes": [
           [
             "c1"
+          ],
+          [
+            "c2"
           ]
         ]
       }
     },
-    "IdlerBlock_Right": {
-      "body": "IdlerBlock_Right",
-      "origin_feature": 325,
-      "name": "F325:cap:high:713fe809815720ed40c0dac92b322dd566747425d9439f1b5ee0bdf26e319aae",
-      "point": [121.8, 0.0, 0.0],
+    "IdlerArm_Right": {
+      "body": "IdlerArm_Right",
+      "origin_feature": 626,
+      "name": "F626:cap:high:1f3ab1c948db085baddd784e75f0386c1fe624ebc7deb24286f25b89b7b95f27",
+      "point": [111.5, 0.0, 0.0],
       "certificate": {
         "kind": "extrude_cap",
-        "sketch": 324,
+        "sketch": 625,
         "high": true,
         "outer": [
           "l1",
           "l2",
           "l3",
-          "l4"
+          "l4",
+          "l5",
+          "l6",
+          "l7",
+          "l8",
+          "l9"
         ],
         "holes": [
           [
             "c1"
+          ],
+          [
+            "c2"
           ]
         ]
       }
@@ -9274,21 +9859,21 @@
       },
       "Bearing_608_IL": {
         "name": "Custom",
-        "color": [173, 181, 189],
+        "color": [184, 192, 200],
         "opacity": 1.0,
         "pbr": {
-          "metallic": 0.8,
-          "roughness": 0.3,
+          "metallic": 0.85,
+          "roughness": 0.25,
           "dielectric_ior": 1.5
         }
       },
       "Bearing_608_IR": {
         "name": "Custom",
-        "color": [173, 181, 189],
+        "color": [184, 192, 200],
         "opacity": 1.0,
         "pbr": {
-          "metallic": 0.8,
-          "roughness": 0.3,
+          "metallic": 0.85,
+          "roughness": 0.25,
           "dielectric_ior": 1.5
         }
       },
@@ -9452,7 +10037,7 @@
           "dielectric_ior": 1.5
         }
       },
-      "IdlerBlock_Left": {
+      "IdlerArm_Left": {
         "name": "Custom",
         "color": [224, 108, 40],
         "opacity": 1.0,
@@ -9462,7 +10047,7 @@
           "dielectric_ior": 1.5
         }
       },
-      "IdlerBlock_Right": {
+      "IdlerArm_Right": {
         "name": "Custom",
         "color": [224, 108, 40],
         "opacity": 1.0,
@@ -9479,6 +10064,26 @@
         "pbr": {
           "metallic": 0.95,
           "roughness": 0.18,
+          "dielectric_ior": 1.5
+        }
+      },
+      "IdlerPivotBolt_Left": {
+        "name": "Custom",
+        "color": [184, 192, 200],
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.85,
+          "roughness": 0.25,
+          "dielectric_ior": 1.5
+        }
+      },
+      "IdlerPivotBolt_Right": {
+        "name": "Custom",
+        "color": [184, 192, 200],
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.85,
+          "roughness": 0.25,
           "dielectric_ior": 1.5
         }
       },
@@ -9504,31 +10109,31 @@
       },
       "IdlerShaft": {
         "name": "Custom",
-        "color": [207, 214, 222],
+        "color": [184, 192, 200],
         "opacity": 1.0,
         "pbr": {
-          "metallic": 0.95,
-          "roughness": 0.18,
+          "metallic": 0.85,
+          "roughness": 0.25,
           "dielectric_ior": 1.5
         }
       },
       "IdlerSpring_Left": {
         "name": "Custom",
-        "color": [173, 181, 189],
+        "color": [184, 192, 200],
         "opacity": 1.0,
         "pbr": {
-          "metallic": 0.8,
-          "roughness": 0.3,
+          "metallic": 0.85,
+          "roughness": 0.25,
           "dielectric_ior": 1.5
         }
       },
       "IdlerSpring_Right": {
         "name": "Custom",
-        "color": [173, 181, 189],
+        "color": [184, 192, 200],
         "opacity": 1.0,
         "pbr": {
-          "metallic": 0.8,
-          "roughness": 0.3,
+          "metallic": 0.85,
+          "roughness": 0.25,
           "dielectric_ior": 1.5
         }
       },
