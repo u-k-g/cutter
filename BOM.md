@@ -50,9 +50,9 @@ The 14 structural bodies print flat with zero supports. The two grip sleeves pri
 
 | Body | Overall size (mm) | Function |
 | --- | --- | --- |
-| `SidePlate_Left` | 34 x 158 x 134 | Left frame side plate with 10 mm plate thickness, integral 45 deg angled T-slot corner brackets and 2020 registration stops (no end-tapping), hard-stop boss, MGN12 pocket and clamp hole, and feed motor mount holes |
-| `SidePlate_Right` | 34 x 158 x 134 | Right frame side plate with 10 mm plate thickness, integral 45 deg angled T-slot corner brackets and 2020 registration stops (no end-tapping), hard-stop boss, MGN12 pocket and clamp hole, USB-C window, and power slot |
-| `RearFeedDeck` | 223.6 x 53 x 16 | Rear feed deck with flared 156 mm guide fences and four M4 insert locations |
+| `SidePlate_Left` | 34 x 154 x 134 | Left frame side plate with 116 mm base footprint, 10 mm plate thickness, 45 deg cantilevered rear funnel horn, integral 45 deg angled T-slot corner brackets and 2020 registration stops (no end-tapping), hard-stop boss, MGN12 pocket and clamp hole, and feed motor mount holes |
+| `SidePlate_Right` | 34 x 154 x 134 | Right frame side plate with 116 mm base footprint, 10 mm plate thickness, 45 deg cantilevered rear funnel horn, integral 45 deg angled T-slot corner brackets and 2020 registration stops (no end-tapping), hard-stop boss, MGN12 pocket and clamp hole, USB-C window, and power slot |
+| `RearFeedDeck` | 223.6 x 53 x 16 | Rear feed deck mounted across the cantilevered 45 deg side-plate horns, with flared 156 mm guide fences and four M4 insert locations |
 | `FrontCutDeck` | 223.6 x 67 x 5 | Front cutting bed with a 1.6 mm through-slot for the blade |
 | `HoldDownBridge` | 223.6 x 16 x 9.9 | Anti-lift bridge forming the 2.5 mm foam exit throat |
 | `FrontClampBar` | 223 x 19 x 24.5 | Hinged front clamp beam with pivot arms, lift stem, and cam-follower ear |

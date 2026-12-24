@@ -8111,25 +8111,6 @@
       ]
     },
     {
-      "id": 554,
-      "name": "SidePlate_Left_PatchRearM5",
-      "suppressed": false,
-      "param_names": [
-        "d230",
-        "d231",
-        "d232"
-      ],
-      "participants": [
-        "SidePlate_Left"
-      ],
-      "type": "box",
-      "corner": [-122.0, 11.0, 5.0],
-      "length": "10",
-      "width": "10",
-      "height": "10",
-      "operation": "join"
-    },
-    {
       "id": 555,
       "name": "SidePlate_Left_PatchFrontM5",
       "suppressed": false,
@@ -8143,25 +8124,6 @@
       ],
       "type": "box",
       "corner": [-122.0, 141.0, 5.0],
-      "length": "10",
-      "width": "10",
-      "height": "10",
-      "operation": "join"
-    },
-    {
-      "id": 556,
-      "name": "SidePlate_Right_PatchRearM5",
-      "suppressed": false,
-      "param_names": [
-        "d236",
-        "d237",
-        "d238"
-      ],
-      "participants": [
-        "SidePlate_Right"
-      ],
-      "type": "box",
-      "corner": [112.0, 11.0, 5.0],
       "length": "10",
       "width": "10",
       "height": "10",
@@ -8187,11 +8149,208 @@
       "operation": "join"
     },
     {
-      "id": 558,
-      "name": "Sk_SidePlateL_TSlotBrackets",
+      "id": 563,
+      "name": "SidePlate_Left_FrontStop",
       "suppressed": false,
       "param_names": [
-        "d242"
+        "d249",
+        "d250",
+        "d251"
+      ],
+      "participants": [
+        "SidePlate_Left"
+      ],
+      "type": "box",
+      "corner": [-112.5, 156.2, 0.0],
+      "length": "3.5",
+      "width": "1.8",
+      "height": "19.8",
+      "operation": "join"
+    },
+    {
+      "id": 565,
+      "name": "SidePlate_Right_FrontStop",
+      "suppressed": false,
+      "param_names": [
+        "d255",
+        "d256",
+        "d257"
+      ],
+      "participants": [
+        "SidePlate_Right"
+      ],
+      "type": "box",
+      "corner": [109.0, 156.2, 0.0],
+      "length": "3.5",
+      "width": "1.8",
+      "height": "19.8",
+      "operation": "join"
+    },
+    {
+      "id": 570,
+      "name": "Extrusion_Rear_MoveForward",
+      "suppressed": false,
+      "param_names": [
+        "d230",
+        "d231",
+        "d232"
+      ],
+      "type": "move",
+      "bodies": [
+        "Extrusion_Rear"
+      ],
+      "translate": [
+        "0",
+        "40",
+        "0"
+      ]
+    },
+    {
+      "id": 571,
+      "name": "Sk_SidePlates_RearTrim",
+      "suppressed": false,
+      "param_names": [
+        "d236"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-123"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [-1.0, -1.0],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [42.0, -1.0],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [42.0, 36.0],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [11.0, 67.0],
+            "fixed": false
+          },
+          {
+            "id": "l4.end",
+            "pos": [4.0, 67.0],
+            "fixed": false
+          },
+          {
+            "id": "l5.end",
+            "pos": [4.0, 90.0],
+            "fixed": false
+          },
+          {
+            "id": "l6.end",
+            "pos": [-1.0, 90.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 5,
+            "construction": false
+          },
+          {
+            "id": "l5",
+            "type": "line",
+            "a": 5,
+            "b": 6,
+            "construction": false
+          },
+          {
+            "id": "l6",
+            "type": "line",
+            "a": 6,
+            "b": 7,
+            "construction": false
+          },
+          {
+            "id": "l7",
+            "type": "line",
+            "a": 7,
+            "b": 1,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "l": 7
+        }
+      }
+    },
+    {
+      "id": 572,
+      "name": "SidePlates_RearCantileverTrim",
+      "suppressed": false,
+      "param_names": [
+        "d237"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 571,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "246",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "cut",
+      "targets": [
+        "SidePlate_Left",
+        "SidePlate_Right"
+      ]
+    },
+    {
+      "id": 573,
+      "name": "Sk_SidePlateL_TSlotBracketsV2",
+      "suppressed": false,
+      "param_names": [
+        "d238"
       ],
       "type": "sketch",
       "plane": {
@@ -8211,27 +8370,27 @@
           },
           {
             "id": "l1.start",
-            "pos": [-112.5, 26.2],
+            "pos": [-112.5, 66.2],
             "fixed": false
           },
           {
             "id": "l1.end",
-            "pos": [-88.0, 26.2],
+            "pos": [-88.0, 66.2],
             "fixed": false
           },
           {
             "id": "l2.end",
-            "pos": [-88.0, 31.2],
+            "pos": [-88.0, 71.2],
             "fixed": false
           },
           {
             "id": "l3.end",
-            "pos": [-103.0, 31.2],
+            "pos": [-103.0, 71.2],
             "fixed": false
           },
           {
             "id": "l4.end",
-            "pos": [-112.5, 40.7],
+            "pos": [-112.5, 80.7],
             "fixed": false
           },
           {
@@ -8339,14 +8498,14 @@
       }
     },
     {
-      "id": 559,
-      "name": "SidePlate_Left_TSlotBrackets",
+      "id": 574,
+      "name": "SidePlate_Left_TSlotBracketsV2",
       "suppressed": false,
       "param_names": [
-        "d243"
+        "d242"
       ],
       "type": "extrude",
-      "sketch": 558,
+      "sketch": 573,
       "profiles": {
         "type": "all"
       },
@@ -8361,11 +8520,11 @@
       ]
     },
     {
-      "id": 560,
-      "name": "Sk_SidePlateR_TSlotBrackets",
+      "id": 575,
+      "name": "Sk_SidePlateR_TSlotBracketsV2",
       "suppressed": false,
       "param_names": [
-        "d244"
+        "d243"
       ],
       "type": "sketch",
       "plane": {
@@ -8385,27 +8544,27 @@
           },
           {
             "id": "l1.start",
-            "pos": [112.5, 26.2],
+            "pos": [112.5, 66.2],
             "fixed": false
           },
           {
             "id": "l1.end",
-            "pos": [88.0, 26.2],
+            "pos": [88.0, 66.2],
             "fixed": false
           },
           {
             "id": "l2.end",
-            "pos": [88.0, 31.2],
+            "pos": [88.0, 71.2],
             "fixed": false
           },
           {
             "id": "l3.end",
-            "pos": [103.0, 31.2],
+            "pos": [103.0, 71.2],
             "fixed": false
           },
           {
             "id": "l4.end",
-            "pos": [112.5, 40.7],
+            "pos": [112.5, 80.7],
             "fixed": false
           },
           {
@@ -8513,14 +8672,14 @@
       }
     },
     {
-      "id": 561,
-      "name": "SidePlate_Right_TSlotBrackets",
+      "id": 576,
+      "name": "SidePlate_Right_TSlotBracketsV2",
       "suppressed": false,
       "param_names": [
-        "d245"
+        "d244"
       ],
       "type": "extrude",
-      "sketch": 560,
+      "sketch": 575,
       "profiles": {
         "type": "all"
       },
@@ -8535,87 +8694,49 @@
       ]
     },
     {
-      "id": 562,
-      "name": "SidePlate_Left_RearStop",
+      "id": 577,
+      "name": "SidePlate_Left_RearStopV2",
       "suppressed": false,
       "param_names": [
+        "d245",
         "d246",
-        "d247",
-        "d248"
+        "d247"
       ],
       "participants": [
         "SidePlate_Left"
       ],
       "type": "box",
-      "corner": [-112.5, 0.0, 0.0],
+      "corner": [-112.5, 42.0, 0.0],
       "length": "3.5",
-      "width": "5.8",
+      "width": "3.8",
       "height": "19.8",
       "operation": "join"
     },
     {
-      "id": 563,
-      "name": "SidePlate_Left_FrontStop",
+      "id": 578,
+      "name": "SidePlate_Right_RearStopV2",
       "suppressed": false,
       "param_names": [
-        "d249",
-        "d250",
-        "d251"
-      ],
-      "participants": [
-        "SidePlate_Left"
-      ],
-      "type": "box",
-      "corner": [-112.5, 156.2, 0.0],
-      "length": "3.5",
-      "width": "1.8",
-      "height": "19.8",
-      "operation": "join"
-    },
-    {
-      "id": 564,
-      "name": "SidePlate_Right_RearStop",
-      "suppressed": false,
-      "param_names": [
+        "d248",
         "d252",
-        "d253",
+        "d253"
+      ],
+      "participants": [
+        "SidePlate_Right"
+      ],
+      "type": "box",
+      "corner": [109.0, 42.0, 0.0],
+      "length": "3.5",
+      "width": "3.8",
+      "height": "19.8",
+      "operation": "join"
+    },
+    {
+      "id": 579,
+      "name": "Sk_RearTSlotHolesV2",
+      "suppressed": false,
+      "param_names": [
         "d254"
-      ],
-      "participants": [
-        "SidePlate_Right"
-      ],
-      "type": "box",
-      "corner": [109.0, 0.0, 0.0],
-      "length": "3.5",
-      "width": "5.8",
-      "height": "19.8",
-      "operation": "join"
-    },
-    {
-      "id": 565,
-      "name": "SidePlate_Right_FrontStop",
-      "suppressed": false,
-      "param_names": [
-        "d255",
-        "d256",
-        "d257"
-      ],
-      "participants": [
-        "SidePlate_Right"
-      ],
-      "type": "box",
-      "corner": [109.0, 156.2, 0.0],
-      "length": "3.5",
-      "width": "1.8",
-      "height": "19.8",
-      "operation": "join"
-    },
-    {
-      "id": 566,
-      "name": "Sk_RearTSlotHoles",
-      "suppressed": false,
-      "param_names": [
-        "d258"
       ],
       "type": "sketch",
       "plane": {
@@ -8624,7 +8745,7 @@
           "type": "origin",
           "name": "XZ"
         },
-        "distance": "25.5"
+        "distance": "65.5"
       },
       "sketch": {
         "points": [
@@ -8667,15 +8788,15 @@
       }
     },
     {
-      "id": 567,
-      "name": "SidePlates_RearTSlotHoles",
+      "id": 580,
+      "name": "SidePlates_RearTSlotHolesV2",
       "suppressed": false,
       "param_names": [
-        "d259"
+        "d258"
       ],
       "name_kept_by": [],
       "type": "extrude",
-      "sketch": 566,
+      "sketch": 579,
       "profiles": {
         "type": "all"
       },
@@ -8691,11 +8812,11 @@
       ]
     },
     {
-      "id": 568,
-      "name": "Sk_FrontTSlotHoles",
+      "id": 581,
+      "name": "Sk_FrontTSlotHolesV2",
       "suppressed": false,
       "param_names": [
-        "d260"
+        "d259"
       ],
       "type": "sketch",
       "plane": {
@@ -8747,15 +8868,15 @@
       }
     },
     {
-      "id": 569,
-      "name": "SidePlates_FrontTSlotHoles",
+      "id": 582,
+      "name": "SidePlates_FrontTSlotHolesV2",
       "suppressed": false,
       "param_names": [
-        "d261"
+        "d260"
       ],
       "name_kept_by": [],
       "type": "extrude",
-      "sketch": 568,
+      "sketch": 581,
       "profiles": {
         "type": "all"
       },
@@ -8771,7 +8892,7 @@
       ]
     }
   ],
-  "next_id": 570,
+  "next_id": 583,
   "deleted_feature_names": {
     "174": "FrontCutDeck_AnvilGroove",
     "175": "CuttingMatStrip_Solid",
@@ -8890,7 +9011,19 @@
     "498": "BladeHolder_SpringShelf",
     "499": "Sk_BladeSpring",
     "500": "BladeSpring_Coil",
-    "501": "F_BladeAxlePin"
+    "501": "F_BladeAxlePin",
+    "554": "SidePlate_Left_PatchRearM5",
+    "556": "SidePlate_Right_PatchRearM5",
+    "558": "Sk_SidePlateL_TSlotBrackets",
+    "559": "SidePlate_Left_TSlotBrackets",
+    "560": "Sk_SidePlateR_TSlotBrackets",
+    "561": "SidePlate_Right_TSlotBrackets",
+    "562": "SidePlate_Left_RearStop",
+    "564": "SidePlate_Right_RearStop",
+    "566": "Sk_RearTSlotHoles",
+    "567": "SidePlates_RearTSlotHoles",
+    "568": "Sk_FrontTSlotHoles",
+    "569": "SidePlates_FrontTSlotHoles"
   },
   "next_component_color_index": 0,
   "print_faces": {

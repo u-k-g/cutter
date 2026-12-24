@@ -86,10 +86,10 @@ All 14 structural parts print flat without supports. The largest dimension on an
 
 | Part | Function |
 | --- | --- |
-| `SidePlate_Left` | Left frame side plate with integral angled T-slot corner brackets, StallGuard hard-stop, MGN12 pocket, and feed motor mount holes |
-| `SidePlate_Right` | Right frame side plate with integral angled T-slot corner brackets, StallGuard hard-stop, MGN12 pocket, USB-C window, and power slot |
+| `SidePlate_Left` | Left frame side plate with 116 mm base footprint, 45 deg cantilevered rear funnel horn, integral angled T-slot corner brackets, StallGuard hard-stop, MGN12 pocket, and feed motor mount holes |
+| `SidePlate_Right` | Right frame side plate with 116 mm base footprint, 45 deg cantilevered rear funnel horn, integral angled T-slot corner brackets, StallGuard hard-stop, MGN12 pocket, USB-C window, and power slot |
 | `FeedMotorMount` | Open-sided U-bracket holding `Motor_Feed` in line with the 5 mm to 8 mm shaft coupler |
-| `RearFeedDeck` | Rear flared guide (156 mm channel) and feed deck |
+| `RearFeedDeck` | Rear flared guide (156 mm channel) and feed deck mounted across the cantilevered 45 deg side-plate horns |
 | `FrontCutDeck` | Front cut bed with a 1.6 mm through-slot for the slanted utility razor and no anvil mat |
 | `HoldDownBridge` | Anti-lift hold-down bridge (2.5 mm foam exit throat) |
 | `ElectronicsTray` | SKR Pico V1.0 snap-fit tray with four locating pegs, three perimeter snap-fit clips, and two M5 x 10 mm T-slot mounting holes |
