@@ -8206,146 +8206,6 @@
       ]
     },
     {
-      "id": 571,
-      "name": "Sk_SidePlates_RearTrim",
-      "suppressed": false,
-      "param_names": [
-        "d236"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "-123"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "l1.start",
-            "pos": [-1.0, -1.0],
-            "fixed": false
-          },
-          {
-            "id": "l1.end",
-            "pos": [42.0, -1.0],
-            "fixed": false
-          },
-          {
-            "id": "l2.end",
-            "pos": [42.0, 36.0],
-            "fixed": false
-          },
-          {
-            "id": "l3.end",
-            "pos": [11.0, 67.0],
-            "fixed": false
-          },
-          {
-            "id": "l4.end",
-            "pos": [4.0, 67.0],
-            "fixed": false
-          },
-          {
-            "id": "l5.end",
-            "pos": [4.0, 90.0],
-            "fixed": false
-          },
-          {
-            "id": "l6.end",
-            "pos": [-1.0, 90.0],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "l1",
-            "type": "line",
-            "a": 1,
-            "b": 2,
-            "construction": false
-          },
-          {
-            "id": "l2",
-            "type": "line",
-            "a": 2,
-            "b": 3,
-            "construction": false
-          },
-          {
-            "id": "l3",
-            "type": "line",
-            "a": 3,
-            "b": 4,
-            "construction": false
-          },
-          {
-            "id": "l4",
-            "type": "line",
-            "a": 4,
-            "b": 5,
-            "construction": false
-          },
-          {
-            "id": "l5",
-            "type": "line",
-            "a": 5,
-            "b": 6,
-            "construction": false
-          },
-          {
-            "id": "l6",
-            "type": "line",
-            "a": 6,
-            "b": 7,
-            "construction": false
-          },
-          {
-            "id": "l7",
-            "type": "line",
-            "a": 7,
-            "b": 1,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "l": 7
-        }
-      }
-    },
-    {
-      "id": 572,
-      "name": "SidePlates_RearCantileverTrim",
-      "suppressed": false,
-      "param_names": [
-        "d237"
-      ],
-      "name_kept_by": [],
-      "type": "extrude",
-      "sketch": 571,
-      "profiles": {
-        "type": "all"
-      },
-      "extent": {
-        "distance": "246",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "cut",
-      "targets": [
-        "SidePlate_Left",
-        "SidePlate_Right"
-      ]
-    },
-    {
       "id": 573,
       "name": "Sk_SidePlateL_TSlotBracketsV2",
       "suppressed": false,
@@ -8890,9 +8750,137 @@
         "SidePlate_Left",
         "SidePlate_Right"
       ]
+    },
+    {
+      "id": 583,
+      "name": "Sk_SidePlates_RearTrimSingleAngle",
+      "suppressed": false,
+      "param_names": [
+        "d236"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-123"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [-1.0, -1.0],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [42.0, -1.0],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [42.0, 29.0],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [4.0, 67.0],
+            "fixed": false
+          },
+          {
+            "id": "l4.end",
+            "pos": [4.0, 90.0],
+            "fixed": false
+          },
+          {
+            "id": "l5.end",
+            "pos": [-1.0, 90.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 5,
+            "construction": false
+          },
+          {
+            "id": "l5",
+            "type": "line",
+            "a": 5,
+            "b": 6,
+            "construction": false
+          },
+          {
+            "id": "l6",
+            "type": "line",
+            "a": 6,
+            "b": 1,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "l": 6
+        }
+      }
+    },
+    {
+      "id": 584,
+      "name": "SidePlates_RearCantileverSingleAngle",
+      "suppressed": false,
+      "param_names": [
+        "d237"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 583,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "246",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "cut",
+      "targets": [
+        "SidePlate_Left",
+        "SidePlate_Right"
+      ]
     }
   ],
-  "next_id": 583,
+  "next_id": 585,
   "deleted_feature_names": {
     "174": "FrontCutDeck_AnvilGroove",
     "175": "CuttingMatStrip_Solid",
@@ -9023,7 +9011,9 @@
     "566": "Sk_RearTSlotHoles",
     "567": "SidePlates_RearTSlotHoles",
     "568": "Sk_FrontTSlotHoles",
-    "569": "SidePlates_FrontTSlotHoles"
+    "569": "SidePlates_FrontTSlotHoles",
+    "571": "Sk_SidePlates_RearTrim",
+    "572": "SidePlates_RearCantileverTrim"
   },
   "next_component_color_index": 0,
   "print_faces": {
