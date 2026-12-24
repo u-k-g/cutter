@@ -27,15 +27,17 @@ The cutter axis uses TMC2209 StallGuard sensorless homing against integral print
 
 ## CAD source
 
-The SolidCraft master assembly in [cad/foam_cutter.json](cad/foam_cutter.json) contains 3 linked module components, 54 closed bodies, and 25 structural printed parts. Each module also has its own file. All 25 structural printed parts carry flat print-face metadata for zero-support slicer export.
+The SolidCraft master assembly in [cad/foam_cutter.json](cad/foam_cutter.json) contains 3 linked module components, 45 closed bodies, and 18 structural printed parts. Each module also has its own file. All 18 structural printed parts carry flat print-face metadata for zero-support slicer export.
 
 | File | Module | Bodies | Printed parts |
 | --- | --- | --- | --- |
-| `cad/chassis.json` | Chassis | 15 | `BaseRail_Left`, `BaseRail_Right`, `ChassisCorner_RL`, `ChassisCorner_RR`, `ChassisCorner_FL`, `ChassisCorner_FR`, `PSU_TieBar_Left`, `PSU_TieBar_Right`, `TrayRiser`, `ElectronicsTray` |
+| `cad/chassis.json` | Chassis | 6 | `BaseRail_Left`, `BaseRail_Right`, `ElectronicsTray` |
 | `cad/roller_module.json` | Roller and feed | 20 | `FeedTower_Left`, `FeedTower_Right`, `RearFeedDeck`, `FeedMotorMount`, `IdlerArm_Left`, `IdlerArm_Right` |
 | `cad/cutter_module.json` | Cutter and toolhead | 19 | `CutterTower_Left`, `CutterTower_Right`, `FrontCutDeck`, `HoldDownBridge`, `FrontClampBar`, `CutterCarriage`, `BladeClampCap`, `CutterMotorBracket`, `IdlerPulleyBracket` |
 
-The two 224 mm 2020 extrusions sit at `Y = 18..38` and `Y = 154..174` (`Z = -14..+6`), forming a 224 x 116 mm interior bay that encloses the salvaged Ender 3 Pro MeanWell LRS-350-24 (215 x 115 x 30 mm) fan-side up at `Z = -14..+16`, 24 mm below `DriveRoller_Rubber` and 4.1 mm below `ElectronicsTray`. The stock 46 mm AC inlet and rocker switch shroud exits cleanly out the right side below `BaseRail_Right` (`Z = +16.2..+33.0`) and `Motor_Cutter`. Total machine height drops 19 mm compared to an underneath cradle (157 mm overall vs 176 mm), while keeping the same 172 mm overall Y envelope and zero edits to `RollerModule` or `CutterModule`.
+The chassis module in [cad/chassis.json](cad/chassis.json) contains 6 closed bodies and 3 flat-printed parts (`BaseRail_Left`, `BaseRail_Right`, `ElectronicsTray`), plus 3 hardware parts (`Extrusion_Rear`, `Extrusion_Front`, `BTT_SKR_Pico_V1`). The compact 116 mm base depth sits at `Y = 42..158` and `Z = 0..33`, with an overall machine height of 135 mm.
+
+The two 224 mm 2020 extrusions sit at `Y = 46..66` and `Y = 136..156` (`Z = 0..20`). They bolt to the four integral 45 deg T-slot corner brackets on `BaseRail_Left` and `BaseRail_Right` with zero tapping.
 
 ## Controller
 
@@ -46,7 +48,7 @@ The two 224 mm 2020 extrusions sit at `Y = 18..38` and `Y = 154..174` (`Z = -14.
 | MCU | Raspberry Pi RP2040 (programmable in C/C++, Arduino-Pico, MicroPython, or Klipper) |
 | Host and programming port | Onboard USB-C directly to the RP2040, accessible through open bottom arches in `CutterTower_Right` and a relief notch in `BaseRail_Right`, with full open-air top access when the cutter module is removed |
 | Stepper drivers | 4x onboard TMC2209 in UART mode with onboard DIAG jumpers for StallGuard sensorless homing |
-| Power input | 12 V to 24 V DC screw terminal with onboard 5 V and 3.3 V regulation, routed through open bottom arches in `CutterTower_Right` and a relief notch in `BaseRail_Right`, with full open-air top access when the cutter module is removed |
+| Power input | 12 V to 24 V DC screw terminal with onboard 5 V and 3.3 V regulation, fed from a 20 V USB-C PD bare-wire trigger cable rated 20 V at 3 A or 5 A, with a 1000 uF 35 V electrolytic capacitor across the same terminal, routed through open bottom arches in `CutterTower_Right` and a relief notch in `BaseRail_Right`, with full open-air top access when the cutter module is removed |
 | Footprint | 85 x 56 mm PCB, 58 x 49 mm mounting hole pattern |
 | Bay clearance | 26.0 mm vertical headroom below `FrontCutDeck`, 6.5 mm rear clearance to `DriveRoller_Rubber` |
 
@@ -56,7 +58,9 @@ The two 224 mm 2020 extrusions sit at `Y = 18..38` and `Y = 154..174` (`Z = -14.
 
 - Plug `Motor_Cutter` (NEMA 17, 34 mm) into the `X` 4-pin JST-XH stepper header and install the `X-DIAG` jumper for StallGuard sensorless homing.
 - Plug `Motor_Feed` (NEMA 17, 40 mm) into the `Y` 4-pin JST-XH stepper header (leave `Y-DIAG` open).
-- Connect the salvaged 24 V DC supply to the board power screw terminal.
+- Clamp the bare tinned leads of the 20 V USB-C PD trigger cable into the SKR Pico `DCIN` 12 to 24 V screw terminal and power the cable from any 45 W or higher USB-C PD laptop charger. The trigger cable carries a PD negotiation chip inside the USB-C plug.
+- Clamp a 1000 uF 35 V electrolytic capacitor into the same `DCIN` screw terminal alongside the trigger cable leads to absorb stepper braking spikes so the USB-C PD charger never trips over-voltage protection.
+- Leave the SKR Pico `USB Power` jumper uninstalled so the RP2040 runs off the 20 V rail through its onboard buck converter and never back-feeds the host computer USB port.
 - Plug USB-C through the open bottom arches in `CutterTower_Right` and the relief notch in `BaseRail_Right`, or remove the cutter module for full open-air top access to flash firmware or send length and count commands over USB serial.
 
 ## Hardware bill of materials
@@ -67,8 +71,9 @@ See [BOM.md](BOM.md) for the full itemized bill of materials with exact counts f
 | --- | --- | --- | --- |
 | BIGTREETECH SKR Pico V1.0 | 1 | RP2040, USB-C, 4x onboard TMC2209 with DIAG jumpers, install `X-DIAG` | Motion controller snapped onto `ElectronicsTray` |
 | USB-C data cable | 1 | USB-C to host USB | Firmware flashing and USB serial control |
-| 24 V DC power supply | 1 | Salvaged Ender 3 Pro MeanWell LRS-350-24, 215 x 115 x 30 mm, with stock 46 mm plastic AC inlet and rocker switch shroud | Controller and stepper power, enclosed fan-side up between the two 2020 extrusions at `Z = -14..+16` with zero edits to `RollerModule` or `CutterModule` |
-| 2020 aluminum extrusion | 2 | 224 mm (cut from Ender 3 X-bar and top bar, zero tapping) | Front and rear base rails at `Y = 18..38` and `Y = 154..174` |
+| 20 V USB-C PD trigger cable | 1 | Bare-wire trigger cable rated 20 V at 3 A or 5 A, PD negotiation chip inside the USB-C plug, bare tinned leads into the SKR Pico `DCIN` 12 to 24 V terminal, powered by any 45 W or higher USB-C PD laptop charger | Controller and stepper power on the 20 V rail |
+| 1000 uF 35 V electrolytic capacitor | 1 | Clamped into the same SKR Pico `DCIN` screw terminal alongside the trigger cable leads | Absorbs stepper braking spikes so the USB-C PD charger never trips over-voltage protection |
+| 2020 aluminum extrusion | 2 | 224 mm (cut from Ender 3 X-bar and top bar, zero tapping) | Front and rear base rails at `Y = 46..66` and `Y = 136..156`, `Z = 0..20`, bolted to the four integral 45 deg T-slot corner brackets on `BaseRail_Left` and `BaseRail_Right` |
 | MGN12 linear rail + MGN12H block | 1 | 242 mm rail length, pocketed into the cutter towers and clamped with 2x M3 x 12 mm screws | Cutter linear gantry |
 | NEMA 17 stepper | 1 | 40 mm body, D-shaft (Ender 3 extruder motor) | Direct-drive pinch roller feed on `Y` |
 | NEMA 17 stepper | 1 | 34 mm body (Ender 3 X/Y/Z motor) | Cutter belt drive on `X` |
@@ -84,38 +89,31 @@ See [BOM.md](BOM.md) for the full itemized bill of materials with exact counts f
 | 18 mm snap-off utility blade | 1 | Olfa 18 mm snapped to 3 segments, 28 x 18 x 0.5 mm | Cross-cut blade clamped at 35 deg on `CutterCarriage` by `BladeClampCap` |
 | Light compression spring | 2 | 9 mm OD, ~15 mm free length (cut-down Ender 3 bed springs) | Upper pinch roller tension only |
 | Silicone or rubber grip strip | Optional | Thin strip about 155 x 8 mm | Glued under `FrontClampBar` if extra front friction on the foam is wanted |
-| M5 fasteners | 13 SHCS | 2x M5 x 8 mm, 6x M5 x 16 mm, 2x M5 x 25 mm, 1x M5 x 35 mm, plus 10x M5 T-nuts, 2x M5 nuts, 1x M5 nyloc nut, and 2x M5 washers | `ChassisCorner_*` top mounts, `PSU_TieBar_*` bottom mounts, `ElectronicsTray` through `TrayRiser`, spring tensioners, and left idler axle |
-| M4 fasteners | 38 SHCS | 4x M4 x 6 mm, 4x M4 x 12 mm, 8x M4 x 10 mm, 8x M4 x 16 mm, and 14x M4 x 20 mm, plus 24x M4 heat-set inserts, 8x M4 nuts, and 2x M4 nyloc nuts | PSU tie-bars to the power supply, base rails to corner risers, tower lap joints, decks, feed motor mount, cutter motor bracket, idler pulley bracket, and idler arm hinge pivots |
+| M5 fasteners | 9 SHCS | 2x M5 x 16 mm, 6x M5 x 10 mm, 1x M5 x 35 mm, plus 6x M5 2020 T-nuts, 2x M5 nuts, 1x M5 nyloc nut, and 2x M5 washers | Spring tensioners, four integral 45 deg T-slot corner brackets to the inboard 2020 T-slots, `ElectronicsTray` to the `Extrusion_Front` top T-slot, and `IdlerBolt_M5` in slotted `IdlerPulleyBracket` |
+| M4 fasteners | 30 SHCS | 8x M4 x 10 mm, 8x M4 x 16 mm, and 14x M4 x 20 mm, plus 20x M4 heat-set inserts, 8x M4 nuts, and 2x M4 nyloc nuts | Tower lap joints, decks, feed motor mount, cutter motor bracket, idler pulley bracket, and idler arm hinge pivots |
 | M3 fasteners | 20 SHCS | 14x M3 x 10 mm, 4x M3 x 12 mm, and 2x M3 x 20 mm, plus 4x M3 nuts and 2x M3 nyloc nuts | Motors, MGN12H saddle, rail clamps, blade cap, hold-down bridge, and clamp bar pivots |
 
 ## 3D printed parts
 
-All 25 structural parts print flat without supports. The largest dimension on any structural part is 223.6 mm. Two 95A TPU grip sleeves (`DriveRoller_Rubber` and `IdlerRoller_Rubber`) cover the pinch rollers and can also be cut from rubber tubing. [BOM.md](BOM.md) lists overall sizes and recommended materials.
+All 18 structural parts print flat without supports. The largest dimension on any structural part is 223.6 mm. Two 95A TPU grip sleeves (`DriveRoller_Rubber` and `IdlerRoller_Rubber`) cover the pinch rollers and can also be cut from rubber tubing. [BOM.md](BOM.md) lists overall sizes and recommended materials.
 
 | Part | Function |
 | --- | --- |
-| `BaseRail_Left` | Left upper chassis rail spanning between the rear and front corner risers with a 5.8 mm inner lap tongue and 4x M4 heat-set insert holes |
-| `BaseRail_Right` | Right upper chassis rail mirrored from left with open USB-C and 24 V port relief notches above the PSU bay |
-| `ChassisCorner_RL` | Rear-left flat-printed extrusion riser block gripping `Extrusion_Rear` with a top M5 T-slot bolt and vertical M4 insert for `BaseRail_Left` |
-| `ChassisCorner_RR` | Rear-right flat-printed extrusion riser block mirrored from rear-left for `BaseRail_Right` |
-| `ChassisCorner_FL` | Front-left flat-printed extrusion riser block gripping `Extrusion_Front` with a top M5 T-slot bolt and vertical M4 insert for `BaseRail_Left` |
-| `ChassisCorner_FR` | Front-right flat-printed extrusion riser block mirrored from front-left for `BaseRail_Right` |
-| `PSU_TieBar_Left` | Left counterbored bottom tie-bar bolting to both 2020 bottom T-slots (M5 x 8 mm) and the MeanWell LRS-350-24 bottom holes (M4 x 6 mm) |
-| `PSU_TieBar_Right` | Right counterbored bottom tie-bar mirrored from left at X = +75 mm |
-| `TrayRiser` | Flat spacer block elevating `ElectronicsTray` 4.1 mm above the PSU top while bolting down into `Extrusion_Front` |
-| `ElectronicsTray` | SKR Pico tray with four locating pegs, three perimeter snap-fit clips, and a front mounting tab with two M5 holes over `TrayRiser` |
+| `BaseRail_Left` | Left chassis base rail with a 116 mm footprint, integral 45 deg T-slot corner brackets and 3 mm stops with no end-tapping, and a 5.8 mm inner lap registration tongue with 4x M4 heat-set insert holes |
+| `BaseRail_Right` | Right chassis base rail mirrored from left with a 5.8 mm inner lap registration tongue, 4x M4 heat-set insert holes, and open USB-C and 20 V power relief notches |
+| `ElectronicsTray` | SKR Pico tray with four locating pegs, three perimeter snap-fit clips, and two M5 mounting holes directly onto the front 2020 top T-slot |
 | `FeedTower_Left` | Left roller module cheek with a 4.0 mm outer lap foot, single 45 deg cantilevered rear funnel horn, 608ZZ bearing pocket, feed motor mount holes, inward top spring shelf, bottom stop ledge, and M4 idler pivot bore |
-| `FeedTower_Right` | Right roller module cheek mirrored from left without feed motor mount holes |
+| `FeedTower_Right` | Right roller module cheek mirrored from left without feed motor mount holes, trimmed at Y = 93.5 mm so the right cutter tower keeps a 5 mm rear wall behind the USB-C arch |
 | `CutterTower_Left` | Left cutter module gantry cheek with a 4.0 mm outer lap foot, StallGuard hard-stop boss, MGN12 pocket and M3 clamp hole, idler bracket mount holes, and M3 clamp-bar pivot bore |
-| `CutterTower_Right` | Right cutter module gantry cheek mirrored from left with cutter motor mount holes and open bottom arches for unobstructed USB-C and 24 V power cable access |
-| `FeedMotorMount` | Open-sided U-bracket holding `Motor_Feed` in line with the 5 mm to 8 mm shaft coupler |
+| `CutterTower_Right` | Right cutter module gantry cheek mirrored from left with cutter motor mount holes and open bottom arches for unobstructed USB-C and 20 V USB-C PD power cable access |
 | `RearFeedDeck` | Rear flared guide (156 mm channel) and feed deck mounted across the cantilevered 45 deg tower horns |
 | `FrontCutDeck` | Front cut bed with a 1.6 mm through-slot for the slanted utility razor and no anvil mat |
 | `HoldDownBridge` | Anti-lift hold-down bridge (2.5 mm foam exit throat) |
+| `FrontClampBar` | Hinged 223 mm front clamp beam with a left cam-follower tab lifted by the `CutterCarriage` cam wedge |
+| `FeedMotorMount` | Open-sided U-bracket holding `Motor_Feed` in line with the 5 mm to 8 mm shaft coupler |
 | `IdlerArm_Left` | Left hinged trailing rocker arm with M4 pivot bore, 608ZZ bearing bore, top spring seat, and front thumb-lift tab |
 | `IdlerArm_Right` | Right hinged trailing rocker arm with M4 pivot bore, 608ZZ bearing bore, top spring seat, and front thumb-lift tab |
 | `CutterCarriage` | Rigid MGN12H saddle with a 35 deg blade spine, belt clamp, StallGuard bumper, and integral cam-lift wedge |
 | `BladeClampCap` | Two-screw clamp plate locking the 18 mm blade at 35 deg on `CutterCarriage` |
-| `FrontClampBar` | Hinged 223 mm front clamp beam with a left cam-follower tab lifted by the `CutterCarriage` cam wedge |
 | `CutterMotorBracket` | Right vertical cutter NEMA 17 mount with a `CutterTower_Right` mounting flange |
 | `IdlerPulleyBracket` | Left cutter belt idler mount with a 5 mm horizontal X-axis tensioning slot for the M5 idler axle |
