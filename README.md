@@ -90,30 +90,30 @@ See [BOM.md](BOM.md) for the full itemized bill of materials with exact counts f
 | Light compression spring | 2 | 9 mm OD, ~15 mm free length (cut-down Ender 3 bed springs) | Upper pinch roller tension only |
 | Silicone or rubber grip strip | Optional | Thin strip about 155 x 8 mm | Glued under `FrontClampBar` if extra front friction on the foam is wanted |
 | M5 fasteners | 9 SHCS | 2x M5 x 16 mm, 6x M5 x 10 mm, 1x M5 x 35 mm, plus 6x M5 2020 T-nuts, 2x M5 nuts, 1x M5 nyloc nut, and 2x M5 washers | Spring tensioners, four integral 45 deg T-slot corner brackets to the inboard 2020 T-slots, `ElectronicsTray` to the `Extrusion_Front` top T-slot, and `IdlerBolt_M5` in slotted `IdlerPulleyBracket` |
-| M4 fasteners | 30 SHCS | 8x M4 x 10 mm, 8x M4 x 16 mm, and 14x M4 x 20 mm, plus 20x M4 heat-set inserts, 8x M4 nuts, and 2x M4 nyloc nuts | Tower lap joints, decks, feed motor mount, cutter motor bracket, idler pulley bracket, and idler arm hinge pivots |
+| M4 fasteners | 30 SHCS | 8x M4 x 10 mm, 8x M4 x 16 mm, and 14x M4 x 20 mm, plus 20x M4 x 5 mm (6 mm OD) brass heat-set inserts matching the 5.6 mm modeled bores with 2.2 mm minimum walls across all 20 bosses, 8x M4 nuts, and 2x M4 nyloc nuts | Tower lap joints, decks, feed motor mount, cutter motor bracket, idler pulley bracket, and idler arm hinge pivots |
 | M3 fasteners | 20 SHCS | 14x M3 x 10 mm, 4x M3 x 12 mm, and 2x M3 x 20 mm, plus 4x M3 nuts and 2x M3 nyloc nuts | Motors, MGN12H saddle, rail clamps, blade cap, hold-down bridge, and clamp bar pivots |
 
 ## 3D printed parts
 
-All 18 structural parts print flat without supports. The largest dimension on any structural part is 223.6 mm. Two 95A TPU grip sleeves (`DriveRoller_Rubber` and `IdlerRoller_Rubber`) cover the pinch rollers and can also be cut from rubber tubing. [BOM.md](BOM.md) lists overall sizes and recommended materials.
+All 18 structural parts print flat without supports. The largest dimension on any structural part is 223.6 mm. Two 95A TPU grip sleeves (`DriveRoller_Rubber` and `IdlerRoller_Rubber`) cover the pinch rollers and can also be cut from rubber tubing. An optional 155 x 8 x 0.8 mm grip pad for the underside of `FrontClampBar` prints in the same 95A TPU if extra friction is needed. [BOM.md](BOM.md) lists overall sizes and recommended materials.
 
 | Part | Function |
 | --- | --- |
-| `BaseRail_Left` | Left chassis base rail with a 116 mm footprint, integral 45 deg T-slot corner brackets and 3 mm stops with no end-tapping, and a 5.8 mm inner lap registration tongue with 4x M4 heat-set insert holes |
-| `BaseRail_Right` | Right chassis base rail mirrored from left with a 5.8 mm inner lap registration tongue, 4x M4 heat-set insert holes, and open USB-C and 20 V power relief notches |
+| `BaseRail_Left` | Left chassis base rail with a 116 mm footprint, integral 45 deg T-slot corner brackets and 3 mm stops with no end-tapping, and a 5.8 mm inner lap registration tongue with 4x M4 heat-set insert holes modeled at 5.6 mm diameter for CNC Kitchen optimal M4 inserts with 2.2 mm minimum walls around every hole |
+| `BaseRail_Right` | Right chassis base rail mirrored from left with a 5.8 mm inner lap registration tongue, 4x M4 heat-set insert holes modeled at 5.6 mm diameter for CNC Kitchen optimal M4 inserts with 2.2 mm minimum walls around every hole, and open USB-C and 20 V power relief notches |
 | `ElectronicsTray` | SKR Pico tray with four locating pegs, three perimeter snap-fit clips, and two M5 mounting holes directly onto the front 2020 top T-slot |
 | `FeedTower_Left` | Left roller module cheek with a 4.0 mm outer lap foot, single 45 deg cantilevered rear funnel horn, 608ZZ bearing pocket, feed motor mount holes, inward top spring shelf, bottom stop ledge, and M4 idler pivot bore |
 | `FeedTower_Right` | Right roller module cheek mirrored from left without feed motor mount holes, trimmed at Y = 93.5 mm so the right cutter tower keeps a 5 mm rear wall behind the USB-C arch |
 | `CutterTower_Left` | Left cutter module gantry cheek with a 4.0 mm outer lap foot, StallGuard hard-stop boss, MGN12 pocket and M3 clamp hole, idler bracket mount holes, and M3 clamp-bar pivot bore |
 | `CutterTower_Right` | Right cutter module gantry cheek mirrored from left with cutter motor mount holes and open bottom arches for unobstructed USB-C and 20 V USB-C PD power cable access |
-| `RearFeedDeck` | Rear flared guide (156 mm channel) and feed deck mounted across the cantilevered 45 deg tower horns |
-| `FrontCutDeck` | Front cut bed with a 1.6 mm through-slot for the slanted utility razor and no anvil mat |
+| `RearFeedDeck` | Rear feed deck, 223.6 x 53 x 21 mm, with a flared 156 mm guide channel mounted across the cantilevered 45 deg tower horns, a 10 mm thick base carrying four 5.6 mm x 7.0 mm blind M4 heat-set insert bores, 2.2 mm top and bottom walls, and CNC Kitchen optimal M4 insert sizing |
+| `FrontCutDeck` | Front cutting bed, 223.6 x 67 x 10 mm, with a 1.6 mm through-slot for the slanted utility razor, no anvil mat, a 10 mm thick bed carrying four 5.6 mm x 7.0 mm blind M4 heat-set insert bores, 2.2 mm top and bottom walls, and CNC Kitchen optimal M4 insert sizing |
 | `HoldDownBridge` | Anti-lift hold-down bridge (2.5 mm foam exit throat) |
 | `FrontClampBar` | Hinged 223 mm front clamp beam with a left cam-follower tab lifted by the `CutterCarriage` cam wedge |
-| `FeedMotorMount` | Open-sided U-bracket holding `Motor_Feed` in line with the 5 mm to 8 mm shaft coupler |
+| `FeedMotorMount` | Open-sided U-bracket holding `Motor_Feed` in line with the 5 mm to 8 mm shaft coupler, sized 36.6 x 52 x 44 mm, with 10 mm wide U-arms and four stepped M4 heat-set insert bores using 5.6 mm x 7.0 mm insert pockets plus 4.4 mm x 11.0 mm screw-tail reliefs and 2.2 mm side walls |
 | `IdlerArm_Left` | Left hinged trailing rocker arm with M4 pivot bore, 608ZZ bearing bore, top spring seat, and front thumb-lift tab |
 | `IdlerArm_Right` | Right hinged trailing rocker arm with M4 pivot bore, 608ZZ bearing bore, top spring seat, and front thumb-lift tab |
 | `CutterCarriage` | Rigid MGN12H saddle with a 35 deg blade spine, belt clamp, StallGuard bumper, and integral cam-lift wedge |
 | `BladeClampCap` | Two-screw clamp plate locking the 18 mm blade at 35 deg on `CutterCarriage` |
-| `CutterMotorBracket` | Right vertical cutter NEMA 17 mount with a `CutterTower_Right` mounting flange |
-| `IdlerPulleyBracket` | Left cutter belt idler mount with a 5 mm horizontal X-axis tensioning slot for the M5 idler axle |
+| `CutterMotorBracket` | Right vertical cutter NEMA 17 mount with a 9 mm clearance access hole in the vertical flange for the front `FrontCutDeck` M4 bolt head and a `CutterTower_Right` mounting flange |
+| `IdlerPulleyBracket` | Left cutter belt idler mount with a 9 mm clearance access hole in the vertical flange for the front `FrontCutDeck` M4 bolt head and a 5 mm horizontal X-axis tensioning slot for the M5 idler axle |

@@ -58,23 +58,8 @@
             "fixed": false
           },
           {
-            "id": "l6.end",
-            "pos": [4.0, 67.0],
-            "fixed": false
-          },
-          {
             "id": "c1.center",
             "pos": [72.0, 56.0],
-            "fixed": false
-          },
-          {
-            "id": "c2.center",
-            "pos": [14.0, 69.5],
-            "fixed": false
-          },
-          {
-            "id": "c3.center",
-            "pos": [40.0, 69.5],
             "fixed": false
           },
           {
@@ -100,6 +85,21 @@
           {
             "id": "c8.center",
             "pos": [50.0, 85.6],
+            "fixed": false
+          },
+          {
+            "id": "l8.end",
+            "pos": [4.0, 62.0],
+            "fixed": false
+          },
+          {
+            "id": "c9.center",
+            "pos": [14.0, 67.0],
+            "fixed": false
+          },
+          {
+            "id": "c10.center",
+            "pos": [40.0, 67.0],
             "fixed": false
           }
         ],
@@ -140,70 +140,70 @@
             "construction": false
           },
           {
-            "id": "l6",
-            "type": "line",
-            "a": 6,
-            "b": 7,
-            "construction": false
-          },
-          {
-            "id": "l7",
-            "type": "line",
-            "a": 7,
-            "b": 1,
-            "construction": false
-          },
-          {
             "id": "c1",
             "type": "circle",
-            "c": 8,
+            "c": 7,
             "r": 6.0,
-            "construction": false
-          },
-          {
-            "id": "c2",
-            "type": "circle",
-            "c": 9,
-            "r": 2.15,
-            "construction": false
-          },
-          {
-            "id": "c3",
-            "type": "circle",
-            "c": 10,
-            "r": 2.15,
             "construction": false
           },
           {
             "id": "c4",
             "type": "circle",
-            "c": 11,
+            "c": 8,
             "r": 2.15,
             "construction": false
           },
           {
             "id": "c5",
             "type": "circle",
-            "c": 12,
+            "c": 9,
             "r": 2.15,
             "construction": false
           },
           {
             "id": "c6",
             "type": "circle",
-            "c": 13,
+            "c": 10,
             "r": 2.15,
             "construction": false
           },
           {
             "id": "c7",
             "type": "circle",
-            "c": 14,
+            "c": 11,
             "r": 2.15,
             "construction": false
           },
           {
             "id": "c8",
+            "type": "circle",
+            "c": 12,
+            "r": 2.15,
+            "construction": false
+          },
+          {
+            "id": "l8",
+            "type": "line",
+            "a": 6,
+            "b": 13,
+            "construction": false
+          },
+          {
+            "id": "l9",
+            "type": "line",
+            "a": 13,
+            "b": 1,
+            "construction": false
+          },
+          {
+            "id": "c9",
+            "type": "circle",
+            "c": 14,
+            "r": 2.15,
+            "construction": false
+          },
+          {
+            "id": "c10",
             "type": "circle",
             "c": 15,
             "r": 2.15,
@@ -212,8 +212,8 @@
         ],
         "constraints": [],
         "counters": {
-          "c": 8,
-          "l": 7
+          "c": 10,
+          "l": 9
         }
       }
     },
@@ -1034,98 +1034,98 @@
             "fixed": true
           },
           {
-            "id": "l1.start",
-            "pos": [-158.8, 48.0],
+            "id": "l9.start",
+            "pos": [-158.8, 46.0],
             "fixed": false
           },
           {
-            "id": "l1.end",
-            "pos": [-122.2, 48.0],
+            "id": "l9.end",
+            "pos": [-122.2, 46.0],
             "fixed": false
           },
           {
-            "id": "l2.end",
-            "pos": [-122.2, 54.0],
+            "id": "l10.end",
+            "pos": [-122.2, 56.0],
             "fixed": false
           },
           {
-            "id": "l3.end",
-            "pos": [-152.8, 54.0],
+            "id": "l11.end",
+            "pos": [-152.8, 56.0],
             "fixed": false
           },
           {
-            "id": "l4.end",
-            "pos": [-152.8, 90.0],
+            "id": "l12.end",
+            "pos": [-152.8, 88.0],
             "fixed": false
           },
           {
-            "id": "l5.end",
-            "pos": [-122.2, 90.0],
+            "id": "l13.end",
+            "pos": [-122.2, 88.0],
             "fixed": false
           },
           {
-            "id": "l6.end",
-            "pos": [-122.2, 96.0],
+            "id": "l14.end",
+            "pos": [-122.2, 98.0],
             "fixed": false
           },
           {
-            "id": "l7.end",
-            "pos": [-158.8, 96.0],
+            "id": "l15.end",
+            "pos": [-158.8, 98.0],
             "fixed": false
           }
         ],
         "curves": [
           {
-            "id": "l1",
+            "id": "l9",
             "type": "line",
             "a": 1,
             "b": 2,
             "construction": false
           },
           {
-            "id": "l2",
+            "id": "l10",
             "type": "line",
             "a": 2,
             "b": 3,
             "construction": false
           },
           {
-            "id": "l3",
+            "id": "l11",
             "type": "line",
             "a": 3,
             "b": 4,
             "construction": false
           },
           {
-            "id": "l4",
+            "id": "l12",
             "type": "line",
             "a": 4,
             "b": 5,
             "construction": false
           },
           {
-            "id": "l5",
+            "id": "l13",
             "type": "line",
             "a": 5,
             "b": 6,
             "construction": false
           },
           {
-            "id": "l6",
+            "id": "l14",
             "type": "line",
             "a": 6,
             "b": 7,
             "construction": false
           },
           {
-            "id": "l7",
+            "id": "l15",
             "type": "line",
             "a": 7,
             "b": 8,
             "construction": false
           },
           {
-            "id": "l8",
+            "id": "l16",
             "type": "line",
             "a": 8,
             "b": 1,
@@ -1134,7 +1134,7 @@
         ],
         "constraints": [],
         "counters": {
-          "l": 8
+          "l": 16
         }
       }
     },
@@ -1302,59 +1302,59 @@
             "fixed": true
           },
           {
-            "id": "c1.center",
+            "id": "c5.center",
             "pos": [51.0, 44.0],
             "fixed": false
           },
           {
-            "id": "c2.center",
+            "id": "c6.center",
             "pos": [51.0, 66.0],
             "fixed": false
           },
           {
-            "id": "c3.center",
+            "id": "c7.center",
             "pos": [93.0, 44.0],
             "fixed": false
           },
           {
-            "id": "c4.center",
+            "id": "c8.center",
             "pos": [93.0, 66.0],
             "fixed": false
           }
         ],
         "curves": [
           {
-            "id": "c1",
+            "id": "c5",
             "type": "circle",
             "c": 1,
-            "r": 2.0,
+            "r": 2.2,
             "construction": false
           },
           {
-            "id": "c2",
+            "id": "c6",
             "type": "circle",
             "c": 2,
-            "r": 2.0,
+            "r": 2.2,
             "construction": false
           },
           {
-            "id": "c3",
+            "id": "c7",
             "type": "circle",
             "c": 3,
-            "r": 2.0,
+            "r": 2.2,
             "construction": false
           },
           {
-            "id": "c4",
+            "id": "c8",
             "type": "circle",
             "c": 4,
-            "r": 2.0,
+            "r": 2.2,
             "construction": false
           }
         ],
         "constraints": [],
         "counters": {
-          "c": 4
+          "c": 8
         }
       }
     },
@@ -2609,28 +2609,28 @@
             "fixed": false
           },
           {
-            "id": "l6.end",
-            "pos": [4.0, 67.0],
-            "fixed": false
-          },
-          {
             "id": "c1.center",
             "pos": [72.0, 56.0],
             "fixed": false
           },
           {
-            "id": "c2.center",
-            "pos": [14.0, 69.5],
-            "fixed": false
-          },
-          {
-            "id": "c3.center",
-            "pos": [40.0, 69.5],
-            "fixed": false
-          },
-          {
             "id": "c4.center",
             "pos": [50.0, 85.6],
+            "fixed": false
+          },
+          {
+            "id": "l8.end",
+            "pos": [4.0, 62.0],
+            "fixed": false
+          },
+          {
+            "id": "c5.center",
+            "pos": [14.0, 67.0],
+            "fixed": false
+          },
+          {
+            "id": "c6.center",
+            "pos": [40.0, 67.0],
             "fixed": false
           }
         ],
@@ -2671,42 +2671,42 @@
             "construction": false
           },
           {
-            "id": "l6",
-            "type": "line",
-            "a": 6,
-            "b": 7,
-            "construction": false
-          },
-          {
-            "id": "l7",
-            "type": "line",
-            "a": 7,
-            "b": 1,
-            "construction": false
-          },
-          {
             "id": "c1",
             "type": "circle",
-            "c": 8,
+            "c": 7,
             "r": 6.0,
             "construction": false
           },
           {
-            "id": "c2",
+            "id": "c4",
             "type": "circle",
-            "c": 9,
+            "c": 8,
             "r": 2.15,
             "construction": false
           },
           {
-            "id": "c3",
+            "id": "l8",
+            "type": "line",
+            "a": 6,
+            "b": 9,
+            "construction": false
+          },
+          {
+            "id": "l9",
+            "type": "line",
+            "a": 9,
+            "b": 1,
+            "construction": false
+          },
+          {
+            "id": "c5",
             "type": "circle",
             "c": 10,
             "r": 2.15,
             "construction": false
           },
           {
-            "id": "c4",
+            "id": "c6",
             "type": "circle",
             "c": 11,
             "r": 2.15,
@@ -2715,8 +2715,8 @@
         ],
         "constraints": [],
         "counters": {
-          "c": 4,
-          "l": 7
+          "c": 6,
+          "l": 9
         }
       }
     },
@@ -3043,9 +3043,289 @@
       "width": "5.1",
       "height": "3.6",
       "operation": "join"
+    },
+    {
+      "id": 81,
+      "name": "Sk_FeedMotorMount_InsertM4",
+      "suppressed": false,
+      "param_names": [
+        "d79"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-122"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [51.0, 44.0],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [51.0, 66.0],
+            "fixed": false
+          },
+          {
+            "id": "c3.center",
+            "pos": [93.0, 44.0],
+            "fixed": false
+          },
+          {
+            "id": "c4.center",
+            "pos": [93.0, 66.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 2.8,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 2,
+            "r": 2.8,
+            "construction": false
+          },
+          {
+            "id": "c3",
+            "type": "circle",
+            "c": 3,
+            "r": 2.8,
+            "construction": false
+          },
+          {
+            "id": "c4",
+            "type": "circle",
+            "c": 4,
+            "r": 2.8,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 4
+        }
+      }
+    },
+    {
+      "id": 82,
+      "name": "FeedMotorMount_InsertM4",
+      "suppressed": false,
+      "param_names": [
+        "d80"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 81,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "7.2",
+        "convention": "total_distance",
+        "direction": "negative"
+      },
+      "operation": "cut",
+      "targets": [
+        "FeedMotorMount"
+      ]
+    },
+    {
+      "id": 83,
+      "name": "RearFeedDeck_LowerThick",
+      "suppressed": false,
+      "param_names": [
+        "d81",
+        "d82",
+        "d83"
+      ],
+      "participants": [
+        "RearFeedDeck"
+      ],
+      "type": "box",
+      "corner": [-111.8, 0.0, 62.0],
+      "length": "223.6",
+      "width": "53",
+      "height": "5.5",
+      "operation": "join"
+    },
+    {
+      "id": 84,
+      "name": "Sk_RearFeedDeck_InsertL",
+      "suppressed": false,
+      "param_names": [
+        "d84"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-112"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [14.0, 67.0],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [40.0, 67.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 2.8,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 2,
+            "r": 2.8,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2
+        }
+      }
+    },
+    {
+      "id": 85,
+      "name": "RearFeedDeck_InsertL",
+      "suppressed": false,
+      "param_names": [
+        "d85"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 84,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "7.2",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "cut",
+      "targets": [
+        "RearFeedDeck"
+      ]
+    },
+    {
+      "id": 86,
+      "name": "Sk_RearFeedDeck_InsertR",
+      "suppressed": false,
+      "param_names": [
+        "d86"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "112"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [14.0, 67.0],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [40.0, 67.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 2.8,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 2,
+            "r": 2.8,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2
+        }
+      }
+    },
+    {
+      "id": 87,
+      "name": "RearFeedDeck_InsertR",
+      "suppressed": false,
+      "param_names": [
+        "d87"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 86,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "7.2",
+        "convention": "total_distance",
+        "direction": "negative"
+      },
+      "operation": "cut",
+      "targets": [
+        "RearFeedDeck"
+      ]
     }
   ],
-  "next_id": 74,
+  "next_id": 88,
   "deleted_feature_names": {
     "11": "Sk_FeedTower_Right",
     "12": "FeedTower_Right_Main",
@@ -3063,21 +3343,21 @@
     "FeedMotorMount": {
       "body": "FeedMotorMount",
       "origin_feature": 32,
-      "name": "F32:cap:low:cb08b3de06c6e86a8cf1f9ae705c52c99d60702b4cf0795e3ed4a3f4e12a5483",
+      "name": "F32:cap:low:87894833165522fcf0cd39a5f01ed6952a6b9b2faa706393b450c34f60f9b8d5",
       "point": [0.0, 0.0, 34.0],
       "certificate": {
         "kind": "extrude_cap",
         "sketch": 31,
         "high": false,
         "outer": [
-          "l1",
-          "l2",
-          "l3",
-          "l4",
-          "l5",
-          "l6",
-          "l7",
-          "l8"
+          "l10",
+          "l11",
+          "l12",
+          "l13",
+          "l14",
+          "l15",
+          "l16",
+          "l9"
         ],
         "holes": []
       }
@@ -3162,9 +3442,9 @@
     },
     "RearFeedDeck": {
       "body": "RearFeedDeck",
-      "origin_feature": 21,
-      "name": "F21:-z",
-      "point": [0.0, 0.0, 67.0],
+      "origin_feature": 83,
+      "name": "F83:-z",
+      "point": [0.0, 0.0, 62.0],
       "certificate": {
         "kind": "box",
         "axis": 2,

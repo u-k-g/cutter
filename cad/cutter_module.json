@@ -53,16 +53,6 @@
             "fixed": false
           },
           {
-            "id": "c1.center",
-            "pos": [104.0, 69.5],
-            "fixed": false
-          },
-          {
-            "id": "c2.center",
-            "pos": [146.0, 69.5],
-            "fixed": false
-          },
-          {
             "id": "c3.center",
             "pos": [128.0, 60.0],
             "fixed": false
@@ -85,6 +75,16 @@
           {
             "id": "c7.center",
             "pos": [138.0, 76.5],
+            "fixed": false
+          },
+          {
+            "id": "c8.center",
+            "pos": [104.0, 67.0],
+            "fixed": false
+          },
+          {
+            "id": "c9.center",
+            "pos": [138.0, 67.0],
             "fixed": false
           }
         ],
@@ -125,58 +125,58 @@
             "construction": false
           },
           {
-            "id": "c1",
+            "id": "c3",
             "type": "circle",
             "c": 6,
             "r": 2.15,
             "construction": false
           },
           {
-            "id": "c2",
+            "id": "c4",
             "type": "circle",
             "c": 7,
             "r": 2.15,
             "construction": false
           },
           {
-            "id": "c3",
+            "id": "c5",
             "type": "circle",
             "c": 8,
             "r": 2.15,
             "construction": false
           },
           {
-            "id": "c4",
+            "id": "c6",
             "type": "circle",
             "c": 9,
             "r": 2.15,
             "construction": false
           },
           {
-            "id": "c5",
+            "id": "c7",
             "type": "circle",
             "c": 10,
-            "r": 2.15,
+            "r": 1.65,
             "construction": false
           },
           {
-            "id": "c6",
+            "id": "c8",
             "type": "circle",
             "c": 11,
             "r": 2.15,
             "construction": false
           },
           {
-            "id": "c7",
+            "id": "c9",
             "type": "circle",
             "c": 12,
-            "r": 1.65,
+            "r": 2.15,
             "construction": false
           }
         ],
         "constraints": [],
         "counters": {
-          "c": 7,
+          "c": 9,
           "l": 5
         }
       }
@@ -255,8 +255,8 @@
             "fixed": false
           },
           {
-            "id": "c2.center",
-            "pos": [153.5, 27.5],
+            "id": "c3.center",
+            "pos": [153.0, 27.5],
             "fixed": false
           }
         ],
@@ -297,7 +297,7 @@
             "construction": false
           },
           {
-            "id": "c2",
+            "id": "c3",
             "type": "circle",
             "c": 6,
             "r": 2.15,
@@ -306,7 +306,7 @@
         ],
         "constraints": [],
         "counters": {
-          "c": 2,
+          "c": 3,
           "l": 4
         }
       }
@@ -521,6 +521,11 @@
             "id": "c4.center",
             "pos": [148.0, 82.0],
             "fixed": false
+          },
+          {
+            "id": "c5.center",
+            "pos": [138.0, 67.0],
+            "fixed": false
           }
         ],
         "curves": [
@@ -579,11 +584,18 @@
             "c": 8,
             "r": 2.1,
             "construction": false
+          },
+          {
+            "id": "c5",
+            "type": "circle",
+            "c": 9,
+            "r": 4.5,
+            "construction": false
           }
         ],
         "constraints": [],
         "counters": {
-          "c": 4,
+          "c": 5,
           "l": 4
         }
       }
@@ -2375,6 +2387,11 @@
             "id": "c4.center",
             "pos": [148.0, 82.0],
             "fixed": false
+          },
+          {
+            "id": "c5.center",
+            "pos": [138.0, 67.0],
+            "fixed": false
           }
         ],
         "curves": [
@@ -2433,11 +2450,18 @@
             "c": 8,
             "r": 2.1,
             "construction": false
+          },
+          {
+            "id": "c5",
+            "type": "circle",
+            "c": 9,
+            "r": 4.5,
+            "construction": false
           }
         ],
         "constraints": [],
         "counters": {
-          "c": 4,
+          "c": 5,
           "l": 4
         }
       }
@@ -3691,16 +3715,6 @@
             "fixed": false
           },
           {
-            "id": "c1.center",
-            "pos": [104.0, 69.5],
-            "fixed": false
-          },
-          {
-            "id": "c2.center",
-            "pos": [146.0, 69.5],
-            "fixed": false
-          },
-          {
             "id": "c3.center",
             "pos": [128.0, 60.0],
             "fixed": false
@@ -3723,6 +3737,16 @@
           {
             "id": "c7.center",
             "pos": [138.0, 76.5],
+            "fixed": false
+          },
+          {
+            "id": "c8.center",
+            "pos": [104.0, 67.0],
+            "fixed": false
+          },
+          {
+            "id": "c9.center",
+            "pos": [138.0, 67.0],
             "fixed": false
           }
         ],
@@ -3763,58 +3787,58 @@
             "construction": false
           },
           {
-            "id": "c1",
+            "id": "c3",
             "type": "circle",
             "c": 6,
             "r": 2.15,
             "construction": false
           },
           {
-            "id": "c2",
+            "id": "c4",
             "type": "circle",
             "c": 7,
             "r": 2.15,
             "construction": false
           },
           {
-            "id": "c3",
+            "id": "c5",
             "type": "circle",
             "c": 8,
             "r": 2.15,
             "construction": false
           },
           {
-            "id": "c4",
+            "id": "c6",
             "type": "circle",
             "c": 9,
             "r": 2.15,
             "construction": false
           },
           {
-            "id": "c5",
+            "id": "c7",
             "type": "circle",
             "c": 10,
-            "r": 2.15,
+            "r": 1.65,
             "construction": false
           },
           {
-            "id": "c6",
+            "id": "c8",
             "type": "circle",
             "c": 11,
             "r": 2.15,
             "construction": false
           },
           {
-            "id": "c7",
+            "id": "c9",
             "type": "circle",
             "c": 12,
-            "r": 1.65,
+            "r": 2.15,
             "construction": false
           }
         ],
         "constraints": [],
         "counters": {
-          "c": 7,
+          "c": 9,
           "l": 5
         }
       }
@@ -3893,8 +3917,8 @@
             "fixed": false
           },
           {
-            "id": "c2.center",
-            "pos": [153.5, 27.5],
+            "id": "c3.center",
+            "pos": [153.0, 27.5],
             "fixed": false
           }
         ],
@@ -3935,7 +3959,7 @@
             "construction": false
           },
           {
-            "id": "c2",
+            "id": "c3",
             "type": "circle",
             "c": 6,
             "r": 2.15,
@@ -3944,7 +3968,7 @@
         ],
         "constraints": [],
         "counters": {
-          "c": 2,
+          "c": 3,
           "l": 4
         }
       }
@@ -4136,9 +4160,206 @@
       "width": "14",
       "height": "21",
       "operation": "cut"
+    },
+    {
+      "id": 95,
+      "name": "FrontCutDeck_LowerThick",
+      "suppressed": false,
+      "param_names": [
+        "d121",
+        "d122",
+        "d123"
+      ],
+      "participants": [
+        "FrontCutDeck"
+      ],
+      "type": "box",
+      "corner": [-111.8, 91.0, 62.0],
+      "length": "223.6",
+      "width": "67",
+      "height": "5.5",
+      "operation": "join"
+    },
+    {
+      "id": 96,
+      "name": "FrontCutDeck_RazorSlotLower",
+      "suppressed": false,
+      "param_names": [
+        "d124",
+        "d125",
+        "d126"
+      ],
+      "participants": [
+        "FrontCutDeck"
+      ],
+      "name_kept_by": [],
+      "type": "box",
+      "corner": [-98.0, 119.2, 61.0],
+      "length": "196",
+      "width": "1.6",
+      "height": "7",
+      "operation": "cut"
+    },
+    {
+      "id": 97,
+      "name": "Sk_FrontCutDeck_InsertL",
+      "suppressed": false,
+      "param_names": [
+        "d127"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-112"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [104.0, 67.0],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [138.0, 67.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 2.8,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 2,
+            "r": 2.8,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2
+        }
+      }
+    },
+    {
+      "id": 98,
+      "name": "FrontCutDeck_InsertL",
+      "suppressed": false,
+      "param_names": [
+        "d128"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 97,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "7.2",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "cut",
+      "targets": [
+        "FrontCutDeck"
+      ]
+    },
+    {
+      "id": 99,
+      "name": "Sk_FrontCutDeck_InsertR",
+      "suppressed": false,
+      "param_names": [
+        "d129"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "112"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [104.0, 67.0],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [138.0, 67.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 2.8,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 2,
+            "r": 2.8,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2
+        }
+      }
+    },
+    {
+      "id": 100,
+      "name": "FrontCutDeck_InsertR",
+      "suppressed": false,
+      "param_names": [
+        "d130"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 99,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "7.2",
+        "convention": "total_distance",
+        "direction": "negative"
+      },
+      "operation": "cut",
+      "targets": [
+        "FrontCutDeck"
+      ]
     }
   ],
-  "next_id": 89,
+  "next_id": 101,
   "deleted_feature_names": {
     "10": "CutterTower_Right_Main_Sk",
     "11": "CutterTower_Right_MainPlate",
@@ -4213,8 +4434,8 @@
     "CutterMotorBracket": {
       "body": "CutterMotorBracket",
       "origin_feature": 57,
-      "name": "F57:start",
-      "point": [122.2, 167.7897551222653, 43.210244877734716],
+      "name": "F57:side:l3",
+      "point": [183.6493105270127, 117.4506894729873, 90.0],
       "certificate": {
         "kind": "lineage"
       }
@@ -4250,9 +4471,9 @@
     },
     "FrontCutDeck": {
       "body": "FrontCutDeck",
-      "origin_feature": 25,
-      "name": "F25:-z",
-      "point": [0.0, 0.0, 67.0],
+      "origin_feature": 95,
+      "name": "F95:-z",
+      "point": [0.0, 0.0, 62.0],
       "certificate": {
         "kind": "box",
         "axis": 2,
@@ -4284,32 +4505,10 @@
     "IdlerPulleyBracket": {
       "body": "IdlerPulleyBracket",
       "origin_feature": 22,
-      "name": "F22:cap:low:1dc1d5caf4c7c5deb00f38b889afd865a663438152044a43e9f6c48b1e35553d",
-      "point": [-128.2, 0.0, 0.0],
+      "name": "F22:side:l3",
+      "point": [-128.2, 158.0, 90.0],
       "certificate": {
-        "kind": "extrude_cap",
-        "sketch": 21,
-        "high": false,
-        "outer": [
-          "l1",
-          "l2",
-          "l3",
-          "l4"
-        ],
-        "holes": [
-          [
-            "c1"
-          ],
-          [
-            "c2"
-          ],
-          [
-            "c3"
-          ],
-          [
-            "c4"
-          ]
-        ]
+        "kind": "lineage"
       }
     }
   },
