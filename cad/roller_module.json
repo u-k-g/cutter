@@ -820,16 +820,16 @@
             "construction": false
           },
           {
-            "id": "c2",
+            "id": "c3",
             "type": "circle",
             "c": 1,
-            "r": 4.05,
+            "r": 3.925,
             "construction": false
           }
         ],
         "constraints": [],
         "counters": {
-          "c": 2
+          "c": 3
         }
       }
     },
@@ -2365,16 +2365,16 @@
             "construction": false
           },
           {
-            "id": "c2",
+            "id": "c3",
             "type": "circle",
             "c": 1,
-            "r": 4.05,
+            "r": 3.925,
             "construction": false
           }
         ],
         "constraints": [],
         "counters": {
-          "c": 2
+          "c": 3
         }
       }
     },

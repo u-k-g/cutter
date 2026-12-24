@@ -96,8 +96,8 @@ The 18 structural bodies print flat with zero supports. The two grip sleeves pri
 
 | Body | Quantity and size | Material and use |
 | --- | --- | --- |
-| `DriveRoller_Rubber` | 1x, 32 mm OD x 160 mm wide | 95A TPU sleeve or rubber tubing on `DriveShaft` for the lower pinch roller |
-| `IdlerRoller_Rubber` | 1x, 26 mm OD x 160 mm wide | 95A TPU sleeve or rubber tubing on `IdlerShaft` for the upper pinch roller |
+| `DriveRoller_Rubber` | 1x, 32 mm OD x 7.85 mm ID x 160 mm wide | 95A TPU press-fit sleeve on `DriveShaft` for the lower pinch roller (zero slicer hole tweaks needed) |
+| `IdlerRoller_Rubber` | 1x, 26 mm OD x 7.85 mm ID x 160 mm wide | 95A TPU press-fit sleeve on `IdlerShaft` for the upper pinch roller so it stays centered without collars |
 
 An optional 155 x 8 x 0.8 mm grip pad for the underside of `FrontClampBar` prints in the same 95A TPU if extra friction is needed.
 
