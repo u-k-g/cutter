@@ -27,13 +27,13 @@ The cutter axis uses TMC2209 StallGuard sensorless homing against integral print
 
 ## CAD source
 
-The SolidCraft master assembly in [cad/foam_cutter.json](cad/foam_cutter.json) contains 3 linked module components, 45 closed bodies, and 18 structural printed parts. Each module also has its own file. All 18 structural printed parts carry flat print-face metadata for zero-support slicer export.
+The SolidCraft master assembly in [cad/foam_cutter.json](cad/foam_cutter.json) contains 3 linked module components, 48 closed bodies, 18 structural printed parts, and 3 printed 95A TPU parts (`DriveRoller_Rubber`, `IdlerRoller_Rubber`, and `ClampGripPad_TPU`). Each module also has its own file. All 18 structural printed parts carry flat print-face metadata for zero-support slicer export.
 
 | File | Module | Bodies | Printed parts |
 | --- | --- | --- | --- |
 | `cad/chassis.json` | Chassis | 6 | `BaseRail_Left`, `BaseRail_Right`, `ElectronicsTray` |
 | `cad/roller_module.json` | Roller and feed | 20 | `FeedTower_Left`, `FeedTower_Right`, `RearFeedDeck`, `FeedMotorMount`, `IdlerArm_Left`, `IdlerArm_Right` |
-| `cad/cutter_module.json` | Cutter and toolhead | 19 | `CutterTower_Left`, `CutterTower_Right`, `FrontCutDeck`, `HoldDownBridge`, `FrontClampBar`, `CutterCarriage`, `BladeClampCap`, `CutterMotorBracket`, `IdlerPulleyBracket` |
+| `cad/cutter_module.json` | Cutter and toolhead | 22 | `CutterTower_Left`, `CutterTower_Right`, `FrontCutDeck`, `HoldDownBridge`, `FrontClampBar`, `CutterCarriage`, `BladeClampCap`, `CutterMotorBracket`, `IdlerPulleyBracket` |
 
 The chassis module in [cad/chassis.json](cad/chassis.json) contains 6 closed bodies and 3 flat-printed parts (`BaseRail_Left`, `BaseRail_Right`, `ElectronicsTray`), plus 3 hardware parts (`Extrusion_Rear`, `Extrusion_Front`, `BTT_SKR_Pico_V1`). The compact 116 mm base depth sits at `Y = 42..158` and `Z = 0..33`, with an overall machine height of 135 mm.
 
@@ -87,15 +87,15 @@ See [BOM.md](BOM.md) for the full itemized bill of materials with exact counts f
 | GT2 20T smooth idler pulley | 1 | 5 mm bore | Cutter belt idler |
 | GT2 open belt | 1 | ~630 mm, 6 mm wide, zip-tied at the belt clamp | Cutter axis |
 | 18 mm snap-off utility blade | 1 | Olfa 18 mm snapped to 3 segments, 28 x 18 x 0.5 mm | Cross-cut blade clamped at 35 deg on `CutterCarriage` by `BladeClampCap` |
-| Light compression spring | 2 | 9 mm OD, ~15 mm free length (cut-down Ender 3 bed springs) | Upper pinch roller tension only |
-| Silicone or rubber grip strip | Optional | Thin strip about 155 x 8 mm | Glued under `FrontClampBar` if extra front friction on the foam is wanted |
+| Light compression spring | 4 | 8 to 9 mm OD, salvaged Ender 3 Pro bed springs. 2x cut down to ~15 mm free length, 2x stock ~20 to 21 mm free length | The 2x cut-down springs load the hinged upper pinch roller through the M5 tensioner screws, and the 2x stock springs sit in shallow 9.6 mm pockets on `FrontCutDeck` at `X = +-105 mm, Y = 150 mm` to push up on the `FrontClampBar` front seesaw tails and clamp the TPU pad firmly down onto the foam |
+| Printed 95A TPU grip pad (`ClampGripPad_TPU`) | 1 | 156 x 11 x 0.75 mm, 95A TPU | Bonded to the angled underside of `FrontClampBar` so the full 11 mm contact patch seats flat on the foam |
 | M5 fasteners | 9 SHCS | 2x M5 x 16 mm, 6x M5 x 10 mm, 1x M5 x 35 mm, plus 6x M5 2020 T-nuts, 2x M5 nuts, 1x M5 nyloc nut, and 2x M5 washers | Spring tensioners, four integral 45 deg T-slot corner brackets to the inboard 2020 T-slots, `ElectronicsTray` to the `Extrusion_Front` top T-slot, and `IdlerBolt_M5` in slotted `IdlerPulleyBracket` |
 | M4 fasteners | 30 SHCS | 8x M4 x 10 mm, 8x M4 x 16 mm, and 14x M4 x 20 mm, plus 20x M4 x 5 mm (6 mm OD) brass heat-set inserts matching the 5.6 mm modeled bores with 2.2 mm minimum walls across all 20 bosses, 8x M4 nuts, and 2x M4 nyloc nuts | Tower lap joints, decks, feed motor mount, cutter motor bracket, idler pulley bracket, and idler arm hinge pivots |
 | M3 fasteners | 20 SHCS | 14x M3 x 10 mm, 4x M3 x 12 mm, and 2x M3 x 20 mm, plus 4x M3 nuts and 2x M3 nyloc nuts | Motors, MGN12H saddle, rail clamps, blade cap, hold-down bridge, and clamp bar pivots |
 
 ## 3D printed parts
 
-All 18 structural parts print flat without supports. The largest dimension on any structural part is 223.6 mm. Two 95A TPU grip sleeves (`DriveRoller_Rubber` and `IdlerRoller_Rubber`) cover the pinch rollers and can also be cut from rubber tubing. An optional 155 x 8 x 0.8 mm grip pad for the underside of `FrontClampBar` prints in the same 95A TPU if extra friction is needed. [BOM.md](BOM.md) lists overall sizes and recommended materials.
+All 18 structural parts print flat without supports. The largest dimension on any structural part is 223.6 mm. The three printed 95A TPU parts are the two grip sleeves (`DriveRoller_Rubber` and `IdlerRoller_Rubber`) that cover the pinch rollers and the grip pad `ClampGripPad_TPU` (`156 x 11 x 0.75 mm`) bonded to the angled underside of `FrontClampBar` so the full 11 mm contact patch seats flat on the foam. The grip sleeves can also be cut from rubber tubing. [BOM.md](BOM.md) lists overall sizes and recommended materials.
 
 | Part | Function |
 | --- | --- |
@@ -107,9 +107,9 @@ All 18 structural parts print flat without supports. The largest dimension on an
 | `CutterTower_Left` | Left cutter module gantry cheek with a 4.0 mm outer lap foot, StallGuard hard-stop boss, MGN12 pocket and M3 clamp hole, idler bracket mount holes, and M3 clamp-bar pivot bore |
 | `CutterTower_Right` | Right cutter module gantry cheek mirrored from left with cutter motor mount holes and open bottom arches for unobstructed USB-C and 20 V USB-C PD power cable access |
 | `RearFeedDeck` | Rear feed deck, 223.6 x 53 x 21 mm, with a flared 156 mm guide channel mounted across the cantilevered 45 deg tower horns, a 10 mm thick base carrying four 5.6 mm x 7.0 mm blind M4 heat-set insert bores, 2.2 mm top and bottom walls, and CNC Kitchen optimal M4 insert sizing |
-| `FrontCutDeck` | Front cutting bed, 223.6 x 67 x 10 mm, with a 1.6 mm through-slot for the slanted utility razor, no anvil mat, a 10 mm thick bed carrying four 5.6 mm x 7.0 mm blind M4 heat-set insert bores, 2.2 mm top and bottom walls, and CNC Kitchen optimal M4 insert sizing |
+| `FrontCutDeck` | Front cutting bed, 223.6 x 67 x 10 mm, with a 1.6 mm through-slot for the slanted utility razor, two shallow 9.6 mm x 1.5 mm spring locating pockets at `X = +-105 mm, Y = 150 mm` for the clamp seesaw springs, no anvil mat, a 10 mm thick bed carrying four 5.6 mm x 7.0 mm blind M4 heat-set insert bores, 2.2 mm top and bottom walls, and CNC Kitchen optimal M4 insert sizing |
 | `HoldDownBridge` | Anti-lift hold-down bridge (2.5 mm foam exit throat) |
-| `FrontClampBar` | Hinged 223 mm front clamp beam with a left cam-follower tab lifted by the `CutterCarriage` cam wedge |
+| `FrontClampBar` | Stiffened 12.5 mm wide hinged 223 mm front clamp beam, envelope 223 x 32 x 24.5 mm, with a -10 deg angled clamping face that lands dead flat on 0.8 mm foam when clamped, two forward seesaw spring arms with centering nubs at `Y = 145..155` mm, pivot arms, lift stem, and a left cam-follower ear lifted by the `CutterCarriage` cam wedge. Prints flat on its `Y = 123 mm` back face with zero supports |
 | `FeedMotorMount` | Open-sided U-bracket holding `Motor_Feed` in line with the 5 mm to 8 mm shaft coupler, sized 36.6 x 52 x 44 mm, with 10 mm wide U-arms and four stepped M4 heat-set insert bores using 5.6 mm x 7.0 mm insert pockets plus 4.4 mm x 11.0 mm screw-tail reliefs and 2.2 mm side walls |
 | `IdlerArm_Left` | Left hinged trailing rocker arm with M4 pivot bore, 608ZZ bearing bore, top spring seat, and front thumb-lift tab |
 | `IdlerArm_Right` | Right hinged trailing rocker arm with M4 pivot bore, 608ZZ bearing bore, top spring seat, and front thumb-lift tab |

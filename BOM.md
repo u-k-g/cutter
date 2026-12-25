@@ -4,11 +4,11 @@ This list covers the current build in [cad/foam_cutter.json](cad/foam_cutter.jso
 
 ## Modules
 
-The master linked assembly [cad/foam_cutter.json](cad/foam_cutter.json) contains 3 linked module components, 45 closed bodies, and 18 structural printed parts.
+The master linked assembly [cad/foam_cutter.json](cad/foam_cutter.json) contains 3 linked module components, 48 closed bodies, 18 structural printed parts, and 3 printed 95A TPU parts (`DriveRoller_Rubber`, `IdlerRoller_Rubber`, and `ClampGripPad_TPU`).
 
 - Chassis in [cad/chassis.json](cad/chassis.json). 6 closed bodies. 3 flat-printed parts `BaseRail_Left`, `BaseRail_Right`, and `ElectronicsTray`, plus 3 hardware parts `Extrusion_Rear`, `Extrusion_Front`, and `BTT_SKR_Pico_V1`. Compact 116 mm base depth (`Y = 42..158`, `Z = 0..33`, overall machine height 135 mm).
 - Roller and feed module in [cad/roller_module.json](cad/roller_module.json). 20 bodies. 6 printed parts `FeedTower_Left`, `FeedTower_Right`, `RearFeedDeck`, `FeedMotorMount`, `IdlerArm_Left`, and `IdlerArm_Right`, plus shafts, rollers, 608ZZ bearings, `Motor_Feed`, `Coupler_5x8`, pivot bolts, and springs.
-- Cutter and toolhead module in [cad/cutter_module.json](cad/cutter_module.json). 19 bodies. 9 printed parts `CutterTower_Left`, `CutterTower_Right`, `FrontCutDeck`, `HoldDownBridge`, `FrontClampBar`, `CutterCarriage`, `BladeClampCap`, `CutterMotorBracket`, and `IdlerPulleyBracket`, plus `MGN12_Rail`, `MGN12H_Block`, `UtilityBlade_18mm`, `ClampPivotPin_Left`, `ClampPivotPin_Right`, `Motor_Cutter`, pulleys, idler bolt, and GT2 belt.
+- Cutter and toolhead module in [cad/cutter_module.json](cad/cutter_module.json). 22 bodies. 9 structural printed parts `CutterTower_Left`, `CutterTower_Right`, `FrontCutDeck`, `HoldDownBridge`, `FrontClampBar`, `CutterCarriage`, `BladeClampCap`, `CutterMotorBracket`, and `IdlerPulleyBracket`, plus `ClampGripPad_TPU`, the salvaged clamp springs `ClampSpring_Left` and `ClampSpring_Right`, `MGN12_Rail`, `MGN12H_Block`, `UtilityBlade_18mm`, `ClampPivotPin_Left`, `ClampPivotPin_Right`, `Motor_Cutter`, pulleys, idler bolt, and GT2 belt.
 
 ## Parts to buy
 
@@ -33,7 +33,7 @@ The SKR Pico `USB Power` jumper stays uninstalled so the RP2040 runs off the 20 
 - 1x GT2 20T smooth idler pulley with a 5 mm bore from the Ender 3 belt tensioner.
 - 1x GT2 open belt, 6 mm wide, cut from the Ender 3 X or Y belt to about 630 mm and locked at `CutterCarriage` with zip ties.
 - 2x 4-pin JST-XH to 6-pin JST-PH stepper cables, the stock Ender 3 motor cables, for the `X` and `Y` stepper connections. Match wire order to the motor phases before powering the drivers.
-- 2x light compression springs, 9 mm OD and about 15 mm free length, made by cutting down Ender 3 bed springs. These load only the upper pinch roller through the M5 tensioner screws.
+- 4x light compression springs salvaged from Ender 3 Pro bed springs, 8 to 9 mm OD. 2x cut down to about 15 mm free length load the hinged upper pinch roller through the M5 tensioner screws, and the remaining 2x (stock ~20 to 21 mm free length) sit in shallow 9.6 mm pockets on `FrontCutDeck` (`X = +-105 mm, Y = 150 mm`) to push up on the `FrontClampBar` front seesaw tails and clamp the TPU pad firmly down onto the foam.
 
 ## Fasteners
 
@@ -69,7 +69,7 @@ Total 20x M3 SHCS, 4x M3 nuts, and 2x M3 nyloc nuts.
 
 ## 3D printed parts
 
-The 18 structural bodies print flat with zero supports. The two grip sleeves print in 95A TPU or can be replaced by rubber tubing cut to width. Overall sizes below are assembly bounding boxes in X x Y x Z order, including bosses, clips, and tabs.
+The 18 structural bodies print flat with zero supports. The three printed 95A TPU parts are `DriveRoller_Rubber`, `IdlerRoller_Rubber`, and `ClampGripPad_TPU`. The two grip sleeves can be replaced by rubber tubing cut to width. Overall sizes below are assembly bounding boxes in X x Y x Z order, including bosses, clips, and tabs.
 
 | Body | Overall size (mm) | Function |
 | --- | --- | --- |
@@ -81,9 +81,9 @@ The 18 structural bodies print flat with zero supports. The two grip sleeves pri
 | `CutterTower_Left` | 21.8 x 60 x 111.8 | Left cutter module gantry cheek with a 4.0 mm outer lap foot, StallGuard hard-stop boss, MGN12 pocket and M3 clamp hole, idler bracket mount holes, and M3 clamp-bar pivot bore |
 | `CutterTower_Right` | 21.8 x 64 x 111.8 | Right cutter module gantry cheek mirrored from left with cutter motor mount holes and open bottom arches for unobstructed USB-C (5 mm rear wall) and 20 V USB-C PD power cable access (3.35 mm wall to front M4 hole) |
 | `RearFeedDeck` | 223.6 x 53 x 21 | Rear feed deck mounted across the cantilevered 45 deg tower horns, with flared 156 mm guide fences, a 10 mm thick base carrying four 5.6 mm x 7.0 mm blind M4 heat-set insert bores, 2.2 mm top and bottom walls, and CNC Kitchen optimal M4 insert sizing |
-| `FrontCutDeck` | 223.6 x 67 x 10 | Front cutting bed with a 1.6 mm through-slot for the blade and a 10 mm thick bed carrying four 5.6 mm x 7.0 mm blind M4 heat-set insert bores, 2.2 mm top and bottom walls, and CNC Kitchen optimal M4 insert sizing |
+| `FrontCutDeck` | 223.6 x 67 x 10 | Front cutting bed with a 1.6 mm through-slot for the blade, two shallow 9.6 mm x 1.5 mm spring locating pockets at `X = +-105 mm, Y = 150 mm` for the clamp seesaw springs, and a 10 mm thick bed carrying four 5.6 mm x 7.0 mm blind M4 heat-set insert bores, 2.2 mm top and bottom walls, and CNC Kitchen optimal M4 insert sizing |
 | `HoldDownBridge` | 223.6 x 16 x 9.9 | Anti-lift bridge forming the 2.5 mm foam exit throat |
-| `FrontClampBar` | 223 x 19 x 24.5 | Hinged front clamp beam with pivot arms, lift stem, and cam-follower ear |
+| `FrontClampBar` | 223 x 32 x 24.5 | Stiffened 12.5 mm wide hinged front clamp beam with a -10 deg angled clamping face that lands dead flat on 0.8 mm foam when clamped, two forward seesaw spring arms with centering nubs at `Y = 145..155` mm, pivot arms, lift stem, and cam-follower ear. Prints flat on its `Y = 123 mm` back face with zero supports |
 | `FeedMotorMount` | 36.6 x 52 x 44 | Open-sided U-bracket holding `Motor_Feed` in line with the 5 mm to 8 mm coupler, with 10 mm wide U-arms and four stepped M4 heat-set insert bores using 5.6 mm x 7.0 mm insert pockets plus 4.4 mm x 11.0 mm screw-tail reliefs and 2.2 mm side walls |
 | `IdlerArm_Left` | 10 x 50 x 26 | Left hinged trailing rocker arm for the upper pinch roller shaft with M4 pivot bore, 608ZZ bearing bore, top spring seat, and front thumb-lift tab |
 | `IdlerArm_Right` | 10 x 50 x 26 | Right hinged trailing rocker arm for the upper pinch roller shaft with M4 pivot bore, 608ZZ bearing bore, top spring seat, and front thumb-lift tab |
@@ -98,8 +98,7 @@ The 18 structural bodies print flat with zero supports. The two grip sleeves pri
 | --- | --- | --- |
 | `DriveRoller_Rubber` | 1x, 32 mm OD x 7.85 mm ID x 160 mm wide | 95A TPU press-fit sleeve on `DriveShaft` for the lower pinch roller (zero slicer hole tweaks needed) |
 | `IdlerRoller_Rubber` | 1x, 26 mm OD x 7.85 mm ID x 160 mm wide | 95A TPU press-fit sleeve on `IdlerShaft` for the upper pinch roller so it stays centered without collars |
-
-An optional 155 x 8 x 0.8 mm grip pad for the underside of `FrontClampBar` prints in the same 95A TPU if extra friction is needed.
+| `ClampGripPad_TPU` | 1x, 156 x 11 x 0.75 mm | 95A TPU grip strip bonded to the angled underside of `FrontClampBar` so the full 11 mm contact patch seats flat on the foam |
 
 Use PETG as the baseline material for all structural parts. Use PA612-CF or PPA-CF for stiffer motor mounts and a stiffer carriage where higher stiffness matters more than sliding friction. For sliding cam and idler hinge surfaces, use unfilled PA612 or PETG instead of carbon-filled filament to reduce abrasion against the cam follower and hinged idler arms. Print `ElectronicsTray` in PETG or unfilled PA612 so the locating pegs and three snap-fit clips flex without brittle filler damage.
 

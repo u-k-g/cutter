@@ -1,5 +1,5 @@
 {
-  "format": "solidcraft/96",
+  "format": "solidcraft/100",
   "name": "cutter_module",
   "units": "mm",
   "params": [],
@@ -1033,296 +1033,6 @@
         "direction": "positive"
       },
       "operation": "new_body"
-    },
-    {
-      "id": 29,
-      "name": "FrontClampBar_Beam",
-      "suppressed": false,
-      "body_names": [
-        "FrontClampBar"
-      ],
-      "requested_body_names": [
-        "FrontClampBar"
-      ],
-      "param_names": [
-        "d49",
-        "d50",
-        "d51"
-      ],
-      "type": "box",
-      "corner": [-111.5, 123.0, 75.0],
-      "length": "223",
-      "width": "10",
-      "height": "8",
-      "operation": "new_body"
-    },
-    {
-      "id": 30,
-      "name": "FrontClampBar_PivotArmL_Sk",
-      "suppressed": false,
-      "param_names": [
-        "d52"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "-111.5"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "l1.start",
-            "pos": [126.0, 72.5],
-            "fixed": false
-          },
-          {
-            "id": "l1.end",
-            "pos": [142.0, 72.5],
-            "fixed": false
-          },
-          {
-            "id": "l2.end",
-            "pos": [142.0, 80.5],
-            "fixed": false
-          },
-          {
-            "id": "l3.end",
-            "pos": [126.0, 80.5],
-            "fixed": false
-          },
-          {
-            "id": "c1.center",
-            "pos": [138.0, 76.5],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "l1",
-            "type": "line",
-            "a": 1,
-            "b": 2,
-            "construction": false
-          },
-          {
-            "id": "l2",
-            "type": "line",
-            "a": 2,
-            "b": 3,
-            "construction": false
-          },
-          {
-            "id": "l3",
-            "type": "line",
-            "a": 3,
-            "b": 4,
-            "construction": false
-          },
-          {
-            "id": "l4",
-            "type": "line",
-            "a": 4,
-            "b": 1,
-            "construction": false
-          },
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 5,
-            "r": 1.65,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 1,
-          "l": 4
-        }
-      }
-    },
-    {
-      "id": 31,
-      "name": "FrontClampBar_PivotArmL",
-      "suppressed": false,
-      "param_names": [
-        "d53"
-      ],
-      "type": "extrude",
-      "sketch": 30,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "8",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "join",
-      "targets": [
-        "FrontClampBar"
-      ]
-    },
-    {
-      "id": 32,
-      "name": "FrontClampBar_PivotArmR_Sk",
-      "suppressed": false,
-      "param_names": [
-        "d54"
-      ],
-      "type": "sketch",
-      "plane": {
-        "type": "offset",
-        "base": {
-          "type": "origin",
-          "name": "YZ"
-        },
-        "distance": "103.5"
-      },
-      "sketch": {
-        "points": [
-          {
-            "id": "origin",
-            "pos": [0.0, 0.0],
-            "fixed": true
-          },
-          {
-            "id": "l1.start",
-            "pos": [126.0, 72.5],
-            "fixed": false
-          },
-          {
-            "id": "l1.end",
-            "pos": [142.0, 72.5],
-            "fixed": false
-          },
-          {
-            "id": "l2.end",
-            "pos": [142.0, 80.5],
-            "fixed": false
-          },
-          {
-            "id": "l3.end",
-            "pos": [126.0, 80.5],
-            "fixed": false
-          },
-          {
-            "id": "c1.center",
-            "pos": [138.0, 76.5],
-            "fixed": false
-          }
-        ],
-        "curves": [
-          {
-            "id": "l1",
-            "type": "line",
-            "a": 1,
-            "b": 2,
-            "construction": false
-          },
-          {
-            "id": "l2",
-            "type": "line",
-            "a": 2,
-            "b": 3,
-            "construction": false
-          },
-          {
-            "id": "l3",
-            "type": "line",
-            "a": 3,
-            "b": 4,
-            "construction": false
-          },
-          {
-            "id": "l4",
-            "type": "line",
-            "a": 4,
-            "b": 1,
-            "construction": false
-          },
-          {
-            "id": "c1",
-            "type": "circle",
-            "c": 5,
-            "r": 1.65,
-            "construction": false
-          }
-        ],
-        "constraints": [],
-        "counters": {
-          "c": 1,
-          "l": 4
-        }
-      }
-    },
-    {
-      "id": 33,
-      "name": "FrontClampBar_PivotArmR",
-      "suppressed": false,
-      "param_names": [
-        "d55"
-      ],
-      "type": "extrude",
-      "sketch": 32,
-      "profiles": {
-        "type": "drawn_material"
-      },
-      "extent": {
-        "distance": "8",
-        "convention": "total_distance",
-        "direction": "positive"
-      },
-      "operation": "join",
-      "targets": [
-        "FrontClampBar"
-      ]
-    },
-    {
-      "id": 34,
-      "name": "ClampBar_LiftStem",
-      "suppressed": false,
-      "param_names": [
-        "d56",
-        "d57",
-        "d58"
-      ],
-      "participants": [
-        "FrontClampBar"
-      ],
-      "type": "box",
-      "corner": [-111.5, 126.0, 82.5],
-      "length": "4",
-      "width": "7",
-      "height": "14.5",
-      "operation": "join"
-    },
-    {
-      "id": 35,
-      "name": "ClampBar_FollowerEar",
-      "suppressed": false,
-      "param_names": [
-        "d59",
-        "d60",
-        "d61"
-      ],
-      "participants": [
-        "FrontClampBar"
-      ],
-      "type": "box",
-      "corner": [-111.5, 126.0, 93.0],
-      "length": "12.5",
-      "width": "7",
-      "height": "4",
-      "operation": "join"
     },
     {
       "id": 36,
@@ -4357,9 +4067,966 @@
       "targets": [
         "FrontCutDeck"
       ]
+    },
+    {
+      "id": 101,
+      "name": "Sk_FrontCutDeck_SpringPockets",
+      "suppressed": false,
+      "param_names": [
+        "d49"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XY"
+        },
+        "distance": "72.2"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [-105.0, 150.0],
+            "fixed": false
+          },
+          {
+            "id": "c2.center",
+            "pos": [105.0, 150.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 4.8,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 2,
+            "r": 4.8,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2
+        }
+      }
+    },
+    {
+      "id": 102,
+      "name": "FrontCutDeck_SpringPockets",
+      "suppressed": false,
+      "param_names": [
+        "d50"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 101,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "1.7",
+        "convention": "total_distance",
+        "direction": "negative"
+      },
+      "operation": "cut",
+      "targets": [
+        "FrontCutDeck"
+      ]
+    },
+    {
+      "id": 103,
+      "name": "Sk_FrontClampBar_Beam_v2",
+      "suppressed": false,
+      "param_names": [
+        "d51"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-111.5"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [123.0, 76.2],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [134.1, 74.25],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [135.5, 74.25],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [135.5, 84.0],
+            "fixed": false
+          },
+          {
+            "id": "l4.end",
+            "pos": [123.0, 84.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 5,
+            "construction": false
+          },
+          {
+            "id": "l5",
+            "type": "line",
+            "a": 5,
+            "b": 1,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "l": 5
+        }
+      }
+    },
+    {
+      "id": 104,
+      "name": "FrontClampBar_Beam_v2",
+      "suppressed": false,
+      "body_names": [
+        "FrontClampBar"
+      ],
+      "requested_body_names": [
+        "FrontClampBar"
+      ],
+      "param_names": [
+        "d52"
+      ],
+      "type": "extrude",
+      "sketch": 103,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "223",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 105,
+      "name": "Sk_FrontClampBar_SeesawArmL",
+      "suppressed": false,
+      "param_names": [
+        "d53"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-111.5"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [123.0, 76.2],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [126.5, 74.2],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [136.0, 72.5],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [142.0, 72.5],
+            "fixed": false
+          },
+          {
+            "id": "l4.end",
+            "pos": [142.0, 79.5],
+            "fixed": false
+          },
+          {
+            "id": "l5.end",
+            "pos": [139.0, 81.5],
+            "fixed": false
+          },
+          {
+            "id": "l6.end",
+            "pos": [145.0, 87.5],
+            "fixed": false
+          },
+          {
+            "id": "l7.end",
+            "pos": [155.0, 87.5],
+            "fixed": false
+          },
+          {
+            "id": "l8.end",
+            "pos": [155.0, 93.5],
+            "fixed": false
+          },
+          {
+            "id": "l9.end",
+            "pos": [139.2, 93.5],
+            "fixed": false
+          },
+          {
+            "id": "l10.end",
+            "pos": [133.0, 87.5],
+            "fixed": false
+          },
+          {
+            "id": "l11.end",
+            "pos": [123.0, 84.0],
+            "fixed": false
+          },
+          {
+            "id": "c1.center",
+            "pos": [138.0, 76.5],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 5,
+            "construction": false
+          },
+          {
+            "id": "l5",
+            "type": "line",
+            "a": 5,
+            "b": 6,
+            "construction": false
+          },
+          {
+            "id": "l6",
+            "type": "line",
+            "a": 6,
+            "b": 7,
+            "construction": false
+          },
+          {
+            "id": "l7",
+            "type": "line",
+            "a": 7,
+            "b": 8,
+            "construction": false
+          },
+          {
+            "id": "l8",
+            "type": "line",
+            "a": 8,
+            "b": 9,
+            "construction": false
+          },
+          {
+            "id": "l9",
+            "type": "line",
+            "a": 9,
+            "b": 10,
+            "construction": false
+          },
+          {
+            "id": "l10",
+            "type": "line",
+            "a": 10,
+            "b": 11,
+            "construction": false
+          },
+          {
+            "id": "l11",
+            "type": "line",
+            "a": 11,
+            "b": 12,
+            "construction": false
+          },
+          {
+            "id": "l12",
+            "type": "line",
+            "a": 12,
+            "b": 1,
+            "construction": false
+          },
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 13,
+            "r": 1.65,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 1,
+          "l": 12
+        }
+      }
+    },
+    {
+      "id": 106,
+      "name": "FrontClampBar_SeesawArmL",
+      "suppressed": false,
+      "param_names": [
+        "d54"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 105,
+      "profiles": {
+        "type": "drawn_material_filled"
+      },
+      "extent": {
+        "distance": "12",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "join",
+      "targets": [
+        "FrontClampBar"
+      ]
+    },
+    {
+      "id": 107,
+      "name": "Sk_FrontClampBar_SeesawArmR",
+      "suppressed": false,
+      "param_names": [
+        "d55"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "99.5"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [123.0, 76.2],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [126.5, 74.2],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [136.0, 72.5],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [142.0, 72.5],
+            "fixed": false
+          },
+          {
+            "id": "l4.end",
+            "pos": [142.0, 79.5],
+            "fixed": false
+          },
+          {
+            "id": "l5.end",
+            "pos": [139.0, 81.5],
+            "fixed": false
+          },
+          {
+            "id": "l6.end",
+            "pos": [145.0, 87.5],
+            "fixed": false
+          },
+          {
+            "id": "l7.end",
+            "pos": [155.0, 87.5],
+            "fixed": false
+          },
+          {
+            "id": "l8.end",
+            "pos": [155.0, 93.5],
+            "fixed": false
+          },
+          {
+            "id": "l9.end",
+            "pos": [139.2, 93.5],
+            "fixed": false
+          },
+          {
+            "id": "l10.end",
+            "pos": [133.0, 87.5],
+            "fixed": false
+          },
+          {
+            "id": "l11.end",
+            "pos": [123.0, 84.0],
+            "fixed": false
+          },
+          {
+            "id": "c1.center",
+            "pos": [138.0, 76.5],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 5,
+            "construction": false
+          },
+          {
+            "id": "l5",
+            "type": "line",
+            "a": 5,
+            "b": 6,
+            "construction": false
+          },
+          {
+            "id": "l6",
+            "type": "line",
+            "a": 6,
+            "b": 7,
+            "construction": false
+          },
+          {
+            "id": "l7",
+            "type": "line",
+            "a": 7,
+            "b": 8,
+            "construction": false
+          },
+          {
+            "id": "l8",
+            "type": "line",
+            "a": 8,
+            "b": 9,
+            "construction": false
+          },
+          {
+            "id": "l9",
+            "type": "line",
+            "a": 9,
+            "b": 10,
+            "construction": false
+          },
+          {
+            "id": "l10",
+            "type": "line",
+            "a": 10,
+            "b": 11,
+            "construction": false
+          },
+          {
+            "id": "l11",
+            "type": "line",
+            "a": 11,
+            "b": 12,
+            "construction": false
+          },
+          {
+            "id": "l12",
+            "type": "line",
+            "a": 12,
+            "b": 1,
+            "construction": false
+          },
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 13,
+            "r": 1.65,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 1,
+          "l": 12
+        }
+      }
+    },
+    {
+      "id": 108,
+      "name": "FrontClampBar_SeesawArmR",
+      "suppressed": false,
+      "param_names": [
+        "d56"
+      ],
+      "name_kept_by": [],
+      "type": "extrude",
+      "sketch": 107,
+      "profiles": {
+        "type": "drawn_material_filled"
+      },
+      "extent": {
+        "distance": "12",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "join",
+      "targets": [
+        "FrontClampBar"
+      ]
+    },
+    {
+      "id": 109,
+      "name": "FrontClampBar_SpringNubL",
+      "suppressed": false,
+      "param_names": [
+        "d57",
+        "d58",
+        "d59"
+      ],
+      "participants": [
+        "FrontClampBar"
+      ],
+      "name_kept_by": [],
+      "type": "box",
+      "corner": [-107.0, 148.0, 85.5],
+      "length": "4",
+      "width": "4",
+      "height": "2.3",
+      "operation": "join"
+    },
+    {
+      "id": 110,
+      "name": "FrontClampBar_SpringNubR",
+      "suppressed": false,
+      "param_names": [
+        "d60",
+        "d61",
+        "d131"
+      ],
+      "participants": [
+        "FrontClampBar"
+      ],
+      "name_kept_by": [],
+      "type": "box",
+      "corner": [103.0, 148.0, 85.5],
+      "length": "4",
+      "width": "4",
+      "height": "2.3",
+      "operation": "join"
+    },
+    {
+      "id": 111,
+      "name": "FrontClampBar_LiftStem_v2",
+      "suppressed": false,
+      "param_names": [
+        "d132",
+        "d133",
+        "d134"
+      ],
+      "participants": [
+        "FrontClampBar"
+      ],
+      "name_kept_by": [],
+      "type": "box",
+      "corner": [-111.5, 126.0, 83.5],
+      "length": "4",
+      "width": "7",
+      "height": "13.5",
+      "operation": "join"
+    },
+    {
+      "id": 112,
+      "name": "FrontClampBar_FollowerEar_v2",
+      "suppressed": false,
+      "param_names": [
+        "d135",
+        "d136",
+        "d137"
+      ],
+      "participants": [
+        "FrontClampBar"
+      ],
+      "name_kept_by": [],
+      "type": "box",
+      "corner": [-111.5, 126.0, 93.0],
+      "length": "12.5",
+      "width": "7",
+      "height": "4",
+      "operation": "join"
+    },
+    {
+      "id": 113,
+      "name": "Sk_ClampGripPad_TPU",
+      "suppressed": false,
+      "param_names": [
+        "d138"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "YZ"
+        },
+        "distance": "-78"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "l1.start",
+            "pos": [123.08, 75.37],
+            "fixed": false
+          },
+          {
+            "id": "l1.end",
+            "pos": [133.91, 73.46],
+            "fixed": false
+          },
+          {
+            "id": "l2.end",
+            "pos": [134.04, 74.2],
+            "fixed": false
+          },
+          {
+            "id": "l3.end",
+            "pos": [123.21, 76.11],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "l1",
+            "type": "line",
+            "a": 1,
+            "b": 2,
+            "construction": false
+          },
+          {
+            "id": "l2",
+            "type": "line",
+            "a": 2,
+            "b": 3,
+            "construction": false
+          },
+          {
+            "id": "l3",
+            "type": "line",
+            "a": 3,
+            "b": 4,
+            "construction": false
+          },
+          {
+            "id": "l4",
+            "type": "line",
+            "a": 4,
+            "b": 1,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "l": 4
+        }
+      }
+    },
+    {
+      "id": 114,
+      "name": "ClampGripPad_TPU_Ext",
+      "suppressed": false,
+      "body_names": [
+        "ClampGripPad_TPU"
+      ],
+      "requested_body_names": [
+        "ClampGripPad_TPU"
+      ],
+      "param_names": [
+        "d139"
+      ],
+      "type": "extrude",
+      "sketch": 113,
+      "profiles": {
+        "type": "all"
+      },
+      "extent": {
+        "distance": "156",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 115,
+      "name": "Sk_ClampSpring_L",
+      "suppressed": false,
+      "param_names": [
+        "d140"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XY"
+        },
+        "distance": "70.7"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [-105.0, 150.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 4.3,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 1,
+            "r": 3.2,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2
+        }
+      }
+    },
+    {
+      "id": 116,
+      "name": "ClampSpring_Left_Ext",
+      "suppressed": false,
+      "body_names": [
+        "ClampSpring_Left"
+      ],
+      "requested_body_names": [
+        "ClampSpring_Left"
+      ],
+      "param_names": [
+        "d141"
+      ],
+      "type": "extrude",
+      "sketch": 115,
+      "profiles": {
+        "type": "drawn_material_filled"
+      },
+      "extent": {
+        "distance": "16.6",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
+    },
+    {
+      "id": 117,
+      "name": "Sk_ClampSpring_R",
+      "suppressed": false,
+      "param_names": [
+        "d142"
+      ],
+      "type": "sketch",
+      "plane": {
+        "type": "offset",
+        "base": {
+          "type": "origin",
+          "name": "XY"
+        },
+        "distance": "70.7"
+      },
+      "sketch": {
+        "points": [
+          {
+            "id": "origin",
+            "pos": [0.0, 0.0],
+            "fixed": true
+          },
+          {
+            "id": "c1.center",
+            "pos": [105.0, 150.0],
+            "fixed": false
+          }
+        ],
+        "curves": [
+          {
+            "id": "c1",
+            "type": "circle",
+            "c": 1,
+            "r": 4.3,
+            "construction": false
+          },
+          {
+            "id": "c2",
+            "type": "circle",
+            "c": 1,
+            "r": 3.2,
+            "construction": false
+          }
+        ],
+        "constraints": [],
+        "counters": {
+          "c": 2
+        }
+      }
+    },
+    {
+      "id": 118,
+      "name": "ClampSpring_Right_Ext",
+      "suppressed": false,
+      "body_names": [
+        "ClampSpring_Right"
+      ],
+      "requested_body_names": [
+        "ClampSpring_Right"
+      ],
+      "param_names": [
+        "d143"
+      ],
+      "type": "extrude",
+      "sketch": 117,
+      "profiles": {
+        "type": "drawn_material_filled"
+      },
+      "extent": {
+        "distance": "16.6",
+        "convention": "total_distance",
+        "direction": "positive"
+      },
+      "operation": "new_body"
     }
   ],
-  "next_id": 101,
+  "next_id": 119,
   "deleted_feature_names": {
     "10": "CutterTower_Right_Main_Sk",
     "11": "CutterTower_Right_MainPlate",
@@ -4371,7 +5038,14 @@
     "17": "CutterTower_Right_MGN12ClampM3",
     "18": "CutterTower_Right_BeltPassThrough",
     "19": "CutterTower_Right_USBC_Arch",
-    "20": "CutterTower_Right_PowerArch"
+    "20": "CutterTower_Right_PowerArch",
+    "29": "FrontClampBar_Beam",
+    "30": "FrontClampBar_PivotArmL_Sk",
+    "31": "FrontClampBar_PivotArmL",
+    "32": "FrontClampBar_PivotArmR_Sk",
+    "33": "FrontClampBar_PivotArmR",
+    "34": "ClampBar_LiftStem",
+    "35": "ClampBar_FollowerEar"
   },
   "next_component_color_index": 0,
   "print_faces": {
@@ -4460,13 +5134,11 @@
     },
     "FrontClampBar": {
       "body": "FrontClampBar",
-      "origin_feature": 29,
-      "name": "F29:-z",
-      "point": [0.0, 0.0, 75.0],
+      "origin_feature": 104,
+      "name": "F104:side:l5",
+      "point": [-111.5, 123.0, 84.0],
       "certificate": {
-        "kind": "box",
-        "axis": 2,
-        "high": false
+        "kind": "lineage"
       }
     },
     "FrontCutDeck": {
@@ -4534,6 +5206,16 @@
           "dielectric_ior": 1.5
         }
       },
+      "ClampGripPad_TPU": {
+        "name": "Custom",
+        "color": [36, 40, 46],
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.85,
+          "dielectric_ior": 1.5
+        }
+      },
       "ClampPivotPin_Left": {
         "name": "Custom",
         "color": [220, 226, 232],
@@ -4551,6 +5233,26 @@
         "pbr": {
           "metallic": 0.95,
           "roughness": 0.18,
+          "dielectric_ior": 1.5
+        }
+      },
+      "ClampSpring_Left": {
+        "name": "Custom",
+        "color": [184, 192, 200],
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.85,
+          "roughness": 0.3,
+          "dielectric_ior": 1.5
+        }
+      },
+      "ClampSpring_Right": {
+        "name": "Custom",
+        "color": [184, 192, 200],
+        "opacity": 1.0,
+        "pbr": {
+          "metallic": 0.85,
+          "roughness": 0.3,
           "dielectric_ior": 1.5
         }
       },
