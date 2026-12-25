@@ -4171,71 +4171,119 @@
             "fixed": true
           },
           {
-            "id": "l1.start",
+            "id": "l6.start",
             "pos": [123.0, 76.2],
             "fixed": false
           },
           {
-            "id": "l1.end",
+            "id": "l6.end",
+            "pos": [126.186, 75.64],
+            "fixed": false
+          },
+          {
+            "id": "l7.end",
+            "pos": [124.922, 77.69],
+            "fixed": false
+          },
+          {
+            "id": "l8.end",
+            "pos": [132.604, 76.34],
+            "fixed": false
+          },
+          {
+            "id": "l9.end",
+            "pos": [130.914, 74.81],
+            "fixed": false
+          },
+          {
+            "id": "l10.end",
             "pos": [134.1, 74.25],
             "fixed": false
           },
           {
-            "id": "l2.end",
+            "id": "l11.end",
             "pos": [135.5, 74.25],
             "fixed": false
           },
           {
-            "id": "l3.end",
+            "id": "l12.end",
             "pos": [135.5, 84.0],
             "fixed": false
           },
           {
-            "id": "l4.end",
+            "id": "l13.end",
             "pos": [123.0, 84.0],
             "fixed": false
           }
         ],
         "curves": [
           {
-            "id": "l1",
+            "id": "l6",
             "type": "line",
             "a": 1,
             "b": 2,
             "construction": false
           },
           {
-            "id": "l2",
+            "id": "l7",
             "type": "line",
             "a": 2,
             "b": 3,
             "construction": false
           },
           {
-            "id": "l3",
+            "id": "l8",
             "type": "line",
             "a": 3,
             "b": 4,
             "construction": false
           },
           {
-            "id": "l4",
+            "id": "l9",
             "type": "line",
             "a": 4,
             "b": 5,
             "construction": false
           },
           {
-            "id": "l5",
+            "id": "l10",
             "type": "line",
             "a": 5,
+            "b": 6,
+            "construction": false
+          },
+          {
+            "id": "l11",
+            "type": "line",
+            "a": 6,
+            "b": 7,
+            "construction": false
+          },
+          {
+            "id": "l12",
+            "type": "line",
+            "a": 7,
+            "b": 8,
+            "construction": false
+          },
+          {
+            "id": "l13",
+            "type": "line",
+            "a": 8,
+            "b": 9,
+            "construction": false
+          },
+          {
+            "id": "l14",
+            "type": "line",
+            "a": 9,
             "b": 1,
             "construction": false
           }
         ],
         "constraints": [],
         "counters": {
-          "l": 5
+          "l": 14
         }
       }
     },
@@ -4792,59 +4840,107 @@
             "fixed": true
           },
           {
-            "id": "l1.start",
-            "pos": [123.08, 75.37],
+            "id": "l5.start",
+            "pos": [122.995, 75.389],
             "fixed": false
           },
           {
-            "id": "l1.end",
-            "pos": [133.91, 73.46],
+            "id": "l5.end",
+            "pos": [133.829, 73.485],
             "fixed": false
           },
           {
-            "id": "l2.end",
-            "pos": [134.04, 74.2],
+            "id": "l6.end",
+            "pos": [133.958, 74.224],
             "fixed": false
           },
           {
-            "id": "l3.end",
-            "pos": [123.21, 76.11],
+            "id": "l7.end",
+            "pos": [130.708, 74.795],
+            "fixed": false
+          },
+          {
+            "id": "l8.end",
+            "pos": [132.283, 76.245],
+            "fixed": false
+          },
+          {
+            "id": "l9.end",
+            "pos": [125.191, 77.49],
+            "fixed": false
+          },
+          {
+            "id": "l10.end",
+            "pos": [126.375, 75.556],
+            "fixed": false
+          },
+          {
+            "id": "l11.end",
+            "pos": [123.124, 76.127],
             "fixed": false
           }
         ],
         "curves": [
           {
-            "id": "l1",
+            "id": "l5",
             "type": "line",
             "a": 1,
             "b": 2,
             "construction": false
           },
           {
-            "id": "l2",
+            "id": "l6",
             "type": "line",
             "a": 2,
             "b": 3,
             "construction": false
           },
           {
-            "id": "l3",
+            "id": "l7",
             "type": "line",
             "a": 3,
             "b": 4,
             "construction": false
           },
           {
-            "id": "l4",
+            "id": "l8",
             "type": "line",
             "a": 4,
+            "b": 5,
+            "construction": false
+          },
+          {
+            "id": "l9",
+            "type": "line",
+            "a": 5,
+            "b": 6,
+            "construction": false
+          },
+          {
+            "id": "l10",
+            "type": "line",
+            "a": 6,
+            "b": 7,
+            "construction": false
+          },
+          {
+            "id": "l11",
+            "type": "line",
+            "a": 7,
+            "b": 8,
+            "construction": false
+          },
+          {
+            "id": "l12",
+            "type": "line",
+            "a": 8,
             "b": 1,
             "construction": false
           }
         ],
         "constraints": [],
         "counters": {
-          "l": 4
+          "l": 12
         }
       }
     },
@@ -5135,7 +5231,7 @@
     "FrontClampBar": {
       "body": "FrontClampBar",
       "origin_feature": 104,
-      "name": "F104:side:l5",
+      "name": "F104:side:l14",
       "point": [-111.5, 123.0, 84.0],
       "certificate": {
         "kind": "lineage"
